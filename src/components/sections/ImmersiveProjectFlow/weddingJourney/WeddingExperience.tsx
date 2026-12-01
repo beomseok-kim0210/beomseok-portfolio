@@ -13,6 +13,7 @@ import { onDocentOverlayChange } from "@/features/docent/docentOverlay";
 import { observeScrollLayout } from "../observeScrollLayout";
 import { SceneChrome, SceneFooter, SceneHeaderList } from "../SceneHud";
 import styles from "./wedding.module.css";
+import { hasWebGL2 } from "@/lib/webglSupport";
 
 const IMG = "/images/wedding";
 const smooth = (t: number) => t * t * (3 - 2 * t);
@@ -33,14 +34,15 @@ function applyArch(view: HTMLElement, open: number, glow: HTMLElement | null) {
   if (glow) Object.assign(glow.style, { translate: `${left}px ${top}px`, width: `${FW - left - right}px`, height: `${H - top - bottom}px`, borderRadius: `${r}px ${r}px 6px 6px`, opacity: String(t > .001 ? 1 - smooth(Math.max(0, (t - .75) / .25)) : 0) });
 }
 
-export function WeddingExperience() {
+/** `cue`: the "next project" cue over the hold (off on its own page, where the title card stands there). */
+export function WeddingExperience({ cue = true }: { cue?: boolean } = {}) {
   const section = useRef<HTMLElement>(null), viewport = useRef<HTMLDivElement>(null), surface = useRef<HTMLDivElement>(null), glow = useRef<HTMLDivElement>(null);
   const { runtime, setSurface } = useWorldHost();
   const [mode, setMode] = useState<WorldRenderMode>("static"), [active, setActive] = useState(false), [shot, setShot] = useState(0), [split, setSplit] = useState(50);
   const fail = useCallback(() => setMode("fallback"), []);
   useEffect(() => {
     const motion = matchMedia("(prefers-reduced-motion: reduce)");
-    const sync = () => { if (motion.matches) setMode("reduced-motion"); else { const c = document.createElement("canvas"), gl = c.getContext("webgl2"); setMode(gl ? "webgl" : "fallback"); gl?.getExtension("WEBGL_lose_context")?.loseContext(); } };
+    const sync = () => { if (motion.matches) setMode("reduced-motion"); else setMode(hasWebGL2() ? "webgl" : "fallback"); };
     sync(); motion.addEventListener("change", sync);
     const observer = new IntersectionObserver(([e]) => setActive(e.isIntersecting)); if (section.current) observer.observe(section.current);
     return () => { observer.disconnect(); motion.removeEventListener("change", sync); };
@@ -98,7 +100,9 @@ export function WeddingExperience() {
         return [
           { y: weddingHoldStopY(wdTimelineToScroll(WD_HOLD * .5)) ?? at(WD_HOLD * .5), duration: 1.8, label: "hold" },
           ...wdSceneRanges.map(([a, b], i) => ({ y: at(wdOuter(a + (b - a) * SETTLED[i])), duration: i === 0 ? 10.4 : i === 1 ? 9 : 3, label: wdScenes[i].id })),
-          ...(brief ? [{ y: brief.getBoundingClientRect().top + window.scrollY - 72, duration: 4.2, label: "brief" }] : []),
+          // From the track's bottom, not the brief's own box: the gallery makes the brief sticky, and its box
+          // then follows the scroll — this stop crept along just ahead of the visitor and swallowed every wheel.
+          ...(brief ? [{ y: (brief.previousElementSibling ?? brief).getBoundingClientRect()[brief.previousElementSibling ? "bottom" : "top"] + window.scrollY - 72, duration: 4.2, label: "brief" }] : []),
         ];
       },
     });
@@ -117,9 +121,9 @@ export function WeddingExperience() {
 
   const scene = Math.max(0, shot - 1), isStatic = mode !== "webgl";
   return <section id="wedding" ref={section} className={styles.track} aria-label="웨딩드레스 AI: 3D 복원의 한계를 분석하고 전문가 토의 기반 비교 경험으로 전환한 여정">
-    <div className={styles.cueRail} aria-hidden="true"><div className={styles.cue} style={{ opacity: "var(--cue)" } as CSSProperties}>
+    {cue && <div className={styles.cueRail} aria-hidden="true"><div className={styles.cue} style={{ opacity: "var(--cue)" } as CSSProperties}>
       <span>NEXT PROJECT</span><strong>03 · 웨딩드레스 AI</strong><em>계속 내리면 다음 방으로 들어갑니다</em><i/>
-    </div></div>
+    </div></div>}
     <div ref={viewport} className={styles.viewport} data-phase={wdShots[shot].id} data-hud="lg">
       <div ref={surface} className={styles.canvas} aria-hidden="true"/>
       {isStatic && <div className={styles.still} aria-hidden="true"><img loading="lazy" decoding="async" src={`${IMG}/ball-photo.webp`} alt=""/></div>}

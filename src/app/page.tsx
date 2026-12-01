@@ -1,26 +1,20 @@
 import { SiteHeader } from "@/components/ui/SiteHeader";
-import { ContactSection } from "@/components/sections/Contact/ContactSection";
-import { ImmersiveProjectFlow } from "@/components/sections/ImmersiveProjectFlow/ImmersiveProjectFlow";
 
 import { HeroSection } from "@/components/sections/Hero/HeroSection";
-import { WorldLoader } from "@/components/sections/Loader/WorldLoader";
-import { JourneyIndex } from "@/components/sections/JourneyIndex/JourneyIndex";
+import { HomeWorlds } from "@/components/sections/HomeWorlds";
 import { navItems } from "@/data/navigation";
-import { WorldHost } from "@/features/world/runtime/WorldHost";
 
 export default function Home() {
   return (
     <main>
       <SiteHeader items={navItems} />
-      {/* First-visit loading screen: reports real 3D readiness, never pads time. */}
-      <WorldLoader />
       <HeroSection />
-      {/* Project index: the space from which each 3D world is entered (owns --world-gate). */}
-      <JourneyIndex />
-      <WorldHost><ImmersiveProjectFlow /></WorldHost>
+      {/* Project index (each project opens its own /journeys page) + the personal gallery, hydrated
+          from their own chunk (see HomeWorlds). The 3D loading screen moved to the ARMI journey page. */}
+      <HomeWorlds />
 
-      {/* 도슨트 티저 섹션은 없앴다 — 진짜 3D 도슨트가 오른쪽 사이드 패널에 항상 있다. */}
-      <ContactSection />
+      {/* 도슨트 티저 섹션은 없앴다 — 진짜 3D 도슨트가 오른쪽 사이드 패널에 항상 있다.
+          Contact 는 갤러리 출구 밖(밤의 광장)에 있다 — 마지막 화면 (labJourney/GalleryExit). */}
     </main>
   );
 }
