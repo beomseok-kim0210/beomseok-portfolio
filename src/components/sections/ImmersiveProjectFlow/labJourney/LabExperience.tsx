@@ -2,7 +2,6 @@
 import { useCallback, useEffect, useRef, useState, type CSSProperties } from "react";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
-import { useGLTF } from "@react-three/drei";
 import { useWorldHost } from "@/features/world/runtime/WorldHost";
 import { worldPositionForDomProgress } from "@/features/world/director/worldRuntime";
 import type { WorldRenderMode } from "@/features/world/types/contracts";
@@ -32,7 +31,8 @@ export function LabExperience() {
     sync(); motion.addEventListener("change", sync);
     const io = new IntersectionObserver(([e]) => setActive(e.isIntersecting)); if (section.current) io.observe(section.current);
     // Fetch the bust's head a couple of screens early so the hall never opens without it.
-    const near = new IntersectionObserver(([e]) => { if (e.isIntersecting) { useGLTF.preload(LAB_HEAD_URL); near.disconnect(); } }, { rootMargin: "250% 0px" });
+    // drei is loaded here on demand: a static import would pull three + fiber + drei into the Home entry bundle.
+    const near = new IntersectionObserver(([e]) => { if (e.isIntersecting) { void import("@react-three/drei").then(m => m.useGLTF.preload(LAB_HEAD_URL)); near.disconnect(); } }, { rootMargin: "250% 0px" });
     if (section.current) near.observe(section.current);
     return () => { io.disconnect(); near.disconnect(); motion.removeEventListener("change", sync); };
   }, []);
