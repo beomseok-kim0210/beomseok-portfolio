@@ -339,6 +339,24 @@
   color: var(--accent);
 }
 
+/* ── 선이 없는 목록 페이지(Knowledge)의 머리 ── */
+.pageHead {
+  padding: 168px 8vw 64px;
+}
+.pageHead h1 {
+  margin: 18px 0 0;
+  font-size: clamp(2.2rem, 4.4vw, 4.3rem);
+  font-weight: 600;
+  letter-spacing: -0.045em;
+  line-height: 1.12;
+}
+.pageHead h1 span {
+  display: block;
+}
+.pageHead h1 span:last-child {
+  color: var(--accent);
+}
+
 /* ── About 전용 ── */
 .photo {
   width: clamp(220px, 24vw, 340px);
@@ -394,6 +412,9 @@
   }
   .photo {
     width: 180px;
+  }
+  .pageHead {
+    padding: 128px 24px 44px;
   }
   .media {
     padding-left: 44px;

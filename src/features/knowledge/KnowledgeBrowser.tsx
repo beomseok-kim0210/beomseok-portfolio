@@ -2,7 +2,6 @@
 
 import { Search } from "lucide-react";
 import { useEffect, useMemo, useState } from "react";
-import { MotionBlock } from "@/components/ui/MotionBlock";
 import { KnowledgeCard } from "@/features/knowledge/KnowledgeCard";
 import { KnowledgeReader } from "@/features/knowledge/KnowledgeReader";
 import type { KnowledgeNote } from "@/types/portfolio";
@@ -11,6 +10,9 @@ type KnowledgeBrowserProps = {
   notes: KnowledgeNote[];
   className?: string;
 };
+
+/** 처음에 보여 주는 줄 수. */
+const PAGE = 8;
 
 const FILTERS = [
   "All",
@@ -32,6 +34,7 @@ export function KnowledgeBrowser({
   const [debouncedQuery, setDebouncedQuery] = useState("");
   const [activeFilter, setActiveFilter] = useState("All");
   const [openSlug, setOpenSlug] = useState<string | null>(null);
+  const [limit, setLimit] = useState(PAGE);
 
   useEffect(() => {
     const id = window.setTimeout(() => setDebouncedQuery(query), 300);
@@ -63,7 +66,7 @@ export function KnowledgeBrowser({
   }, [activeFilter, debouncedQuery, notes]);
 
   const openNote = openSlug
-    ? notes.find((note) => note.slug === openSlug) ?? null
+    ? (notes.find((note) => note.slug === openSlug) ?? null)
     : null;
 
   const handleKeywordSelect = (keyword: string) => {
@@ -73,93 +76,67 @@ export function KnowledgeBrowser({
     setOpenSlug(null);
   };
 
-  const [featured, ...rest] = filteredNotes;
+  const visible = filteredNotes.slice(0, limit);
 
   return (
-    <section
-      className={`section-shell bg-[#FAFAFA] pb-28 ${className}`}
-    >
-      {/* ─── 스티키 컨트롤 바 ─── */}
-      <div className="sticky top-14 z-30 border-b border-slate-200/80 bg-[#FAFAFA]/85 backdrop-blur-md">
-        <div className="content-grid flex flex-col gap-4 py-5 lg:flex-row lg:items-center lg:justify-between">
-          <label className="flex w-full items-center gap-3 rounded-full border border-slate-200 bg-white px-5 py-3 lg:max-w-[320px]">
-            <Search className="h-4 w-4 shrink-0 text-slate-400" aria-hidden="true" />
-            <span className="sr-only">지식 검색</span>
-            <input
-              value={query}
-              onChange={(event) => setQuery(event.target.value)}
-              placeholder="Search knowledge"
-              className="w-full bg-transparent text-[15px] outline-none placeholder:text-slate-400"
-            />
-          </label>
+    <section className={`px-6 pb-20 md:px-[8vw] ${className}`}>
+      <div className="flex flex-col gap-4 border-b border-[var(--p-rule)] pb-6 lg:flex-row lg:items-center lg:justify-between">
+        <label className="flex w-full items-center gap-3 rounded-full bg-white/65 px-5 py-2.5 lg:max-w-[280px]">
+          <Search
+            className="h-4 w-4 shrink-0 text-[var(--p-soft)]"
+            aria-hidden="true"
+          />
+          <span className="sr-only">지식 검색</span>
+          <input
+            value={query}
+            onChange={(event) => setQuery(event.target.value)}
+            placeholder="Search"
+            className="w-full bg-transparent text-[14px] outline-none placeholder:text-[var(--p-soft)]"
+          />
+        </label>
 
-          <div className="-mx-1 flex flex-nowrap gap-2 overflow-x-auto px-1 pb-1 lg:flex-wrap lg:justify-end lg:overflow-visible lg:pb-0">
-            {FILTERS.map((filter) => (
-              <button
-                key={filter}
-                type="button"
-                onClick={() => setActiveFilter(filter)}
-                aria-pressed={activeFilter === filter}
-                className={`whitespace-nowrap rounded-full px-4 py-2 text-[11px] font-bold uppercase tracking-[0.14em] transition-colors ${
-                  activeFilter === filter
-                    ? "bg-ink text-white"
-                    : "border border-slate-200 bg-white text-slate-600 hover:border-slate-300"
-                }`}
-              >
-                {filter}
-              </button>
-            ))}
-          </div>
+        <div className="-mx-1 flex flex-nowrap gap-1.5 overflow-x-auto px-1 pb-1 lg:flex-wrap lg:justify-end lg:overflow-visible lg:pb-0">
+          {FILTERS.map((filter) => (
+            <button
+              key={filter}
+              type="button"
+              onClick={() => {
+                setActiveFilter(filter);
+                setLimit(PAGE);
+              }}
+              aria-pressed={activeFilter === filter}
+              className={`whitespace-nowrap rounded-full px-3.5 py-1.5 font-mono text-[11px] uppercase tracking-[0.08em] transition-colors ${
+                activeFilter === filter
+                  ? "bg-[var(--p-accent)] text-white"
+                  : "text-[var(--p-soft)] hover:text-[var(--p-accent)]"
+              }`}
+            >
+              {filter}
+            </button>
+          ))}
         </div>
       </div>
 
-      {/* ─── 에디토리얼 그리드 ─── */}
-      <div className="content-grid pt-12">
-        <p className="small-label mb-8 text-slate-400">
-          {filteredNotes.length} / {notes.length} Notes
+      {filteredNotes.length === 0 ? (
+        <p className="py-24 text-center text-[var(--p-soft)]">
+          조건에 맞는 노트가 없습니다.
         </p>
-
-        {filteredNotes.length === 0 ? (
-          <div className="rounded-[28px] border border-dashed border-slate-300 bg-white/60 py-24 text-center">
-            <p className="section-title text-slate-400">
-              조건에 맞는 노트가 없습니다.
-            </p>
-            <p className="body-copy mt-3">
-              검색어나 필터를 바꿔 다시 시도해 보세요.
-            </p>
-          </div>
-        ) : (
-          <div className="flex flex-col gap-6">
-            {featured ? (
-              <MotionBlock>
-                <KnowledgeCard
-                  note={featured}
-                  onOpen={setOpenSlug}
-                  onKeywordSelect={handleKeywordSelect}
-                  featured
-                />
-              </MotionBlock>
-            ) : null}
-
-            {rest.length ? (
-              <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
-                {rest.map((note, index) => (
-                  <MotionBlock
-                    key={note.slug}
-                    delay={Math.min(index * 0.05, 0.3)}
-                  >
-                    <KnowledgeCard
-                      note={note}
-                      onOpen={setOpenSlug}
-                      onKeywordSelect={handleKeywordSelect}
-                    />
-                  </MotionBlock>
-                ))}
-              </div>
-            ) : null}
-          </div>
-        )}
-      </div>
+      ) : (
+        <>
+          {visible.map((note) => (
+            <KnowledgeCard key={note.slug} note={note} onOpen={setOpenSlug} />
+          ))}
+          {filteredNotes.length > limit ? (
+            <button
+              type="button"
+              onClick={() => setLimit((value) => value + PAGE)}
+              className="mx-auto mt-10 block border-b border-current pb-0.5 text-[14px] font-medium hover:text-[var(--p-accent)]"
+            >
+              더 보기 ({filteredNotes.length - limit})
+            </button>
+          ) : null}
+        </>
+      )}
 
       <KnowledgeReader
         note={openNote}
