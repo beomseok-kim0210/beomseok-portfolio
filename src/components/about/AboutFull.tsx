@@ -23,7 +23,7 @@ function ChipList({ items }: { items: readonly string[] }) {
       {items.map((item) => (
         <span
           key={item}
-          className="max-w-full break-words md:whitespace-nowrap rounded-[8px] border border-slate-200 bg-white px-3.5 py-2 text-[17px] font-semibold text-slate-700"
+          className="max-w-full break-words rounded-[8px] border border-slate-200 bg-white px-3.5 py-2 text-[17px] font-semibold text-slate-700"
         >
           {item}
         </span>
