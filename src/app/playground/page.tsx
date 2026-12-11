@@ -1,11 +1,10 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { ArrowRight, Crosshair, Fingerprint, MessageSquareText, Search, ShieldCheck } from "lucide-react";
-import { SiteHeader } from "@/components/ui/SiteHeader";
+import { PaperHeader } from "@/components/ui/PaperHeader";
 import { MotionBlock } from "@/components/ui/MotionBlock";
 import { CrimeSceneDevlog } from "@/features/playground/CrimeSceneDevlog";
 import { CrimeSceneLaunchButton } from "@/features/playground/CrimeSceneLaunchButton";
-import { navItems } from "@/data/navigation";
 
 export const metadata: Metadata = {
   title: "Crime Scene Playground",
@@ -38,8 +37,8 @@ const investigationBeats = [
 
 export default function PlaygroundPage() {
   return (
-    <main>
-      <SiteHeader items={navItems} />
+    <main className="paper">
+      <PaperHeader />
 
       <section className="scene-shell knowledge-hero-band min-h-screen">
         <div className="content-grid relative z-10 pb-24 pt-32 md:pt-40">

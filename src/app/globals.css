@@ -302,7 +302,7 @@ input:focus-visible {
 .glass-nav { transition: background-color .35s ease, border-color .35s ease; }
 .glass-nav[data-tone="dark"] { background: rgba(5, 8, 15, 0.55); border-bottom-color: rgba(200, 214, 238, 0.07); }
 .glass-nav[data-tone="dark"] a { color: #aeb9c6; }
-.glass-nav[data-tone="dark"] a:hover, .glass-nav[data-tone="dark"] a[href="/#hero"] { color: #eef2f5; }
+.glass-nav[data-tone="dark"] a:hover, .glass-nav[data-tone="dark"] a[href="/"] { color: #eef2f5; }
 
 .product-surface {
   border: 1px solid rgba(229, 231, 235, 0.86);
@@ -646,3 +646,33 @@ input:focus-visible {
 .hero-enter { animation: hero-enter .9s cubic-bezier(.22, 1, .36, 1) both; }
 .hero-enter-word { display: inline-block; animation: hero-enter-word .8s cubic-bezier(.22, 1, .36, 1) .7s both; }
 @media (prefers-reduced-motion: reduce) { .hero-enter, .hero-enter-word { animation: none; } }
+
+/* ── 3차 리메이크: 새 홈(src/features/linehome)과 같은 종이 톤 ─────────────────────────
+   상세·소개·지식·플레이그라운드의 <main class="paper"> 안에서 기존 Tailwind 색을 한 벌로 바꾼다.
+   프로젝트별 색(파랑·갈색·초록)은 강조색 하나로 모으고, 어두운 패널은 먹색으로 통일한다. */
+.paper {
+  --p-bg: #f1efea;
+  --p-ink: #141414;
+  --p-soft: #6f6b64;
+  --p-rule: rgba(20, 20, 20, 0.12);
+  --p-accent: #e2421b;
+  --p-accent-soft: rgba(226, 66, 27, 0.1);
+  --p-accent-light: #ff9d82;
+  --p-dark: #161514;
+  background-color: var(--p-bg);
+  color: var(--p-ink);
+  word-break: keep-all;
+}
+.paper .bg-\[\#FAFAFA\], .paper .bg-\[\#F8FAFC\], .paper .bg-\[\#FFF9F7\] { background-color: var(--p-bg); }
+.paper .bg-\[\#FFF4EF\], .paper .bg-\[\#FFFCFB\], .paper .bg-\[\#F0FDF4\], .paper .bg-\[\#EFF6FF\], .paper .bg-blue-100 { background-color: rgba(255, 255, 255, 0.6); }
+.paper .text-\[\#111827\] { color: var(--p-ink); }
+.paper .border-\[\#E5E7EB\], .paper .border-\[\#E2E8F0\], .paper .border-\[\#DCFCE7\], .paper .border-slate-200 { border-color: var(--p-rule); }
+.paper .text-blue-500, .paper .text-blue-600, .paper .text-blue-700, .paper .text-blue-900,
+.paper .text-\[\#8B5948\], .paper .text-\[\#15803D\], .paper .text-emerald-600 { color: var(--p-accent); }
+.paper .bg-blue-600, .paper .bg-\[\#15803D\] { background-color: var(--p-accent); }
+.paper .bg-\[\#0B1120\], .paper .bg-\[\#0b1120\], .paper .bg-\[\#070C18\], .paper .bg-\[\#0F172A\], .paper .bg-\[\#111827\] { background-color: var(--p-dark); }
+.paper .text-blue-200, .paper .text-blue-300, .paper .text-blue-400, .paper .text-sky-200, .paper .text-emerald-200 { color: var(--p-accent-light); }
+.paper .bg-blue-400, .paper .bg-\[\#60A5FA\] { background-color: var(--p-accent-light); }
+.paper .ring-blue-300 { --tw-ring-color: var(--p-accent-light); }
+.paper h1, .paper h2 { letter-spacing: -0.035em; }
+.paper.paper-dark { background-color: var(--p-dark); color: #fff; }

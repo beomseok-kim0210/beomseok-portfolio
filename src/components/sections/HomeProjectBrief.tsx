@@ -29,7 +29,7 @@ const briefs = {
     summary: "음성·텍스트 요청을 Agent가 판단하고, 답변·검색·기억 조회·로봇 행동으로 분기하는 병상 보조 서비스입니다.",
     pipeline: [["REQUEST", "음성·텍스트 요청"], ["AGENT", "Qwen 30B · LangGraph 판단"], ["ROUTING", "답변 / 검색 / 기억 / 행동"], ["ACTION", "태블릿·로봇·Watch 연동"]],
     evidence: [
-      ["기능별 요청 분기", "LangGraph StateGraph의 구조화 출력을 Text Answer·Robot Action·Tavily Search·Memory Retrieval로 연결했습니다. 로봇 행동은 여러 분기 중 하나입니다."],
+      ["기능별 요청 분기", "LangGraph StateGraph의 구조화 출력을 Text Answer·Robot Action·Tavily Search·Memory Retrieval·Nurse Call로 연결했습니다. 로봇 행동은 여러 분기 중 하나입니다."],
       ["기억의 근거 복원", "Redis는 원문·실시간 상태를, Chroma는 장기 기억의 의미 검색을 맡습니다. 기억 질문은 Chroma 검색 뒤 Redis 원문을 다시 조회합니다."],
       ["입출력 상태 분리", "TTS 완료 콜백을 상태 전환 기준으로 삼고, 말하는 동안 STT를 차단했습니다. 입력 모드에 따라 듣기 재시작 여부를 구분했습니다."],
     ],

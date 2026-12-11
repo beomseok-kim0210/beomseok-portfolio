@@ -94,7 +94,7 @@ const projectDetailEntries: ProjectDetail[] = [
         },
         {
           title: "구조화 출력 → Tool Calling 분기",
-          reason: "자유 응답만으로는 실행할 작업을 구분하기 어려웠습니다. LangGraph StateGraph에서 요청을 구조화하고 Text Answer / Robot Action / Tavily Search / Memory Retrieval로 분기해 AI 판단을 실제 행동에 연결했습니다.",
+          reason: "자유 응답만으로는 실행할 작업을 구분하기 어려웠습니다. LangGraph StateGraph에서 요청을 구조화하고 Text Answer / Robot Action / Tavily Search / Memory Retrieval / Nurse Call로 분기해 AI 판단을 실제 행동에 연결했습니다.",
         },
         {
           title: "TTS 중 STT 차단·입력 모드 분리",
@@ -127,7 +127,7 @@ const projectDetailEntries: ProjectDetail[] = [
         {
           title: "Agent Decision & Memory",
           description:
-            "구조화된 요청을 Text Answer / Robot Action / Tavily Search / Memory Retrieval로 분기했습니다. Redis는 원문·실시간 대화 상태, Chroma는 중요 내용을 chunking·embedding한 장기 기억 의미 검색을 맡아 속도와 검색 역할을 분리했습니다.",
+            "구조화된 요청을 Text Answer / Robot Action / Tavily Search / Memory Retrieval / Nurse Call로 분기했습니다. Redis는 원문·실시간 대화 상태, Chroma는 중요 내용을 chunking·embedding한 장기 기억 의미 검색을 맡아 속도와 검색 역할을 분리했습니다.",
           tech: ["Qwen 30B", "LangGraph StateGraph", "Tool Calling", "Tavily", "Redis", "Chroma"],
         },
         {

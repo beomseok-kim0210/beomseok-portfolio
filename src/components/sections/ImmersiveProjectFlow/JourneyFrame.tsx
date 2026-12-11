@@ -29,7 +29,7 @@ export function JourneyCover({ id, children }: { id: JourneyId; children: ReactN
   return <div className={s.frame} data-journey={id} style={{ "--accent": j.accent } as CSSProperties}>
     <div className={s.pin} data-header-tone="dark">
       <div className={s.card}>
-        <Link href="/#journeys" className={s.back}>← 전체 프로젝트</Link>
+        <Link href="/archive#journeys" className={s.back}>← 전체 프로젝트</Link>
         <p className={s.no}>{j.no} / PROJECT</p>
         <h1 className={s.name}>{j.name}</h1>
         <p className={s.line}>{j.line}</p>
@@ -51,11 +51,11 @@ export function JourneyNext({ id }: { id: JourneyId }) {
       ? <Link href={journeyHref(next.id)} className={s.nextCard} style={{ "--accent": next.accent } as CSSProperties}>
           <small>NEXT PROJECT</small><strong>{next.no} · {next.name}</strong><span>{next.lede}</span><em>다음 여정으로 →</em>
         </Link>
-      : <Link href="/#lab" className={s.nextCard} style={{ "--accent": "#eceae6" } as CSSProperties}>
+      : <Link href="/archive#lab" className={s.nextCard} style={{ "--accent": "#eceae6" } as CSSProperties}>
           <small>NEXT</small><strong>04 · 개인 프로젝트 갤러리</strong><span>Digital Docent · BCOS · Crime Scene — 혼자 만든 작업들을 미술관처럼 둘러봅니다.</span><em>갤러리로 →</em>
         </Link>}
     <div className={s.nextLinks}>
-      <Link href="/#journeys">← 전체 프로젝트 목차</Link>
+      <Link href="/archive#journeys">← 전체 프로젝트 목차</Link>
       <Link href={`/projects/${id}`}>{journeyOf(id).name} 상세 기록 ↗</Link>
     </div>
   </nav>;

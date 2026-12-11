@@ -1,10 +1,9 @@
 import type { Metadata } from "next";
-import { SiteHeader } from "@/components/ui/SiteHeader";
+import { PaperHeader } from "@/components/ui/PaperHeader";
 import { MotionBlock } from "@/components/ui/MotionBlock";
 import { KnowledgeBrowser } from "@/features/knowledge/KnowledgeBrowser";
 import { DesignPromptLibrary } from "@/features/knowledge/DesignPromptLibrary";
 import { StudyNotes } from "@/features/knowledge/StudyNotes";
-import { navItems } from "@/data/navigation";
 import { getKnowledgeNotes } from "@/lib/knowledge";
 
 export const metadata: Metadata = {
@@ -28,8 +27,8 @@ export default function KnowledgePage() {
   ];
 
   return (
-    <main>
-      <SiteHeader items={navItems} />
+    <main className="paper">
+      <PaperHeader />
 
       {/* ─── 다크 시네마틱 히어로 밴드 ─── */}
       <section className="scene-shell knowledge-hero-band">

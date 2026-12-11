@@ -23,9 +23,9 @@ const chat = read("src/features/docent/useDocentChat.ts");
 const playground = read("src/app/playground/page.tsx");
 const projectLayout = read("src/components/project/ProjectDetailLayout.tsx");
 
-test("global availability: root layout owns exactly one DD outside route children", () => {
-  assert.equal((layout.match(/<GlobalDocent\s*\/>/g) ?? []).length, 1);
-  assert.ok(layout.indexOf("{children}") < layout.indexOf("<GlobalDocent />"));
+test("availability: root layout owns exactly one DD gate outside route children (docent routes only)", () => {
+  assert.equal((layout.match(/<GlobalDocentGate\s*\/>/g) ?? []).length, 1);
+  assert.ok(layout.indexOf("{children}") < layout.indexOf("<GlobalDocentGate />"));
   assert.equal(playground.includes("<DocentExperience"), false);
   assert.equal(projectLayout.includes("DocentDock"), false);
 });

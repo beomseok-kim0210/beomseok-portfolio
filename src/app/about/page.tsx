@@ -12,7 +12,7 @@ import {
   aboutSnapshot,
 } from "@/data/about";
 import { navItems } from "@/data/navigation";
-import { SiteHeader } from "@/components/ui/SiteHeader";
+import { PaperHeader } from "@/components/ui/PaperHeader";
 import { ProfileImage } from "@/components/ui/ProfileImage";
 
 export const metadata: Metadata = {
@@ -46,8 +46,8 @@ function ChipList({ items }: { items: readonly string[] }) {
 
 export default function AboutPage() {
   return (
-    <main className="bg-[#FAFAFA] text-[#111827]">
-      <SiteHeader items={navItems} />
+    <main className="paper">
+      <PaperHeader />
 
       <section className="mx-auto grid max-w-[1280px] items-start gap-12 px-6 pb-24 pt-36 md:grid-cols-[1.05fr_0.95fr] md:gap-16 md:px-10 lg:px-12">
         <div className="md:pt-4">

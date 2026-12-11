@@ -70,7 +70,7 @@ export const projects: Project[] = [
       {
         title: "Agent Decision & Memory",
         description:
-          "Qwen 30B LangGraph StateGraph의 구조화 출력을 Text Answer / Robot Action / Tavily Search / Memory Retrieval로 분기했습니다. Redis는 빠른 원문·실시간 상태 조회, Chroma는 중요 내용의 장기 기억 의미 검색을 맡습니다. 기억 질문은 Chroma 검색 뒤 Redis 원문을 재조회해 답변합니다.",
+          "Qwen 30B LangGraph StateGraph의 구조화 출력을 Text Answer / Robot Action / Tavily Search / Memory Retrieval / Nurse Call로 분기했습니다. Redis는 빠른 원문·실시간 상태 조회, Chroma는 중요 내용의 장기 기억 의미 검색을 맡습니다. 기억 질문은 Chroma 검색 뒤 Redis 원문을 재조회해 답변합니다.",
         keywords: ["Qwen 30B", "LangGraph", "Tool Calling", "Tavily", "Redis", "Chroma"],
       },
     ],

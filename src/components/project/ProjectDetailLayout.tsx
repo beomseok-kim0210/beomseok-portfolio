@@ -1,7 +1,6 @@
 import Link from "next/link";
 import { ArrowLeft, ArrowRight } from "lucide-react";
-import { SiteHeader } from "@/components/ui/SiteHeader";
-import { navItems } from "@/data/navigation";
+import { PaperHeader } from "@/components/ui/PaperHeader";
 import { projectDetails } from "@/data/projectDetails";
 import { OpenGlobalDocentButton } from "@/features/docent/OpenGlobalDocentButton";
 import { CrimeSceneLaunchButton } from "@/features/playground/CrimeSceneLaunchButton";
@@ -35,19 +34,15 @@ export function ProjectDetailLayout({ project }: ProjectDetailLayoutProps) {
   const isDocentCaseStudy = project.slug === "ai-docent";
   const isCrimeSceneCaseStudy = project.slug === "crime-scene";
 
-  const mainBg = isClawDevCaseStudy
-    ? "bg-[#0B1120]"
-    : isWeddingCaseStudy
-      ? "bg-[#FFF9F7]"
-      : "bg-[#FAFAFA]";
+  const mainBg = isClawDevCaseStudy ? "paper paper-dark" : "paper";
 
   return (
-    <main className={`${mainBg} ${isClawDevCaseStudy ? "text-white" : "text-[#111827]"}`}>
-      <SiteHeader items={navItems} />
+    <main className={mainBg}>
+      <PaperHeader />
       <div className="mx-auto max-w-[1320px] px-5 md:px-8 lg:px-12">
         <div className="pt-24">
           <Link
-            href={project.personalStory ? "/#lab" : "/#journeys"}
+            href="/#projects"
             className={`inline-flex items-center gap-2 text-action transition-colors ${
               isClawDevCaseStudy
                 ? "text-slate-400 hover:text-white"
@@ -90,7 +85,7 @@ export function ProjectDetailLayout({ project }: ProjectDetailLayoutProps) {
                   읽던 흐름 그대로, 도슨트에게 질문해 보세요.
                 </h2>
                 <p className="mt-4 max-w-[58ch] text-body text-slate-300">
-                  아래 버튼은 새 채팅을 만들지 않습니다. 지금 모든 페이지에 떠 있는 하나의 도슨트 런타임을 확장합니다.
+                  아래 버튼은 새 채팅을 만들지 않습니다. 이 페이지에 떠 있는 도슨트를 그대로 확장합니다.
                 </p>
                 <div className="mt-7">
                   <OpenGlobalDocentButton label="도슨트 체험하기" />

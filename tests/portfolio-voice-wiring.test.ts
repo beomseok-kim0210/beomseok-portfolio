@@ -20,9 +20,10 @@ const head = read("src", "features", "docent", "DocentHead.tsx");
 const hook = read("src", "features", "docent", "useSupertonicVoice.ts");
 const voice = read("src", "features", "docent", "useVoice.ts");
 
-test("루트 레이아웃이 전역 도슨트를 한 번 렌더한다", () => {
-  assert.match(layout, /from "@\/features\/docent\/GlobalDocent"/);
-  assert.equal((layout.match(/<GlobalDocent\s*\/>/g) ?? []).length, 1);
+test("루트 레이아웃이 도슨트 게이트를 한 번 렌더하고, 게이트는 허용 주소에서만 도슨트를 올린다", () => {
+  assert.match(layout, /from "@\/features\/docent\/GlobalDocentGate"/);
+  assert.equal((layout.match(/<GlobalDocentGate\s*\/>/g) ?? []).length, 1);
+  assert.match(read("src/features/docent/GlobalDocentGate.tsx"), /isDocentRoute\(usePathname\(\)\) \? <GlobalDocent \/> : null/);
   assert.match(globalDocent, /<DocentRuntimeProvider>/);
 });
 
