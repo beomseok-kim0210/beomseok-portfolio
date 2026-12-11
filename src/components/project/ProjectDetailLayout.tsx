@@ -2,6 +2,7 @@ import { PaperHeader } from "@/components/ui/PaperHeader";
 import { projectDetails } from "@/data/projectDetails";
 import { OpenGlobalDocentButton } from "@/features/docent/OpenGlobalDocentButton";
 import type { IconKey } from "@/features/linehome/content";
+import { pitches } from "@/features/linehome/pitch";
 import { ProjectStory } from "@/features/linehome/ProjectStory";
 import { CrimeSceneLaunchButton } from "@/features/playground/CrimeSceneLaunchButton";
 import type { ProjectDetail } from "@/types/portfolio";
@@ -34,7 +35,7 @@ const ICON: Record<string, IconKey> = {
 const ORDER = ["ai-docent", "bcos", "armi", "crime-scene", "hangarae", "wedding"];
 
 /**
- * 상세 페이지 (3차 리메이크): 위쪽은 선 한 줄로 읽는 요약(문제 → 결정 → 검증 → 결과),
+ * 상세 페이지 (3차 리메이크): 위쪽은 한 프로젝트 = 한 메시지(주장 → 문제 → 한 수 → 증거 → 내 몫),
  * 기존의 긴 본문은 맨 아래 "자세한 기록"에 접어 둔다.
  */
 export function ProjectDetailLayout({ project }: ProjectDetailLayoutProps) {
@@ -42,6 +43,16 @@ export function ProjectDetailLayout({ project }: ProjectDetailLayoutProps) {
   const nextSlug = project.slug === "claw-dev" ? "bcos" : ORDER[(at + 1) % ORDER.length];
   const nextProject = projectDetails.find((item) => item.slug === nextSlug) ?? projectDetails[0];
   const brief = project.brief;
+  const pitch = pitches[project.slug] ?? {
+    claim: project.problemQuestion,
+    problem: brief?.problem ?? project.description,
+    move: brief?.decisions[0]?.title ?? "",
+    proof: {
+      value: brief?.validation[0]?.value ?? "",
+      label: brief?.validation[0]?.label ?? "",
+    },
+    mine: brief?.role.personal[0] ?? project.role[0] ?? "",
+  };
 
   const full =
     project.slug === "claw-dev" ? (
@@ -74,15 +85,16 @@ export function ProjectDetailLayout({ project }: ProjectDetailLayoutProps) {
         label={project.label}
         title={project.title}
         status={brief?.status}
-        question={project.problemQuestion}
-        problem={brief?.problem ?? project.description}
+        claim={pitch.claim}
+        problem={pitch.problem}
+        move={pitch.move}
+        proof={pitch.proof}
+        mine={pitch.mine}
         decisions={brief?.decisions ?? []}
         validation={brief?.validation ?? []}
-        result={brief?.result ?? project.result[0] ?? ""}
         role={brief?.role.personal ?? project.role}
         tech={project.techStack}
         videoSrc={project.media.videoSrc}
-        videoCaption={project.media.videoSrc ? project.media.caption : undefined}
         links={project.personalStory?.links}
         next={{ href: `/projects/${nextProject.slug}`, title: nextProject.title }}
         action={

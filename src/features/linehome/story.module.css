@@ -432,3 +432,42 @@
     transition: none;
   }
 }
+
+/* 한 프로젝트 = 한 메시지: 증거는 숫자 하나만 크게 */
+.proof {
+  margin: 14px 0 0;
+  font-size: clamp(2.6rem, 6.4vw, 6rem);
+  font-weight: 600;
+  letter-spacing: -0.055em;
+  line-height: 1.02;
+  color: var(--accent);
+  font-variant-numeric: tabular-nums;
+  overflow-wrap: anywhere;
+}
+.proofLabel {
+  margin: 16px 0 0;
+  max-width: 30em;
+  font-size: 14px;
+  line-height: 1.6;
+  color: var(--soft);
+}
+/* 접힌 기록의 머리: 결정 · 검증 · 맡은 일 */
+.record {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 48px;
+  max-width: 1160px;
+  margin: 0 auto;
+  padding: 48px 0 64px;
+}
+.record .tech {
+  justify-content: flex-start;
+  margin-top: 22px;
+}
+@media (max-width: 1023px) {
+  .record {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 40px;
+    padding: 36px 0 48px;
+  }
+}
