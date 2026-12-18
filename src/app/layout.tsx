@@ -58,6 +58,12 @@ export default function RootLayout({
   return (
     <html lang="ko" className={display.variable} suppressHydrationWarning>
       <head>
+        {/* 한글 본문 폰트. 동적 서브셋 CSS는 CDN에서, 글리프는 쓰이는 범위만 받는다. */}
+        <link rel="preconnect" href="https://cdn.jsdelivr.net" crossOrigin="anonymous" />
+        <link
+          rel="stylesheet"
+          href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.css"
+        />
         {/* Docent view before first paint (same rule as globalDocentState): the floating docent's
             reserved overlay is known up front, so layouts that avoid it never shift (CLS). */}
         <script dangerouslySetInnerHTML={{ __html: `try{var v=localStorage.getItem("portfolio:ai-docent:view-state");if(v==="expanded")v="docked";if(v!=="minimized"&&v!=="docked"&&v!=="fullscreen")v=innerWidth>=1280?"docked":"minimized";document.documentElement.dataset.globalDocentView=v}catch(e){}` }} />
