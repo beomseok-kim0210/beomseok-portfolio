@@ -1,0 +1,60 @@
+.top {
+  position: fixed;
+  inset: 0 0 auto 0;
+  z-index: 50;
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 20px 28px;
+  pointer-events: none;
+}
+.pill {
+  pointer-events: auto;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  height: 36px;
+  padding: 0 16px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.72);
+  backdrop-filter: blur(10px);
+  color: #141414;
+  font-size: 13px;
+  font-weight: 500;
+  letter-spacing: -0.01em;
+  text-decoration: none;
+  white-space: nowrap;
+}
+nav.pill {
+  gap: 18px;
+}
+.pill a {
+  color: #4a4741;
+  text-decoration: none;
+  transition: color 0.2s;
+}
+.pill a:hover {
+  color: #e2421b;
+}
+.mark {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: #e2421b;
+}
+@media (max-width: 640px) {
+  .top {
+    padding: 12px;
+  }
+  .pill {
+    padding: 0 12px;
+    font-size: 12px;
+  }
+  nav.pill {
+    gap: 12px;
+  }
+  .pill:first-child {
+    font-size: 0;
+    gap: 0;
+  }
+}

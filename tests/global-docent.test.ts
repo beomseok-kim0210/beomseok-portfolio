@@ -23,9 +23,9 @@ const chat = read("src/features/docent/useDocentChat.ts");
 const playground = read("src/app/playground/page.tsx");
 const projectLayout = read("src/components/project/ProjectDetailLayout.tsx");
 
-test("global availability: root layout owns exactly one DD outside route children", () => {
-  assert.equal((layout.match(/<GlobalDocent\s*\/>/g) ?? []).length, 1);
-  assert.ok(layout.indexOf("{children}") < layout.indexOf("<GlobalDocent />"));
+test("availability: root layout owns exactly one DD gate outside route children (docent routes only)", () => {
+  assert.equal((layout.match(/<GlobalDocentGate\s*\/>/g) ?? []).length, 1);
+  assert.ok(layout.indexOf("{children}") < layout.indexOf("<GlobalDocentGate />"));
   assert.equal(playground.includes("<DocentExperience"), false);
   assert.equal(projectLayout.includes("DocentDock"), false);
 });
@@ -64,7 +64,7 @@ test("hints are deterministic, section-specific, and limited to meaningful proje
 test("authored hint facts match canonical data", () => {
   const hangarae = read("src/data/hangaraeCaseStudy.ts");
   const armi = read("src/data/armiCaseStudy.ts");
-  for (const fact of ["66,950", "20,507", "0.447", "0.982", "18개 keypoint"]) {
+  for (const fact of ["66,950", "20,507", "0.447", "0.982", "21개 keypoint"]) {
     assert.ok(hangarae.includes(fact), `missing canonical Hangarae fact: ${fact}`);
   }
   for (const fact of ["connectionState", "subscriptionState", "활성 sessionId", "gRPC", "Robot State Event"]) {

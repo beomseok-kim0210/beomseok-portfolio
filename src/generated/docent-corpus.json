@@ -1,9 +1,9 @@
 {
  "schemaVersion": 1,
  "kind": "docent-corpus-snapshot",
- "packageId": "dd-curated-2026-10-01-v5.2-hybrid-deployed",
- "sourceHash": "fa90fe819efe2ecc2abbc7052d49f7d229eb57d3024085baf9e111d8278db8e3",
- "builtAt": "2026-10-01T10:04:44.721Z",
+ "packageId": "dd-curated-2026-12-21-v5.5-korail-ver3",
+ "sourceHash": "29a1d77b1dcff5bf0d6a2f5b790c26f4a09a4701244a655ad751c212e6620cf5",
+ "builtAt": "2026-12-21T12:49:03.958Z",
  "entities": [
   {
    "id": "portfolio-site",
@@ -121,6 +121,24 @@
    "status": "current",
    "lifecycle": "done",
    "public": true
+  },
+  {
+   "id": "korail",
+   "canonicalName": "KORAIL 안전교육 영상 에이전트",
+   "aliases": [
+    "korail",
+    "코레일",
+    "한국철도공사",
+    "철도공사",
+    "안전교육 영상",
+    "안전교육 영상 에이전트",
+    "사고보고서 영상",
+    "일경험 프로젝트"
+   ],
+   "type": "project",
+   "status": "current",
+   "lifecycle": "done",
+   "public": true
   }
  ],
  "chunks": [
@@ -160,7 +178,7 @@
    "status": "current",
    "public": true,
    "title": "ARMI · architecture",
-   "content": "사용자 요청은 Spring Boot 서버를 거쳐 AI Agent로 전달되고, Qwen 30B 기반 Agent가 요청을 구조화해 Text Answer, Robot Action, Tavily Search, Memory Retrieval 중 필요한 경로로 분기한다.",
+   "content": "사용자 요청은 Spring Boot 서버를 거쳐 AI Agent로 전달되고, Qwen 30B 기반 Agent가 요청을 구조화해 Text Answer(일반 답변), Tavily Search(검색), Memory Retrieval(기억), Robot Action(로봇 행동), 간호사 호출의 다섯 경로 중 필요한 곳으로 분기한다.",
    "provenance": [
     {
      "sourceType": "notion",
@@ -3312,7 +3330,7 @@
    "status": "current",
    "public": true,
    "title": "행가래 · result",
-   "content": "현재 public portfolio data는 행가래를 SSAFY 프로젝트 대회 1위 수상 프로젝트로 표시한다.",
+   "content": "행가래는 SSAFY 14기 공통 프로젝트(6인 팀, 2026.01–02)에서 1위를 받았다.",
    "provenance": [
     {
      "sourceType": "github",
@@ -3335,8 +3353,30 @@
    "status": "current",
    "public": true,
    "title": "행가래 · 3d",
-   "content": "Depth Camera 좌표를 Three.js에 그대로 넣으면 축 방향, 원점, scale이 달라 움직임이 왜곡됐다. 카메라→렌더링 좌표 변환 계층에서 축 보정, 사용자/캐릭터 중심 정규화, scale 조정, interpolation, 관절 회전 제한을 적용해 센서 좌표와 화면 좌표를 분리했다.",
+   "content": "Depth Camera 좌표를 Three.js 에 그대로 넣으면 축 방향이 달라 움직임이 왜곡된다. 치료사용 실패 재생 화면(Pose3D)은 표시를 위해 (x, -y, -z) 축 변환과 bounds 기반 framing 을 쓴다. 이것은 화면 표시용 변환이며, 센서의 임상 좌표계 calibration 이나 환자 기준 원점 정규화는 원본 저장소의 처리 경로에서 확인되지 않았다.",
    "provenance": [
+    {
+     "sourceType": "notion",
+     "sourceKey": "notion:181f0a8e537e1c20",
+     "notionSection": "2026-10-11 원본 저장소 감사"
+    },
+    {
+     "sourceType": "notion",
+     "sourceKey": "notion:b2c428b5b3ba57fb",
+     "notionSection": "2026-10-11 Source Audit 정정"
+    },
+    {
+     "sourceType": "github",
+     "sourceKey": "github:939d8d5567e578fb",
+     "repository": "Hang-ga-rae/aiot-rehab-assistant",
+     "path": "/",
+     "sourceRevision": "master@d8e857fb19a701053a151fbfd3ea7ca1ac097c6c"
+    },
+    {
+     "sourceType": "notion",
+     "sourceKey": "notion:5c2ba6b821080a87",
+     "notionSection": "실제 Depth → XYZ 경로 · 중요한 한계 · 제품 시각화 연결"
+    },
     {
      "sourceType": "github",
      "sourceKey": "github:1133bf82242bc499",
@@ -3345,8 +3385,8 @@
      "sourceRevision": "master@0441df9518ffd5ab6d54b490c0f72880a2948f6d"
     }
    ],
-   "claimStatus": "implemented",
-   "verificationLevel": "source-supported",
+   "claimStatus": "implemented_and_verified",
+   "verificationLevel": "verified",
    "priority": "high",
    "label": "3d"
   },
@@ -3358,17 +3398,38 @@
    "status": "current",
    "public": true,
    "title": "행가래 · sensing",
-   "content": "Depth Camera 3D 좌표는 같은 자세에서도 조명·거리·가림 등에 따라 흔들려 단일 프레임 판정이 오답 피드백으로 이어질 수 있었다. 급격한 변화 이상치 처리, 최근 N프레임 평균, 관절 각도와 좌표의 결합, 일시 누락 시 이전 정상값 유지 같은 방법으로 센서 noise를 사용자 피드백에서 완충했다.",
+   "content": "Depth Camera 3D 좌표는 같은 자세에서도 조명·거리·가림 등에 따라 흔들려 단일 프레임 판정이 오답 피드백으로 이어질 수 있었다. 원본 저장소의 실제 처리는 keypoint 주변 Depth patch 를 robust 하게 샘플링해 깊이를 구하고, x·y·z 축마다 One Euro filter 를 적용해 흔들림을 줄이는 방식이다. 유효하지 않은 Depth 는 값을 꾸며 넣지 않고 null 로 보낸다.",
    "provenance": [
     {
      "sourceType": "notion",
+     "sourceKey": "notion:181f0a8e537e1c20",
+     "notionSection": "2026-10-11 원본 저장소 감사"
+    },
+    {
+     "sourceType": "notion",
+     "sourceKey": "notion:b2c428b5b3ba57fb",
+     "notionSection": "2026-10-11 Source Audit 정정"
+    },
+    {
+     "sourceType": "github",
+     "sourceKey": "github:939d8d5567e578fb",
+     "repository": "Hang-ga-rae/aiot-rehab-assistant",
+     "path": "/",
+     "sourceRevision": "master@d8e857fb19a701053a151fbfd3ea7ca1ac097c6c"
+    },
+    {
+     "sourceType": "notion",
+     "sourceKey": "notion:5c2ba6b821080a87",
+     "notionSection": "실제 Depth → XYZ 경로 · 중요한 한계 · 제품 시각화 연결"
+    },
+    {
+     "sourceType": "notion",
      "sourceKey": "notion:080629d863568224",
-     "notionSection": "Depth Camera 3D 좌표 흔들림",
-     "nativeVerification": "unverified"
+     "notionSection": "2026-10-11 핵심 정정"
     }
    ],
-   "claimStatus": "implemented_or_documented_feedback_logic",
-   "verificationLevel": "source-supported",
+   "claimStatus": "implemented_and_verified",
+   "verificationLevel": "verified",
    "priority": "high",
    "label": "sensing"
   },
@@ -3432,13 +3493,24 @@
    "status": "current",
    "public": true,
    "title": "행가래 · modeling",
-   "content": "기존 모델이 재활 보행에 필요한 발가락·뒤꿈치 포인트를 충분히 잡지 못해 threshold만 조정하지 않고 데이터 문제로 재정의했다. 66,950장 중 20,507장의 발 데이터를 직접 선별·수동 라벨링하고 YOLOv11-M을 재학습했다.",
+   "content": "기존 모델이 재활 보행에 필요한 발가락·뒤꿈치 포인트를 충분히 잡지 못해 threshold만 조정하지 않고 데이터 문제로 재정의했다. COCO 17 에 좌우 뒤꿈치·엄지발가락 4개를 더한 21-keypoint 스키마를 두고, MMPose WholeBody 결과에서 21개 포인트를 뽑는 pseudo-labeling·검수 흐름으로 학습 데이터를 만든 뒤 YOLO11m-pose 를 커스텀 학습했다. 학습 notebook 저장 출력에서 입력 이미지는 20,507장으로 확인된다. 이 20,507장 전체를 직접 수동 라벨링한 것은 아니다.",
    "provenance": [
     {
      "sourceType": "notion",
+     "sourceKey": "notion:181f0a8e537e1c20",
+     "notionSection": "2026-10-11 원본 저장소 감사"
+    },
+    {
+     "sourceType": "notion",
      "sourceKey": "notion:b2c428b5b3ba57fb",
-     "notionSection": "해결 과정",
-     "nativeVerification": "unverified"
+     "notionSection": "2026-10-11 Source Audit 정정"
+    },
+    {
+     "sourceType": "github",
+     "sourceKey": "github:939d8d5567e578fb",
+     "repository": "Hang-ga-rae/aiot-rehab-assistant",
+     "path": "/",
+     "sourceRevision": "master@d8e857fb19a701053a151fbfd3ea7ca1ac097c6c"
     },
     {
      "sourceType": "github",
@@ -3448,8 +3520,8 @@
      "sourceRevision": "master@0441df9518ffd5ab6d54b490c0f72880a2948f6d"
     }
    ],
-   "claimStatus": "implemented_and_measured",
-   "verificationLevel": "source-supported",
+   "claimStatus": "implemented_and_verified",
+   "verificationLevel": "verified",
    "priority": "high",
    "label": "modeling"
   },
@@ -3511,17 +3583,33 @@
    "status": "current",
    "public": true,
    "title": "행가래 · edge-runtime",
-   "content": "Jetson Nano에서 카메라 모든 프레임을 동일하게 YOLO 추론→Depth 처리→Redis 전송→웹 반영하려 하면 한 단계의 지연이 전체 피드백 latency로 누적됐다. 서비스가 필요한 것은 모든 과거 프레임이 아니라 현재 자세이므로 입력 처리량과 검출 범위를 줄이고 최신 좌표를 우선하는 방향으로 파이프라인을 조정했다.",
+   "content": "엣지 장치(저장소 문서상 Jetson Orin Nano — 실제 배포 하드웨어는 감사에서 실행 검증하지 않았다)에서 카메라 모든 프레임을 동일하게 YOLO 추론→Depth 처리→전송→웹 반영하려 하면 한 단계의 지연이 전체 피드백 latency로 누적됐다. 서비스가 필요한 것은 모든 과거 프레임이 아니라 현재 자세이므로, 실시간 화면 경로에서는 입력 처리량과 검출 범위를 줄이고 최신 좌표를 우선하는 방향으로 조정했다.",
    "provenance": [
     {
      "sourceType": "notion",
+     "sourceKey": "notion:181f0a8e537e1c20",
+     "notionSection": "2026-10-11 원본 저장소 감사"
+    },
+    {
+     "sourceType": "notion",
+     "sourceKey": "notion:b2c428b5b3ba57fb",
+     "notionSection": "2026-10-11 Source Audit 정정"
+    },
+    {
+     "sourceType": "github",
+     "sourceKey": "github:939d8d5567e578fb",
+     "repository": "Hang-ga-rae/aiot-rehab-assistant",
+     "path": "/",
+     "sourceRevision": "master@d8e857fb19a701053a151fbfd3ea7ca1ac097c6c"
+    },
+    {
+     "sourceType": "notion",
      "sourceKey": "notion:080629d863568224",
-     "notionSection": "Jetson Nano YOLO 추론 성능 한계",
-     "nativeVerification": "unverified"
+     "notionSection": "2026-10-11 핵심 정정"
     }
    ],
    "claimStatus": "analyzed_and_implemented_direction",
-   "verificationLevel": "source-supported",
+   "verificationLevel": "verified",
    "priority": "high",
    "label": "edge-runtime"
   },
@@ -3533,13 +3621,29 @@
    "status": "current",
    "public": true,
    "title": "행가래 · realtime",
-   "content": "실시간 화면에서 늦게 도착한 오래된 좌표를 순서대로 모두 반영하면 현재 사용자의 자세와 화면이 어긋날 수 있다. timestamp를 기준으로 최신성이 떨어지는 데이터를 버리고 '현재 상태를 가장 잘 나타내는 좌표'를 우선하는 전략을 사용했다.",
+   "content": "실시간 화면에서 늦게 도착한 오래된 좌표를 순서대로 모두 반영하면 현재 사용자의 자세와 화면이 어긋날 수 있다. 그래서 실시간 화면 경로에서는 timestamp 를 기준으로 최신성이 떨어지는 데이터를 버리고 현재 상태를 가장 잘 나타내는 좌표를 우선했다. 다만 시스템 전체가 최신값만 쓰는 구조는 아니다 — HTTP bounded FIFO, Redis stream·raw·aggregates, SSE, WebRTC 영상이 함께 있고, Try 종료 후 서버 집계로 성공/실패를 판정하는 경로는 실시간 게임 반응 경로와 분리돼 있다.",
    "provenance": [
     {
      "sourceType": "notion",
+     "sourceKey": "notion:181f0a8e537e1c20",
+     "notionSection": "2026-10-11 원본 저장소 감사"
+    },
+    {
+     "sourceType": "notion",
+     "sourceKey": "notion:b2c428b5b3ba57fb",
+     "notionSection": "2026-10-11 Source Audit 정정"
+    },
+    {
+     "sourceType": "github",
+     "sourceKey": "github:939d8d5567e578fb",
+     "repository": "Hang-ga-rae/aiot-rehab-assistant",
+     "path": "/",
+     "sourceRevision": "master@d8e857fb19a701053a151fbfd3ea7ca1ac097c6c"
+    },
+    {
+     "sourceType": "notion",
      "sourceKey": "notion:080629d863568224",
-     "notionSection": "Jetson Nano YOLO 추론 성능 한계",
-     "nativeVerification": "unverified"
+     "notionSection": "2026-10-11 핵심 정정"
     },
     {
      "sourceType": "github",
@@ -3550,7 +3654,7 @@
     }
    ],
    "claimStatus": "implemented_design",
-   "verificationLevel": "source-supported",
+   "verificationLevel": "verified",
    "priority": "normal",
    "label": "realtime"
   },
@@ -3562,19 +3666,24 @@
    "status": "current",
    "public": true,
    "title": "행가래 · modeling",
-   "content": "YOLOv11-M 재학습 후 Precision은 0.447→0.982, mAP50은 0.872→0.988, mAP50-95는 0.747→0.925로 기록됐다. 이는 발 포인트 인식 개선 실험의 모델 지표이며 사용자 재활 치료 효과를 의미하는 수치는 아니다.",
+   "content": "Precision 0.447→0.982, mAP50 0.872→0.988, mAP50-95 0.747→0.925 는 기본 17점 모델과 팀원들과 함께 튜닝한 21점 모델을 비교한 모델 평가 지표다. 사용자 재활 치료 효과나 시스템 전체 성능을 뜻하지 않는다. 학습 데이터는 원천 이미지 66,950장 중 선별한 20,507장이다. 30fps는 카메라 설정값이며 end-to-end 지연을 기록한 성능 로그는 없다.",
    "provenance": [
     {
      "sourceType": "notion",
-     "sourceKey": "notion:b2c428b5b3ba57fb",
-     "notionSection": "결과",
-     "nativeVerification": "unverified"
+     "sourceKey": "notion:181f0a8e537e1c20",
+     "notionSection": "2026-10-11 원본 저장소 감사"
     },
     {
      "sourceType": "notion",
-     "sourceKey": "notion:181f0a8e537e1c20",
-     "notionSection": "정량 성과",
-     "nativeVerification": "unverified"
+     "sourceKey": "notion:b2c428b5b3ba57fb",
+     "notionSection": "2026-10-11 Source Audit 정정"
+    },
+    {
+     "sourceType": "github",
+     "sourceKey": "github:939d8d5567e578fb",
+     "repository": "Hang-ga-rae/aiot-rehab-assistant",
+     "path": "/",
+     "sourceRevision": "master@d8e857fb19a701053a151fbfd3ea7ca1ac097c6c"
     },
     {
      "sourceType": "github",
@@ -3584,8 +3693,8 @@
      "sourceRevision": "master@0441df9518ffd5ab6d54b490c0f72880a2948f6d"
     }
    ],
-   "claimStatus": "measured_model_metrics",
-   "verificationLevel": "source-supported",
+   "claimStatus": "reported_not_code_verified",
+   "verificationLevel": "verified",
    "priority": "high",
    "label": "modeling"
   },
@@ -3597,12 +3706,24 @@
    "status": "current",
    "public": true,
    "title": "행가래 · result",
-   "content": "발 데이터 66,950장 중 20,507장을 선별·라벨링하고 YOLOv11-M을 재학습한 결과 Precision은 0.447에서 0.982, mAP50은 0.872에서 0.988, mAP50-95는 0.747에서 0.925로 개선됐다.",
+   "content": "행가래 AI 저장소 README 결과표(테스트 1,267장)에는 기본 17점 YOLO11m-pose 대비 21점 커스텀 학습 모델의 mAP50 0.872→0.988, mAP50-95 0.747→0.925 가 기록돼 있다. 팀원들과 함께 진행한 모델 튜닝 당시 코드로 확인한 결과다.",
    "provenance": [
     {
      "sourceType": "notion",
      "sourceKey": "notion:181f0a8e537e1c20",
-     "notionSection": "정량 성과 정리"
+     "notionSection": "2026-10-11 원본 저장소 감사"
+    },
+    {
+     "sourceType": "notion",
+     "sourceKey": "notion:b2c428b5b3ba57fb",
+     "notionSection": "2026-10-11 Source Audit 정정"
+    },
+    {
+     "sourceType": "github",
+     "sourceKey": "github:939d8d5567e578fb",
+     "repository": "Hang-ga-rae/aiot-rehab-assistant",
+     "path": "/",
+     "sourceRevision": "master@d8e857fb19a701053a151fbfd3ea7ca1ac097c6c"
     },
     {
      "sourceType": "github",
@@ -3612,7 +3733,7 @@
      "sourceRevision": "master@0441df9518ffd5ab6d54b490c0f72880a2948f6d"
     }
    ],
-   "claimStatus": "measured",
+   "claimStatus": "reported_not_code_verified",
    "verificationLevel": "verified",
    "priority": "high",
    "label": "result"
@@ -3676,15 +3797,32 @@
    "status": "current",
    "public": true,
    "title": "행가래 · architecture",
-   "content": "행가래 프론트는 keypoint 18개, 프레임당 좌표 54개를 바탕으로 동작 상태를 판단하고 필요한 값만 화면과 3D 피드백에 반영해 실시간성과 안정성을 함께 고려했다.",
+   "content": "행가래는 21개 keypoint(COCO 17 + 좌우 뒤꿈치·엄지발가락 4)로 관절을 표현하며, 유효한 관절마다 x·y·z 와 confidence 를 보낸다. 모든 관절이 유효할 때 공간 좌표는 최대 63개(21×3)이며, 결측이거나 유효하지 않은 Depth 는 null 이라 매 프레임 63개가 보장되지는 않는다. 프론트는 이 값으로 동작 상태를 판단하고 필요한 값만 화면과 3D 피드백에 반영했다.",
    "provenance": [
     {
      "sourceType": "notion",
      "sourceKey": "notion:181f0a8e537e1c20",
-     "notionSection": "좌표 데이터 시각화"
+     "notionSection": "2026-10-11 원본 저장소 감사"
+    },
+    {
+     "sourceType": "notion",
+     "sourceKey": "notion:b2c428b5b3ba57fb",
+     "notionSection": "2026-10-11 Source Audit 정정"
+    },
+    {
+     "sourceType": "github",
+     "sourceKey": "github:939d8d5567e578fb",
+     "repository": "Hang-ga-rae/aiot-rehab-assistant",
+     "path": "/",
+     "sourceRevision": "master@d8e857fb19a701053a151fbfd3ea7ca1ac097c6c"
+    },
+    {
+     "sourceType": "notion",
+     "sourceKey": "notion:5c2ba6b821080a87",
+     "notionSection": "실제 Depth → XYZ 경로 · 중요한 한계 · 제품 시각화 연결"
     }
    ],
-   "claimStatus": "implemented",
+   "claimStatus": "implemented_and_verified",
    "verificationLevel": "verified",
    "priority": "normal",
    "label": "architecture"
@@ -3741,26 +3879,75 @@
    "status": "current",
    "public": true,
    "title": "행가래 · role",
-   "content": "행가래에서 김범석의 기여는 프론트/3D에만 한정되지 않는다. React·Three.js 피드백 UI와 함께 20,507장 발 데이터 선별·수동 라벨링, YOLOv11-M fine-tuning, 온디바이스 모델 선택·성능 분석에도 참여한 것으로 별도 경험 기록에 명시돼 있다.",
+   "content": "행가래에서 김범석의 기여는 프론트/3D에만 한정되지 않는다. React·Three.js 피드백 UI와 치료사용 3D 재생을 직접 구현했고, 팀원들과 함께 발 keypoint 데이터 선별·검수와 YOLO11m-pose 모델 튜닝(학습·검증), 온디바이스 모델 선택·성능 분석에 참여했다. 지식 증류와 TensorRT 변환은 팀원이 맡았다. 학습 데이터는 MMPose 기반 pseudo-labeling·검수 흐름으로 만들어졌으므로 20,507장 전체를 직접 수동 라벨링했다고 말하지 않는다. 개인이 직접 검수·수정한 양은 별도 자료로 확정되지 않았다.",
    "provenance": [
     {
      "sourceType": "notion",
      "sourceKey": "notion:181f0a8e537e1c20",
-     "notionSection": "내가 맡은 역할",
-     "nativeVerification": "unverified"
+     "notionSection": "2026-10-11 원본 저장소 감사"
     },
     {
      "sourceType": "notion",
      "sourceKey": "notion:b2c428b5b3ba57fb",
-     "notionSection": "역할 및 기여",
-     "nativeVerification": "unverified"
+     "notionSection": "2026-10-11 Source Audit 정정"
+    },
+    {
+     "sourceType": "github",
+     "sourceKey": "github:939d8d5567e578fb",
+     "repository": "Hang-ga-rae/aiot-rehab-assistant",
+     "path": "/",
+     "sourceRevision": "master@d8e857fb19a701053a151fbfd3ea7ca1ac097c6c"
     }
    ],
    "claimStatus": "cross_referenced_role",
-   "verificationLevel": "cross-referenced",
+   "verificationLevel": "verified",
    "priority": "high",
    "notes": "canonical main page는 frontend/3D 중심, 별도 AI 경험 페이지는 modeling 기여를 명시함.",
    "label": "role"
+  },
+  {
+   "id": "hangarae-technology-stack",
+   "entityId": "hangarae",
+   "projectId": "hangarae",
+   "factType": "technology",
+   "status": "current",
+   "public": true,
+   "title": "행가래 · technology",
+   "content": "행가래의 기술 구성(원본 저장소 감사 기준): 비전 입력은 RealSense 컬러·Depth 를 같은 픽셀 격자로 정렬하고, 포즈 인식은 YOLO11m-pose 기반으로 21개 keypoint(COCO 17 + 좌우 뒤꿈치·엄지발가락 4)를 커스텀 학습했다. 학습 데이터는 MMPose WholeBody 결과에서 21개 포인트를 뽑는 pseudo-labeling·검수 흐름으로 만들었고, 추론은 TensorRT 런타임으로 돌린다. 3D 좌표는 2D keypoint 주변 Depth 를 샘플링해 pinhole 식으로 x·y·z 를 만든 뒤 One Euro filter 로 안정화한다. IMU·load cell 센서 데이터도 함께 쓰며, 하체 게임은 load cell 힘 값이 게임 반응을 제어한다. 데이터 전달에는 HTTP bounded FIFO, Redis(stream·latest·raw·aggregates), SSE, WebRTC 영상이 함께 쓰인다. 프론트는 React, 환자용 게임은 Three.js, 치료사용 실패 재생 화면(Pose3D)은 React Three Fiber 로 만들었다.",
+   "provenance": [
+    {
+     "sourceType": "notion",
+     "sourceKey": "notion:181f0a8e537e1c20",
+     "notionSection": "개요 · 좌표 데이터 시각화 (2026-10-11 원본 저장소 감사)"
+    },
+    {
+     "sourceType": "notion",
+     "sourceKey": "notion:5c2ba6b821080a87",
+     "notionSection": "메타데이터 · 실제 Depth → XYZ 경로 · 제품 시각화 연결"
+    },
+    {
+     "sourceType": "notion",
+     "sourceKey": "notion:b2c428b5b3ba57fb",
+     "notionSection": "VERIFIED"
+    },
+    {
+     "sourceType": "notion",
+     "sourceKey": "notion:080629d863568224",
+     "notionSection": "2026-10-11 핵심 정정"
+    },
+    {
+     "sourceType": "github",
+     "sourceKey": "github:939d8d5567e578fb",
+     "repository": "Hang-ga-rae/aiot-rehab-assistant",
+     "path": "/",
+     "sourceRevision": "master@d8e857fb19a701053a151fbfd3ea7ca1ac097c6c"
+    }
+   ],
+   "claimStatus": "implemented_and_verified",
+   "verificationLevel": "verified",
+   "priority": "high",
+   "notes": "엣지 장치는 저장소 문서상 Jetson Orin Nano 이지만 실제 배포 하드웨어는 정적 감사에서 실행 검증하지 않았다 — 본문에 넣지 않았다. 배포 engine/weight 는 저장소에 없다. 개인 기여 범위는 이 조각이 말하지 않는다(역할 조각 참고).",
+   "label": "technology"
   },
   {
    "id": "hangarae-yolo-depth-role-split",
@@ -3770,8 +3957,30 @@
    "status": "current",
    "public": true,
    "title": "행가래 · architecture",
-   "content": "YOLO의 2D bounding box와 Depth Camera의 3D 관절 좌표를 같은 역할로 쓰지 않았다. YOLO는 사용자/관심 영역을 안정적으로 찾는 데 사용하고, 실제 자세 판정은 Depth 기반 관절 좌표·상대 위치·각도를 중심으로 수행하도록 역할을 분리했다.",
+   "content": "2D 관절 위치는 모델이, 깊이는 센서가 맡도록 역할을 나눴다. YOLO Pose 가 21개 2D keypoint 의 위치(u, v)와 confidence 를 내고, 컬러에 정렬된 RealSense Depth 에서 각 keypoint 주변 깊이를 구해 pinhole 식으로 3D 좌표를 만든다. 자세 판정은 이렇게 만든 관절 좌표와 관절 각도를 바탕으로 한다.",
    "provenance": [
+    {
+     "sourceType": "notion",
+     "sourceKey": "notion:181f0a8e537e1c20",
+     "notionSection": "2026-10-11 원본 저장소 감사"
+    },
+    {
+     "sourceType": "notion",
+     "sourceKey": "notion:b2c428b5b3ba57fb",
+     "notionSection": "2026-10-11 Source Audit 정정"
+    },
+    {
+     "sourceType": "github",
+     "sourceKey": "github:939d8d5567e578fb",
+     "repository": "Hang-ga-rae/aiot-rehab-assistant",
+     "path": "/",
+     "sourceRevision": "master@d8e857fb19a701053a151fbfd3ea7ca1ac097c6c"
+    },
+    {
+     "sourceType": "notion",
+     "sourceKey": "notion:5c2ba6b821080a87",
+     "notionSection": "실제 Depth → XYZ 경로 · 중요한 한계 · 제품 시각화 연결"
+    },
     {
      "sourceType": "notion",
      "sourceKey": "notion:080629d863568224",
@@ -3779,10 +3988,452 @@
      "nativeVerification": "unverified"
     }
    ],
-   "claimStatus": "implemented_architecture",
+   "claimStatus": "implemented_and_verified",
+   "verificationLevel": "verified",
+   "priority": "high",
+   "label": "architecture"
+  },
+  {
+   "id": "korail-cheap-stage-first",
+   "entityId": "korail",
+   "projectId": "korail",
+   "factType": "rationale",
+   "status": "current",
+   "public": true,
+   "title": "KORAIL 안전교육 영상 에이전트 · decision",
+   "content": "KORAIL 프로젝트의 핵심 결정은 영상을 바로 만들지 않고 대본 → 그림 → 영상 순서로 만들어, 싼 단계에서 먼저 틀린 것을 거르는 것이다. 그림은 한 장에 약 100원, 영상은 한 컷에 많게는 약 440원이라, 틀린 것을 그림 단계에서 잡아야 다시 찍는 영상이 줄어든다. 과금 없이 끝까지 돌려 보는 예행 모드와 한 편의 예산 한도도 함께 두었고, 한도에 닿으면 과금을 멈춘다.",
+   "provenance": [
+    {
+     "sourceType": "portfolio_site",
+     "sourceKey": "portfolio_site:70dc8907e2d8d01d",
+     "notionSection": "decision"
+    },
+    {
+     "sourceType": "document",
+     "sourceKey": "document:8ab88a4878228d90",
+     "notionSection": "decision"
+    }
+   ],
+   "claimStatus": "implemented_design_principle",
+   "verificationLevel": "source-supported",
+   "priority": "high",
+   "label": "decision"
+  },
+  {
+   "id": "korail-checker-validation",
+   "entityId": "korail",
+   "projectId": "korail",
+   "factType": "evidence",
+   "status": "current",
+   "public": true,
+   "title": "KORAIL 안전교육 영상 에이전트 · validation",
+   "content": "KORAIL 에이전트의 영상 검사 모델은 자체 시험에서 6컷 중 5컷이 사람 판정과 일치했고, 깨진 4컷은 모두 잡아냈다. 공개 데이터로는 93개 중 63개가 일치했다. 이 수치는 검사 역할의 판정이 사람과 얼마나 맞는지 본 것이며, 영상 품질이나 교육 효과를 뜻하지 않는다.",
+   "provenance": [
+    {
+     "sourceType": "portfolio_site",
+     "sourceKey": "portfolio_site:70dc8907e2d8d01d",
+     "notionSection": "validation"
+    },
+    {
+     "sourceType": "document",
+     "sourceKey": "document:8ab88a4878228d90",
+     "notionSection": "validation"
+    }
+   ],
+   "claimStatus": "measured_self_test",
+   "verificationLevel": "source-supported",
+   "priority": "normal",
+   "label": "validation"
+  },
+  {
+   "id": "korail-codebase",
+   "entityId": "korail",
+   "projectId": "korail",
+   "factType": "evidence",
+   "status": "current",
+   "public": true,
+   "title": "KORAIL 안전교육 영상 에이전트 · technology",
+   "content": "KORAIL 에이전트 코드는 파이썬 16,716줄이며 테스트 함수 280개, 제작 규칙 16개 절, 철도 지식 11항목으로 이루어져 있다.",
+   "provenance": [
+    {
+     "sourceType": "portfolio_site",
+     "sourceKey": "portfolio_site:70dc8907e2d8d01d",
+     "notionSection": "technology"
+    },
+    {
+     "sourceType": "document",
+     "sourceKey": "document:8ab88a4878228d90",
+     "notionSection": "technology"
+    }
+   ],
+   "claimStatus": "implemented",
+   "verificationLevel": "source-supported",
+   "priority": "normal",
+   "label": "technology"
+  },
+  {
+   "id": "korail-no-invented-equipment",
+   "entityId": "korail",
+   "projectId": "korail",
+   "factType": "rationale",
+   "status": "current",
+   "public": true,
+   "title": "KORAIL 안전교육 영상 에이전트 · decision",
+   "content": "KORAIL 에이전트는 생김새를 모르는 설비는 그리지 않는다. 보고서의 그림, 철도 지식 항목, 찾은 사진 중 어느 것도 설비의 생김새를 주지 않으면 설비를 지어 그리는 대신 그 일의 결과를 보여 준다. 안전교육에서는 그럴듯한 그림보다 틀리지 않는 그림이 먼저이고, 현장 직원은 기기 모양이 조금만 달라도 금방 눈치채기 때문이다.",
+   "provenance": [
+    {
+     "sourceType": "portfolio_site",
+     "sourceKey": "portfolio_site:70dc8907e2d8d01d",
+     "notionSection": "decision"
+    },
+    {
+     "sourceType": "document",
+     "sourceKey": "document:8ab88a4878228d90",
+     "notionSection": "decision"
+    }
+   ],
+   "claimStatus": "implemented_policy",
+   "verificationLevel": "source-supported",
+   "priority": "normal",
+   "label": "decision"
+  },
+  {
+   "id": "korail-overview",
+   "entityId": "korail",
+   "projectId": "korail",
+   "factType": "overview",
+   "status": "current",
+   "public": true,
+   "title": "KORAIL 안전교육 영상 에이전트 · overview",
+   "content": "KORAIL 안전교육 영상 에이전트는 철도 사고보고서 PDF 한 쪽을 올리면 대본, 그림, 영상, 합성을 AI 에이전트가 이어서 처리해 약 1분짜리 세로 안전교육 영상을 내보내는 서비스다. 2026년 한국철도공사 미래내일 일경험(프로젝트형)에서 4인 팀이 2026년 10월부터 12월까지 만들었고, 김범석이 팀장을 맡았다.",
+   "provenance": [
+    {
+     "sourceType": "portfolio_site",
+     "sourceKey": "portfolio_site:70dc8907e2d8d01d",
+     "notionSection": "overview"
+    },
+    {
+     "sourceType": "document",
+     "sourceKey": "document:8ab88a4878228d90",
+     "notionSection": "overview"
+    }
+   ],
+   "claimStatus": "implemented_and_demonstrated",
+   "verificationLevel": "source-supported",
+   "priority": "high",
+   "label": "overview"
+  },
+  {
+   "id": "korail-pipeline",
+   "entityId": "korail",
+   "projectId": "korail",
+   "factType": "architecture",
+   "status": "current",
+   "public": true,
+   "title": "KORAIL 안전교육 영상 에이전트 · architecture",
+   "content": "KORAIL 에이전트는 웹에서 PDF를 올리고 예상 비용을 확인하면 백엔드가 작업을 기록하고, 에이전트가 대본 → 그림 → 예행 → 음성 → 촬영 → 합성 순서로 진행한다. 보고서 한 쪽을 '무슨 사고였나 → 왜 났나 → 무엇을 바꿔야 하나' 흐름의 컷으로 나누고, 설비의 실제 사진을 찾아 참고해 컷마다 첫 장면을 그린 뒤, 검사를 통과한 그림에 움직임만 더해 영상으로 만든다. 결과물은 1080×1920 세로 영상이며 63~71초, 9~16컷, 한국어 음성과 자막이 들어간다.",
+   "provenance": [
+    {
+     "sourceType": "portfolio_site",
+     "sourceKey": "portfolio_site:70dc8907e2d8d01d",
+     "notionSection": "architecture"
+    },
+    {
+     "sourceType": "document",
+     "sourceKey": "document:8ab88a4878228d90",
+     "notionSection": "architecture"
+    }
+   ],
+   "claimStatus": "implemented_and_deployed",
    "verificationLevel": "source-supported",
    "priority": "high",
    "label": "architecture"
+  },
+  {
+   "id": "korail-problem",
+   "entityId": "korail",
+   "projectId": "korail",
+   "factType": "problem",
+   "status": "current",
+   "public": true,
+   "title": "KORAIL 안전교육 영상 에이전트 · problem",
+   "content": "사고조사 보고서는 전부 글이고, 정작 내용을 숙지해야 할 기관사와 현장 직원은 긴 글을 읽을 틈이 없었다. 사람이 영상으로 만들려면 보고서마다 요약, 장면 구성, 그림, 촬영, 검수, 편집을 처음부터 반복해야 했다. 그래서 보고서 한 쪽을 현장에서 1분 안에 볼 수 있는 세로 영상으로 바꾸는 것을 문제로 잡았다.",
+   "provenance": [
+    {
+     "sourceType": "portfolio_site",
+     "sourceKey": "portfolio_site:70dc8907e2d8d01d",
+     "notionSection": "problem"
+    },
+    {
+     "sourceType": "document",
+     "sourceKey": "document:8ab88a4878228d90",
+     "notionSection": "problem"
+    }
+   ],
+   "claimStatus": "problem_definition",
+   "verificationLevel": "source-supported",
+   "priority": "high",
+   "label": "problem"
+  },
+  {
+   "id": "korail-review-metrics",
+   "entityId": "korail",
+   "projectId": "korail",
+   "factType": "evidence",
+   "status": "current",
+   "public": true,
+   "title": "KORAIL 안전교육 영상 에이전트 · validation",
+   "content": "KORAIL 서버 실행 6편, 83컷의 내부 기록: 대본 단계에서 에이전트가 스스로 찾아 다시 쓴 곳이 82곳(편당 8~30곳)이다. 그림은 83컷 중 71컷이 첫 검사를 통과했고 나머지 12컷은 15번 다시 그려 통과했다. 영상도 83컷 중 71컷이 재촬영 없이 통과했고 12컷을 15번 재촬영했다(끝 장면 고정 8, 지시문 새로 5, 구도 변경 1, 표현 완화 1). 끝내 검사를 넘지 못한 컷은 83컷 중 1컷이며, 가장 나은 촬영본을 넣고 그 사실을 결과에 남겼다. 즉 83컷 중 82컷이 에이전트의 자체 검사를 통과했다.",
+   "provenance": [
+    {
+     "sourceType": "portfolio_site",
+     "sourceKey": "portfolio_site:70dc8907e2d8d01d",
+     "notionSection": "validation"
+    },
+    {
+     "sourceType": "document",
+     "sourceKey": "document:8ab88a4878228d90",
+     "notionSection": "validation"
+    }
+   ],
+   "claimStatus": "measured_server_runs",
+   "verificationLevel": "source-supported",
+   "priority": "high",
+   "label": "validation"
+  },
+  {
+   "id": "korail-role",
+   "entityId": "korail",
+   "projectId": "korail",
+   "factType": "role",
+   "status": "current",
+   "public": true,
+   "title": "KORAIL 안전교육 영상 에이전트 · role",
+   "content": "KORAIL 프로젝트에서 김범석은 4인 팀의 팀장으로 코레일 담당자와 요구사항(작업 흐름, 세로 영상, 만들기 전 비용 확인)을 확정했고, LangGraph 기반 AI 에이전트의 제작 그래프와 단계별 검사·재시도 구조를 설계·구현했다. 영상 모델 5종 비교와 비용 관리, AWS Lightsail 서버 배포 자동화(Docker Compose, GitHub Actions)도 맡았다. 웹 화면(React)과 백엔드(Spring Boot, PostgreSQL)는 팀원이 맡았다.",
+   "provenance": [
+    {
+     "sourceType": "portfolio_site",
+     "sourceKey": "portfolio_site:70dc8907e2d8d01d",
+     "notionSection": "role"
+    },
+    {
+     "sourceType": "document",
+     "sourceKey": "document:8ab88a4878228d90",
+     "notionSection": "role"
+    }
+   ],
+   "claimStatus": "implemented_team_project",
+   "verificationLevel": "source-supported",
+   "priority": "high",
+   "label": "role"
+  },
+  {
+   "id": "korail-self-review-loop",
+   "entityId": "korail",
+   "projectId": "korail",
+   "factType": "architecture",
+   "status": "current",
+   "public": true,
+   "title": "KORAIL 안전교육 영상 에이전트 · architecture",
+   "content": "KORAIL 에이전트는 대본, 그림, 영상 단계마다 검사 역할을 두고 떨어진 것만 다시 만든다. 대본은 1분 안에 끝나는지와 현장 용어를, 그림과 영상은 문장과 장면이 맞는지를 본다. 영상 검사에서 떨어지면 감독 역할이 '지시를 고쳐 다시', '끝 장면을 고정해 다시', '구도를 바꿔 다시' 가운데 하나를 고르고, 세 번 모두 떨어지면 멈추지 않고 가장 나은 촬영본을 골라 넣은 뒤 그 사실을 결과에 남긴다.",
+   "provenance": [
+    {
+     "sourceType": "portfolio_site",
+     "sourceKey": "portfolio_site:70dc8907e2d8d01d",
+     "notionSection": "architecture"
+    },
+    {
+     "sourceType": "document",
+     "sourceKey": "document:8ab88a4878228d90",
+     "notionSection": "architecture"
+    }
+   ],
+   "claimStatus": "implemented_and_deployed",
+   "verificationLevel": "source-supported",
+   "priority": "high",
+   "label": "architecture"
+  },
+  {
+   "id": "korail-status-and-limits",
+   "entityId": "korail",
+   "projectId": "korail",
+   "factType": "result",
+   "status": "current",
+   "public": true,
+   "title": "KORAIL 안전교육 영상 에이전트 · status",
+   "content": "KORAIL 안전교육 영상 에이전트는 2026년 12월 16일 한국철도공사 최종 발표에서 시연했다. 실제 도입 범위는 정해지지 않았으므로 현장에 적용됐다거나 업무 시간을 줄였다고 말하지 않는다. 한계: 지금은 보고서 한 쪽(사고 1건)만 읽고, 신호·전차선처럼 지식 항목이 없는 분야의 설비는 그리지 않고 넘어간다. 원본 사고보고서는 공개하지 않는다.",
+   "provenance": [
+    {
+     "sourceType": "portfolio_site",
+     "sourceKey": "portfolio_site:70dc8907e2d8d01d",
+     "notionSection": "status"
+    },
+    {
+     "sourceType": "document",
+     "sourceKey": "document:8ab88a4878228d90",
+     "notionSection": "status"
+    }
+   ],
+   "claimStatus": "demonstrated_not_adopted",
+   "verificationLevel": "source-supported",
+   "priority": "high",
+   "label": "status"
+  },
+  {
+   "id": "korail-technology-stack",
+   "entityId": "korail",
+   "projectId": "korail",
+   "factType": "technology",
+   "status": "current",
+   "public": true,
+   "title": "KORAIL 안전교육 영상 에이전트 · technology",
+   "content": "KORAIL 안전교육 영상 에이전트의 기술 구성: 에이전트는 Python과 LangGraph로 만들었고 OpenAI API, fal(그림·영상 생성), ElevenLabs(음성), Tavily(설비 사진 검색), ffmpeg(합성)를 쓴다. 백엔드는 Spring Boot와 PostgreSQL, 웹은 React 19와 Vite다. 배포는 AWS Lightsail 서버 한 대에 웹·백엔드·에이전트·DB를 Docker Compose 컨테이너 4개로 올리고 Caddy를 앞에 두었으며, master에 올리면 GitHub Actions로 검사 → 이미지 빌드 → 서버 배포가 자동으로 이어진다.",
+   "provenance": [
+    {
+     "sourceType": "portfolio_site",
+     "sourceKey": "portfolio_site:70dc8907e2d8d01d",
+     "notionSection": "technology"
+    },
+    {
+     "sourceType": "document",
+     "sourceKey": "document:8ab88a4878228d90",
+     "notionSection": "technology"
+    }
+   ],
+   "claimStatus": "implemented_and_deployed",
+   "verificationLevel": "source-supported",
+   "priority": "high",
+   "label": "technology"
+  },
+  {
+   "id": "korail-ts-blocked-job",
+   "entityId": "korail",
+   "projectId": "korail",
+   "factType": "troubleshooting",
+   "status": "current",
+   "public": true,
+   "title": "KORAIL 안전교육 영상 에이전트 · troubleshooting",
+   "content": "KORAIL 트러블슈팅 — 다 만들고 멈춘 작업: 발표 전날 밤, 서버 작업이 61.9초 미리보기까지 만들고 '차단됨'으로 끝났다. 한 컷이 세 번 모두 검사에 떨어지면 사람의 확인을 기다리도록 되어 있었기 때문이다. 세 번 다 떨어지면 AI가 촬영본들을 비교해 가장 나은 것을 고르고 그 사실을 결과에 남기도록 바꾸고, 테스트를 추가해 자동 검사를 통과시킨 뒤 배포했다. 같은 보고서를 다시 돌렸을 때 한 컷이 세 번 떨어졌지만 66초 영상이 완성됐고, 이 영상이 발표 기준 합격본이 됐다.",
+   "provenance": [
+    {
+     "sourceType": "portfolio_site",
+     "sourceKey": "portfolio_site:70dc8907e2d8d01d",
+     "notionSection": "troubleshooting"
+    },
+    {
+     "sourceType": "document",
+     "sourceKey": "document:8ab88a4878228d90",
+     "notionSection": "troubleshooting"
+    }
+   ],
+   "claimStatus": "implemented_and_verified",
+   "verificationLevel": "source-supported",
+   "priority": "high",
+   "label": "troubleshooting"
+  },
+  {
+   "id": "korail-ts-cost-before-direction",
+   "entityId": "korail",
+   "projectId": "korail",
+   "factType": "troubleshooting",
+   "status": "current",
+   "public": true,
+   "title": "KORAIL 안전교육 영상 에이전트 · troubleshooting",
+   "content": "KORAIL 트러블슈팅 — 방향을 확인하기 전에 쓴 돈: 초기에 대본이 정해지기 전에 영상부터 만들어 약 $20~25를 결과 없이 썼다. 이후 대본 → 그림 → 영상 순서를 원칙으로 세우고 예행 모드와 예산 한도를 만들었다. 그 뒤 서버 실행은 한 편 $2.82~$4.98 안에서 끝났고, 시연 영상은 16컷 중 2컷만 다시 찍었다.",
+   "provenance": [
+    {
+     "sourceType": "portfolio_site",
+     "sourceKey": "portfolio_site:70dc8907e2d8d01d",
+     "notionSection": "troubleshooting"
+    },
+    {
+     "sourceType": "document",
+     "sourceKey": "document:8ab88a4878228d90",
+     "notionSection": "troubleshooting"
+    }
+   ],
+   "claimStatus": "implemented_and_verified",
+   "verificationLevel": "source-supported",
+   "priority": "normal",
+   "label": "troubleshooting"
+  },
+  {
+   "id": "korail-ts-invented-equipment",
+   "entityId": "korail",
+   "projectId": "korail",
+   "factType": "troubleshooting",
+   "status": "current",
+   "public": true,
+   "title": "KORAIL 안전교육 영상 에이전트 · troubleshooting",
+   "content": "KORAIL 트러블슈팅 — 모르는 설비를 지어 그리는 AI: 보고서에 '전원공급 접속불량'이 나오자 에이전트가 실제로 없는 설비를 그럴듯하게 그렸다. 원인을 따라가 보니 '원인 설비가 화면에 없다'는 검사 지적이 오히려 지어 그리기를 유도하고 있었다. 생김새를 알 수 없으면 그리지 않고 그 일의 결과를 보여 주도록 규칙을 바꿨고, 같은 보고서에서 지어낸 설비가 사라졌다.",
+   "provenance": [
+    {
+     "sourceType": "portfolio_site",
+     "sourceKey": "portfolio_site:70dc8907e2d8d01d",
+     "notionSection": "troubleshooting"
+    },
+    {
+     "sourceType": "document",
+     "sourceKey": "document:8ab88a4878228d90",
+     "notionSection": "troubleshooting"
+    }
+   ],
+   "claimStatus": "implemented_and_verified",
+   "verificationLevel": "source-supported",
+   "priority": "normal",
+   "label": "troubleshooting"
+  },
+  {
+   "id": "korail-ts-model-pricing",
+   "entityId": "korail",
+   "projectId": "korail",
+   "factType": "troubleshooting",
+   "status": "current",
+   "public": true,
+   "title": "KORAIL 안전교육 영상 에이전트 · troubleshooting",
+   "content": "KORAIL 트러블슈팅 — 영상 모델 선택과 요금: 같은 첫 그림과 같은 지시로 영상 모델 5개를 약 $0.9에 비교해, 차량이 끝까지 제 선로를 지킨 모델 하나를 골랐다. 고른 모델이 비교한 5개 중 가격도 가장 낮았다. 한 달 사용 내역을 요금표와 대조해 720p가 표시 단가의 약 3배로 청구되는 것을 확인했고, 360p로 만들고 내보낼 때 키우도록 정했다.",
+   "provenance": [
+    {
+     "sourceType": "portfolio_site",
+     "sourceKey": "portfolio_site:70dc8907e2d8d01d",
+     "notionSection": "troubleshooting"
+    },
+    {
+     "sourceType": "document",
+     "sourceKey": "document:8ab88a4878228d90",
+     "notionSection": "troubleshooting"
+    }
+   ],
+   "claimStatus": "implemented_and_verified",
+   "verificationLevel": "source-supported",
+   "priority": "normal",
+   "label": "troubleshooting"
+  },
+  {
+   "id": "korail-unattended-results",
+   "entityId": "korail",
+   "projectId": "korail",
+   "factType": "evidence",
+   "status": "current",
+   "public": true,
+   "title": "KORAIL 안전교육 영상 에이전트 · result",
+   "content": "KORAIL 에이전트는 배포한 서버에서 서로 다른 사고보고서 4종으로 영상 6편을 사람 손 없이 완성했다. 한 편 평균 비용은 $3.77(범위 $2.82~$4.98), 평균 소요 시간은 39.7분(범위 29~48분)이다. 6편 합계 비용 $22.63 가운데 영상이 $13.92(약 62%), 그림이 $8.40(약 37%), 음성이 $0.31이다.",
+   "provenance": [
+    {
+     "sourceType": "portfolio_site",
+     "sourceKey": "portfolio_site:70dc8907e2d8d01d",
+     "notionSection": "result"
+    },
+    {
+     "sourceType": "document",
+     "sourceKey": "document:8ab88a4878228d90",
+     "notionSection": "result"
+    }
+   ],
+   "claimStatus": "measured_server_runs",
+   "verificationLevel": "source-supported",
+   "priority": "high",
+   "label": "result"
   },
   {
    "id": "portfolio-buildtime-env-stale",
@@ -4028,7 +4679,7 @@
    "status": "current",
    "public": true,
    "title": "Kim Beom Seok Portfolio · ux",
-   "content": "현재 홈은 Hero 다음에 ARMI, 행가래, Wedding, Lab, BCOS 쇼케이스를 배치하고 Contact로 이어진다. 별도의 도슨트 티저 섹션 대신 실제 3D 도슨트가 전역 사이드 패널에 상시 존재한다.",
+   "content": "현재 홈(3차 리메이크, 2026-12)은 스크롤에 맞춰 선 한 줄이 이어지는 구성으로, KORAIL 안전교육 영상 에이전트, Digital Docent, ARMI, Crime Scene, 행가래, Wedding Dress AI 여섯 프로젝트를 이 순서로 한 문장과 수치 하나씩으로 소개한다. BCOS와 Claw Dev는 홈에는 나오지 않고 상세 페이지로만 남아 있다.",
    "provenance": [
     {
      "sourceType": "github",
@@ -4120,7 +4771,7 @@
    "status": "current",
    "public": true,
    "title": "Kim Beom Seok Portfolio · inventory",
-   "content": "현재 Digital Docent가 공개적으로 설명할 수 있는 프로젝트는 ARMI, BCOS, Claw Dev, Crime Scene, Digital Docent, Wedding Dress AI, 행가래다. 반면 현재 public site의 src/data/projects.ts 메인 프로젝트 배열은 ARMI, 행가래, Wedding Dress AI, AI Docent 4개만 포함하므로, '전체 프로젝트 목록'과 '메인 프로젝트 카드'를 같은 개념으로 취급하면 안 된다.",
+   "content": "현재 Digital Docent가 공개적으로 설명할 수 있는 프로젝트는 KORAIL 안전교육 영상 에이전트, ARMI, BCOS, Claw Dev, Crime Scene, Digital Docent, Wedding Dress AI, 행가래다. 이 가운데 홈 화면에 순서대로 소개되는 것은 KORAIL, Digital Docent, ARMI, Crime Scene, 행가래, Wedding Dress AI 여섯 개이므로, '전체 프로젝트 목록'과 '홈에 나오는 프로젝트'를 같은 개념으로 취급하면 안 된다.",
    "provenance": [
     {
      "sourceType": "notion",
@@ -4271,7 +4922,7 @@
    "status": "current",
    "public": true,
    "title": "Kim Beomseok · overview",
-   "content": "공개 포트폴리오 데이터에서 김범석은 AI Product Engineer로 자신을 소개하며, 국제통상 전공에서 Prompt Engineering Bootcamp와 SSAFY를 거쳐 AI 제품 개발로 확장한 경로를 제시한다.",
+   "content": "공개 포트폴리오 데이터에서 김범석은 AI Product Engineer로 자신을 소개하며, 신한대학교 글로벌통상경영학과(2025.08 졸업)에서 생성형 AI 부트캠프(2024.08–12, 2024.12.27 수료)와 SSAFY 14기(2025.07–2026.06)를 거쳐 AI 제품 개발로 확장한 경로를 제시한다.",
    "provenance": [
     {
      "sourceType": "github",
@@ -4293,7 +4944,7 @@
    "status": "current",
    "public": true,
    "title": "포트폴리오 프로젝트 전체 목록",
-   "content": "이 포트폴리오에 기록된 프로젝트는 7개입니다: ARMI, 행가래, Wedding Dress AI, Digital Docent, Crime Scene, Claw Dev, BCOS. ARMI — ARMI는 병상 환자가 음성 또는 텍스트로 요청하면 AI Agent가 의도를 판단해 일반 답변, 로봇 동작, 검색, 기억 조회 같은 실행 경로로 연결하는 병상 보조 로봇 프로젝트다. 행가래 — 행가래는 고령자와 편마비 사용자의 재활 동작을 인식하고 좌표·관절 각도·3D 피드백으로 연결한 AIoT 재활 보조 시스템이다. 재활 동작을 사용자가 즉시 이해할 수 있는 게임형 피드백으로 바꾸는 것이 핵심이었다. Wedding Dress AI — Wedding Dress AI는 단일 이미지 기반 3D 복원 가능성을 먼저 검증한 뒤, 문제 적합성이 낮다고 판단해 Stable Diffusion 기반 웨딩드레스 이미지 생성과 비교 경험으로 피벗한 생성형 AI 프로젝트다. Digital Docent — Digital Docent는 방문자가 여러 프로젝트를 직접 뒤지지 않아도 현재 페이지 문맥을 이해하고 포트폴리오 근거를 검색해 답변하며, 필요하면 음성과 3D 표정으로 설명하는 전역 AI 인터페이스다. Crime Scene — Crime Scene은 플레이어가 3D 공간을 탐색해 단서를 수집하고, 용의자에게 자유롭게 질문하며, 증거와 진술을 연결해 마지막에 범인을 지목하는 웹 기반 AI 추리 게임이다. Claw Dev — Claw Dev는 여러 역할의 AI Agent가 토론, 설계, 구현, 검증, 수정 루프를 거쳐 실제 코드를 생성하는 개인 개발 자동화 프로젝트다. BCOS — BCOS는 Claude Code, Codex CLI, Gemini CLI처럼 서로 다른 AI 개발 에이전트를 하나의 프로젝트 운영 체계 아래에서 협업시키기 위한 Project Operating System이다. 핵심 관점은 'AI가 프로젝트를 기억하는 것이 아니라 프로젝트가 AI를 기억한다'는 것이다.",
+   "content": "이 포트폴리오에 기록된 프로젝트는 8개입니다: ARMI, 행가래, Wedding Dress AI, Digital Docent, Crime Scene, Claw Dev, BCOS, KORAIL 안전교육 영상 에이전트. ARMI — ARMI는 병상 환자가 음성 또는 텍스트로 요청하면 AI Agent가 의도를 판단해 일반 답변, 로봇 동작, 검색, 기억 조회 같은 실행 경로로 연결하는 병상 보조 로봇 프로젝트다. 행가래 — 행가래는 고령자와 편마비 사용자의 재활 동작을 인식하고 좌표·관절 각도·3D 피드백으로 연결한 AIoT 재활 보조 시스템이다. 재활 동작을 사용자가 즉시 이해할 수 있는 게임형 피드백으로 바꾸는 것이 핵심이었다. Wedding Dress AI — Wedding Dress AI는 단일 이미지 기반 3D 복원 가능성을 먼저 검증한 뒤, 문제 적합성이 낮다고 판단해 Stable Diffusion 기반 웨딩드레스 이미지 생성과 비교 경험으로 피벗한 생성형 AI 프로젝트다. Digital Docent — Digital Docent는 방문자가 여러 프로젝트를 직접 뒤지지 않아도 현재 페이지 문맥을 이해하고 포트폴리오 근거를 검색해 답변하며, 필요하면 음성과 3D 표정으로 설명하는 전역 AI 인터페이스다. Crime Scene — Crime Scene은 플레이어가 3D 공간을 탐색해 단서를 수집하고, 용의자에게 자유롭게 질문하며, 증거와 진술을 연결해 마지막에 범인을 지목하는 웹 기반 AI 추리 게임이다. Claw Dev — Claw Dev는 여러 역할의 AI Agent가 토론, 설계, 구현, 검증, 수정 루프를 거쳐 실제 코드를 생성하는 개인 개발 자동화 프로젝트다. BCOS — BCOS는 Claude Code, Codex CLI, Gemini CLI처럼 서로 다른 AI 개발 에이전트를 하나의 프로젝트 운영 체계 아래에서 협업시키기 위한 Project Operating System이다. 핵심 관점은 'AI가 프로젝트를 기억하는 것이 아니라 프로젝트가 AI를 기억한다'는 것이다. KORAIL 안전교육 영상 에이전트 — KORAIL 안전교육 영상 에이전트는 철도 사고보고서 PDF 한 쪽을 올리면 대본, 그림, 영상, 합성을 AI 에이전트가 이어서 처리해 약 1분짜리 세로 안전교육 영상을 내보내는 서비스다. 2026년 한국철도공사 미래내일 일경험(프로젝트형)에서 4인 팀이 2026년 10월부터 12월까지 만들었고, 김범석이 팀장을 맡았다.",
    "tags": [
     "ARMI",
     "행가래",
@@ -4301,7 +4952,8 @@
     "Digital Docent",
     "Crime Scene",
     "Claw Dev",
-    "BCOS"
+    "BCOS",
+    "KORAIL 안전교육 영상 에이전트"
    ],
    "provenance": [
     {
@@ -4314,7 +4966,8 @@
       "dd-overview",
       "crime-overview",
       "claw-overview",
-      "bcos-overview"
+      "bcos-overview",
+      "korail-overview"
      ]
     }
    ],
@@ -4351,7 +5004,7 @@
    "status": "current",
    "public": true,
    "title": "Wedding Dress AI · result",
-   "content": "현재 public portfolio data는 Wedding Dress AI를 생성형 AI 활용 산업융합 프로젝트 최우수상 수상 프로젝트로 표시한다.",
+   "content": "Wedding Dress AI는 5인 팀 프로젝트로, 생성형 AI 부트캠프 수료일인 2024년 12월 27일 생성형 AI 활용 산업 융합 프로젝트 최우수상을 받았다.",
    "provenance": [
     {
      "sourceType": "github",
@@ -4666,7 +5319,7 @@
    "status": "current",
    "public": true,
    "title": "Wedding Dress AI · research",
-   "content": "public portfolio research에는 3주 연구, 4개 핵심 모델 평가, 10회 이상 환경 구축, 30개 이상 논문·저장소 참고, 100개 이상 생성/복원 샘플을 다룬 기록이 있다. 이 수치는 research process 규모를 설명하는 기록이며 수상 심사 점수나 모델 정확도 지표가 아니다.",
+   "content": "public portfolio research에는 3주 연구, 4개 핵심 모델(SMPL·PIFuHD·ICON·ECON) 직접 실행 — ICON은 환경 문제로 결과 미확보, 3종 결과 확인, 10회 이상 환경 구축, 30개 이상 논문·저장소 참고, 100개 이상 생성/복원 샘플을 다룬 기록이 있다. 이 수치는 research process 규모를 설명하는 기록이며 수상 심사 점수나 모델 정확도 지표가 아니다.",
    "provenance": [
     {
      "sourceType": "github",
@@ -4796,7 +5449,7 @@
  },
  "sourceMeta": {
   "schemaVersion": "1.4",
-  "corpusVersion": "dd-curated-2026-10-01-v5.2-hybrid-deployed",
-  "generatedAt": "2026-10-01T17:07:51+09:00"
+  "corpusVersion": "dd-curated-2026-12-21-v5.5-korail-ver3",
+  "generatedAt": "2026-12-21T12:00:00+09:00"
  }
 }

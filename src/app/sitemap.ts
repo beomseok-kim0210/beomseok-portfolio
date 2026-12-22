@@ -34,7 +34,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: "monthly" as const,
       priority: 0.9,
     })),
-    ...["ai-docent", "bcos", "armi", "crime-scene", "hangarae", "claw-dev", "wedding"].map((slug) => ({
+    ...["korail", "ai-docent", "bcos", "armi", "crime-scene", "hangarae", "claw-dev", "wedding"].map((slug) => ({
       url: `${baseUrl}/projects/${slug}`,
       lastModified: new Date(),
       changeFrequency: "monthly" as const,

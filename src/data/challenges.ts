@@ -67,14 +67,14 @@ export const challenges: Challenge[] = [
     summary:
       "기존 YOLOv11 모델은 주요 관절은 인식했지만 재활에 중요한 발 포인트를 인식하지 못했습니다.",
     problem:
-      "기존 YOLOv11 모델은 주요 관절은 인식할 수 있었지만 재활 동작에서 중요한 발가락과 발뒤꿈치 포인트를 인식하지 못했습니다. Jetson Nano 온디바이스 환경이라 속도와 경량화도 중요했습니다.",
+      "기존 YOLOv11 모델은 주요 관절은 인식할 수 있었지만 재활 동작에서 중요한 발가락과 발뒤꿈치 포인트를 인식하지 못했습니다. Jetson Orin Nano 온디바이스 환경이라 속도와 경량화도 중요했습니다.",
     investigation:
-      "MediaPipe 대비 Jetson Nano 환경에서의 추론 속도 문제를 고려했고, 발 포인트 인식 성능 개선을 위해 별도 데이터 구축이 필요하다고 판단했습니다. MMPOSE로 약 66,950장의 전신 이미지 중 20,507장의 발 데이터를 선별했습니다.",
+      "MediaPipe 대비 Jetson Orin Nano 환경에서의 추론 속도 문제를 고려했고, 발 포인트 인식 성능 개선을 위해 별도 데이터 구축이 필요하다고 판단했습니다. MMPOSE로 약 66,950장의 전신 이미지 중 20,507장의 발 데이터를 선별했습니다.",
     solution:
-      "20,507장의 발 데이터를 직접 선별 및 수동 라벨링하고 YOLOv11-M 모델을 파인튜닝 및 재학습했습니다. 이를 통해 발 포인트 인식이 가능하도록 모델을 개선했습니다.",
+      "20,507장의 발 데이터를 선별하고 자동 라벨링 결과를 검수한 뒤 YOLOv11-M 모델을 파인튜닝 및 재학습했습니다. 이를 통해 발 포인트 인식이 가능하도록 모델을 개선했습니다.",
     result:
       "Precision은 0.447에서 0.982, mAP50은 0.872에서 0.988, mAP50-95는 0.747에서 0.925로 향상되었습니다. 온디바이스에서도 안정적인 실시간 추론 수준을 확보했습니다.",
-    tech: ["YOLOv11-M", "MMPOSE", "Jetson Nano", "Manual Labeling", "Fine-tuning", "Pose Estimation"],
+    tech: ["YOLOv11-M", "MMPOSE", "Jetson Orin Nano", "Pseudo-label Review", "Fine-tuning", "Pose Estimation"],
   },
   {
     title: "기술적으로 가능했지만 제품에 맞지 않아 중단한 문제",

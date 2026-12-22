@@ -17,15 +17,17 @@ test("each project journey is its own page, in order, the last leading to the ga
     assert.match(flow, new RegExp(`<JourneyCover id="${id}">`));
     assert.match(flow, new RegExp(`<JourneyNext id="${id}"/>`));
   }
-  assert.match(read("src/components/sections/ImmersiveProjectFlow/JourneyFrame.tsx"), /href="\/#lab"/);
+  assert.match(read("src/components/sections/ImmersiveProjectFlow/JourneyFrame.tsx"), /href="\/archive#lab"/);
 });
 
-test("Home is Hero + index + gallery: no project journey, no 3D loader", () => {
-  const home = read("src/app/page.tsx");
+test("Archive (previous 3D home) is Hero + index + gallery: no project journey, no 3D loader", () => {
+  const home = read("src/app/archive/page.tsx");
   assert.equal(home.includes("WorldLoader"), false);
   const index = read("src/components/sections/JourneyIndex/JourneyIndex.tsx");
   assert.match(index, /router\.push\(journeyHref\(id\)\)/);
-  assert.match(read("src/data/navigation.ts"), /href: "\/#journeys"/);
+  assert.match(read("src/data/navigation.ts"), /href: "\/archive#journeys"/);
+  // The new Home is the line story: no world, no docent panel.
+  assert.equal(read("src/app/page.tsx").includes("HomeWorlds"), false);
 });
 
 test("the docent reads a journey page as that project's context", () => {

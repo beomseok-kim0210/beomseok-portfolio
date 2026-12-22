@@ -48,7 +48,7 @@ export const labScenes: readonly LabScene[] = [
   { id: "d2", no: "01", title: "DIGITAL DOCENT", ko: "벽 · 질문에서 얼굴까지", station: "docent", slot: true, shot: "wall", label: {
     kicker: "TROUBLESHOOTING", title: "구어체와 짧은 후속 질문을 놓치던 검색",
     body: "BM25만으로는 'armi프로젝트가 뭔데' 같은 구어체와 '왜?' 같은 짧은 질문을 같은 프로젝트에 잇지 못했습니다. Dense 검색을 RRF로 합치고 대화 상태로 대상 프로젝트를 추적했습니다. embedding 장애에는 BM25만으로 답합니다.",
-    metrics: [{ value: "0.647 / 0.912 / 0.980", label: "Hit@1 / 3 / 5 · curated eval" }, { value: "0", label: "wrong-project · unsupported 오탐" }] } },
+    metrics: [{ value: "0.676 / 0.912 / 0.971", label: "Hit@1 / 3 / 5 · curated eval" }, { value: "0", label: "wrong-project · unsupported 오탐" }] } },
   { id: "d3", no: "01", title: "DIGITAL DOCENT", ko: "작품 · 한국어로 말하는 입", station: "docent", slot: true, shot: "detail", label: {
     kicker: "RESULT", title: "소리와 입모양이 같은 합성에서 나옵니다",
     body: "LAM 신호만으로는 ㅣ·ㅡ의 가로 벌림과 ㅂ·ㅁ의 닫힘이 나오지 않았습니다. Supertonic 합성 한 번에서 자모 시각을 읽어 모음 모양과 양순음 닫힘을 얹었습니다. 음운 변동과 치아 표현은 남은 한계입니다.",

@@ -24,9 +24,9 @@ test("A: mounted Home runtime exposes ARMI and separates continuous/semantic not
   assert.equal(semantic, 1); assert.equal(frames, 3); assert.equal(runtime.progress.current, .52);
   stop(); runtime.publish(3.6, "fallback"); assert.equal(semantic, 1);
   assert.match(read(world + "runtime/WorldHost.tsx"), /createWorldRuntime/);
-  // Home mounts the index + personal gallery, each project page its own journey, through the lazily
+  // The archive page (/archive, the previous 3D home) mounts the index + personal gallery, each project page its own journey, through the lazily
   // hydrated worlds chunk (HomeWorlds → HomeWorldsContent).
-  assert.match(read("src/app/page.tsx"), /<HomeWorlds \/>/);
+  assert.match(read("src/app/archive/page.tsx"), /<HomeWorlds \/>/);
   assert.match(read("src/app/journeys/[id]/page.tsx"), /<HomeWorlds only=\{id\} \/>/);
   const worlds = read("src/components/sections/HomeWorldsContent.tsx");
   assert.match(worlds, /<WorldHost><ImmersiveProjectFlow only=\{only\} \/><\/WorldHost>/);

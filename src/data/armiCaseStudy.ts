@@ -49,7 +49,7 @@ export const armiStateGroups = [
 export const armiRealtimeSteps = [
   "음성·텍스트 → Spring Boot 요청",
   "Qwen 30B · LangGraph StateGraph",
-  "Tool Calling: Text Answer / Robot Action / Tavily Search / Memory Retrieval",
+  "Tool Calling: Text Answer / Robot Action / Tavily Search / Memory Retrieval / Nurse Call",
   "WebSocket 연결 확인",
   "Tablet Topic 구독",
   "Session Topic 구독",
@@ -273,7 +273,7 @@ export const armiRecap = {
   ],
   reflection: [
     "처음에는 좋은 모델만 붙이면 음성 서비스가 동작할 거라고 생각했습니다. 그런데 실제로 부딪힌 문제들은 모델 성능이 아니라, 마이크라는 하나의 자원을 여러 기능이 어떻게 나눠 쓰는지, 말하기와 듣기를 언제 끊고 이을지, 끊긴 연결을 어떻게 같은 상태로 되돌릴지 같은 '상태와 자원 관리'였습니다.",
-    "그래서 STT·TTS·발화자 검증·WebSocket을 하나의 상태 흐름으로 바라봤습니다. Agent의 구조화 출력을 Text Answer·Robot Action·Tavily Search·Memory Retrieval로 분기해 판단을 행동에 연결했습니다. 실시간 문맥과 정확한 원문 조회는 Redis, 중요한 내용의 chunking·embedding과 의미 검색은 Chroma로 분리했습니다.",
+    "그래서 STT·TTS·발화자 검증·WebSocket을 하나의 상태 흐름으로 바라봤습니다. Agent의 구조화 출력을 Text Answer·Robot Action·Tavily Search·Memory Retrieval·Nurse Call로 분기해 판단을 행동에 연결했습니다. 실시간 문맥과 정확한 원문 조회는 Redis, 중요한 내용의 chunking·embedding과 의미 검색은 Chroma로 분리했습니다.",
     "이 프로젝트 이후로는 기능 하나하나보다 전체 시스템 구조와 상태 흐름을 먼저 보는 습관이 생겼습니다.",
   ],
 } as const;

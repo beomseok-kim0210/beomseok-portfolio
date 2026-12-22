@@ -2,7 +2,7 @@
 
 import { AnimatePresence, motion, useReducedMotion } from "framer-motion";
 import { X } from "lucide-react";
-import { useEffect, useRef } from "react";
+import { useEffect, useRef, useState } from "react";
 import { MarkdownNote } from "@/components/ui/MarkdownNote";
 import type { KnowledgeNote } from "@/types/portfolio";
 
@@ -12,6 +12,9 @@ type KnowledgeReaderProps = {
   onKeywordSelect?: (keyword: string) => void;
 };
 
+// 읽기 창 머리에 바로 보이는 키워드 수. 나머지는 "+N"으로 접어 둔다.
+const KEYWORD_LIMIT = 4;
+
 export function KnowledgeReader({
   note,
   onClose,
@@ -20,6 +23,14 @@ export function KnowledgeReader({
   const reduceMotion = useReducedMotion();
   const closeRef = useRef<HTMLButtonElement>(null);
   const open = Boolean(note);
+  const [expandedFor, setExpandedFor] = useState<string | null>(null);
+  const expanded = Boolean(note) && expandedFor === note?.title;
+  const keywords = note
+    ? expanded
+      ? note.keywords
+      : note.keywords.slice(0, KEYWORD_LIMIT)
+    : [];
+  const hiddenCount = note ? note.keywords.length - keywords.length : 0;
 
   // ESC 닫기 + body 스크롤 잠금 + 포커스 이동
   useEffect(() => {
@@ -57,7 +68,7 @@ export function KnowledgeReader({
         >
           <motion.article
             data-lenis-prevent
-            className="knowledge-scroll relative my-0 h-full w-full max-w-[860px] overflow-y-auto bg-[#FAFAFA] px-6 pb-24 pt-20 md:my-8 md:h-auto md:max-h-[calc(100vh-4rem)] md:rounded-[32px] md:px-14 md:pt-16 md:shadow-[0_40px_120px_rgba(17,24,39,0.4)]"
+            className="knowledge-scroll relative my-0 h-full w-full max-w-[860px] overflow-y-auto bg-[#f1efea] px-6 pb-24 pt-20 md:my-8 md:h-auto md:max-h-[calc(100vh-4rem)] md:rounded-[32px] md:px-14 md:pt-16 md:shadow-[0_40px_120px_rgba(17,24,39,0.4)]"
             initial={
               reduceMotion
                 ? { opacity: 1 }
@@ -89,18 +100,28 @@ export function KnowledgeReader({
                 {note.difficulty} · {note.readingTime} · Updated{" "}
                 {note.lastUpdated}
               </p>
-              {note.keywords.length ? (
-                <div className="mt-6 flex flex-wrap gap-2">
-                  {note.keywords.map((keyword) => (
+              {keywords.length ? (
+                <div className="mt-5 flex flex-wrap items-center gap-x-3 gap-y-1.5">
+                  {keywords.map((keyword) => (
                     <button
                       key={keyword}
                       type="button"
                       onClick={() => onKeywordSelect?.(keyword)}
-                      className="rounded-full bg-slate-100 px-3 py-1 text-[11px] font-medium tracking-wide text-slate-600 transition-colors hover:bg-blue-100 hover:text-blue-700"
+                      className="max-w-full break-words text-left font-mono text-[12px] text-slate-500 underline-offset-4 transition-colors hover:text-blue-600 hover:underline"
                     >
                       #{keyword}
                     </button>
                   ))}
+                  {hiddenCount > 0 ? (
+                    <button
+                      type="button"
+                      onClick={() => setExpandedFor(note.title)}
+                      aria-label={`키워드 ${hiddenCount}개 더 보기`}
+                      className="font-mono text-[12px] text-slate-400 underline-offset-4 transition-colors hover:text-blue-600 hover:underline"
+                    >
+                      +{hiddenCount}
+                    </button>
+                  ) : null}
                 </div>
               ) : null}
             </header>

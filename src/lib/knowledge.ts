@@ -4,7 +4,9 @@ import type { KnowledgeNote } from "@/types/portfolio";
 
 const knowledgeDirectory = path.join(process.cwd(), "knowledge");
 
-function parseFrontmatter(source: string) {
+function parseFrontmatter(raw: string) {
+  // Windows 체크아웃(CRLF)에서도 frontmatter 를 읽는다.
+  const source = raw.replace(/\r\n/g, "\n");
   const match = source.match(/^---\n([\s\S]*?)\n---\n([\s\S]*)$/);
 
   if (!match) {

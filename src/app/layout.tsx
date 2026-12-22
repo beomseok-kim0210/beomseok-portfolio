@@ -2,7 +2,8 @@ import type { Metadata, Viewport } from "next";
 import { Space_Grotesk } from "next/font/google";
 import "./globals.css";
 import { SmoothScroll } from "@/components/ui/SmoothScroll";
-import { GlobalDocent } from "@/features/docent/GlobalDocent";
+import { DOCENT_ROUTES } from "@/features/docent/docentRoutes";
+import { GlobalDocentGate } from "@/features/docent/GlobalDocentGate";
 
 // 영문 디스플레이 폰트. 한글은 --font-display 스택의 Pretendard로 폴백된다.
 const display = Space_Grotesk({
@@ -60,14 +61,14 @@ export default function RootLayout({
       <head>
         {/* Docent view before first paint (same rule as globalDocentState): the floating docent's
             reserved overlay is known up front, so layouts that avoid it never shift (CLS). */}
-        <script dangerouslySetInnerHTML={{ __html: `try{var v=localStorage.getItem("portfolio:ai-docent:view-state");if(v==="expanded")v="docked";if(v!=="minimized"&&v!=="docked"&&v!=="fullscreen")v=innerWidth>=1280?"docked":"minimized";document.documentElement.dataset.globalDocentView=v}catch(e){}` }} />
+        <script dangerouslySetInnerHTML={{ __html: `try{if(${JSON.stringify(DOCENT_ROUTES)}.indexOf(location.pathname)<0)throw 0;var v=localStorage.getItem("portfolio:ai-docent:view-state");if(v==="expanded")v="docked";if(v!=="minimized"&&v!=="docked"&&v!=="fullscreen")v=innerWidth>=1280?"docked":"minimized";document.documentElement.dataset.globalDocentView=v}catch(e){}` }} />
       </head>
       <body>
         <SmoothScroll />
         <div className="global-docent-layout" data-global-docent-layout>
           {children}
         </div>
-        <GlobalDocent />
+        <GlobalDocentGate />
       </body>
     </html>
   );

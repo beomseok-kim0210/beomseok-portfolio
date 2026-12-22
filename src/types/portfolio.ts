@@ -103,7 +103,8 @@ export type ProjectSlug =
   | "claw-dev"
   | "ai-docent"
   | "crime-scene"
-  | "bcos";
+  | "bcos"
+  | "korail";
 
 export type ProjectCard = {
   slug: ProjectSlug;
