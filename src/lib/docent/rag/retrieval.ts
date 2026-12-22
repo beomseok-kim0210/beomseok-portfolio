@@ -24,6 +24,7 @@
 import { projectRegistry, registryEntity, selfEntityId, softEntityRegistry, type RegistryEntity } from "@/lib/docent/corpus/registry";
 
 import { PORTFOLIO_INVENTORY_CHUNK_ID, getCorpus } from "./corpus";
+import { projectEntity } from "./entities";
 import type { DenseIndex } from "./embeddings";
 import { tokenize, tokenizeQuery } from "./tokenize";
 import type { PageContext, ProjectId, RagChunk, Section } from "./types";
@@ -408,6 +409,18 @@ const CANONICAL_SECTION_ORDER: readonly Section[] = [
 const PER_SECTION_CAP = 2;
 const PORTFOLIO_FILL_SECTIONS: readonly Section[] = ["overview", "role", "result"];
 
+/**
+ * 페이지가 넘기는 프로젝트 슬러그(URL 기준: "docent", "wedding")를 코퍼스의 프로젝트 ID 로 맞춘다.
+ * 큐레이션 스냅샷은 ID 가 다르다("digital-docent", "wedding-dress-ai") — 맞추지 않으면 그 페이지에서 이름 없이 묻는
+ * 질문이 조각이 하나도 없는 프로젝트로 좁혀져 근거가 비었다.
+ */
+function resolvePageProject(ix: ReturnType<typeof index>, slug: ProjectId | null): ProjectId | null {
+  if (!slug) return null;
+  if (ix.docs.some((d) => d.chunk.projectId === slug)) return slug;
+  const title = projectEntity(slug)?.title;
+  return (title ? detectProjects(title)[0] : undefined) ?? slug;
+}
+
 export function retrieve(rawQuery: string, page: PageContext | null, options: RetrievalOptions = {}): RetrievalResult {
   const t0 = performance.now();
   const ix = index();
@@ -435,7 +448,7 @@ export function retrieve(rawQuery: string, page: PageContext | null, options: Re
   const pronounSoft = explicitProjects.length === 0 && addressesDocent(query) ? selfEntityId() : null;
   const softEntity = systemSoft ?? (contextProject ? null : pronounSoft);
   const pageProject: ProjectId | null = page?.pageType === "project" || page?.pageType === "playground"
-    ? (page.projectSlug ?? null)
+    ? resolvePageProject(ix, page.projectSlug ?? null)
     : null;
 
   /* --- 1. 목록별 순위 ------------------------------------------------- */
@@ -597,9 +610,14 @@ export function retrieve(rawQuery: string, page: PageContext | null, options: Re
     const softInTop = soft !== null && currentOrder.slice(0, 6).some((id) => ix.byId.get(id)?.chunk.projectId === soft);
     // 2인칭만으로 가리킨 도슨트는 가장 약한 신호다("ECON 성능이 네 프로젝트 실측이야?" 의 "네" 는 포트폴리오 주인일 수 있다) —
     // 다른 프로젝트 특유의 말이 있으면 그 프로젝트가 상위에 함께 있어도 넘어간다.
-    const softIsPronoun = soft !== null && soft === pronounSoft && !systemSoft && !contextProject;
+const topChunk = currentSignal ? ix.byId.get(currentOrder[0])?.chunk : undefined;
+    const topIsProfile = topChunk !== undefined && isProfileChunk(topChunk) && topChunk.id !== PORTFOLIO_INVENTORY_CHUNK_ID;
+        const softIsPronoun = soft !== null && soft === pronounSoft && !systemSoft && !contextProject;
     const target: ProjectId | "profile" | null = specific && specific !== soft && (!softInTop || (softIsPronoun && soft === softEntity))
       ? specific
+      // 프로젝트 페이지에 있을 뿐 대화가 없고, 현재 질문의 1위가 프로필 조각이며 상위 6에 그 페이지 프로젝트가 하나도 없으면
+      // ("수상 경력 알려줘") 사람을 묻는 질문이다 — 페이지는 힌트지 필터가 아니다.
+      : pageOnlySoft && !softInTop && topIsProfile ? "profile"
       : soft ?? (currentDominant === "profile" ? "profile" : specific);
     if (target && target !== "profile") {
       scope = "project";

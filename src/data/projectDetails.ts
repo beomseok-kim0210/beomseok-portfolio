@@ -661,8 +661,8 @@ const projectDetailEntries: ProjectDetail[] = [
         },
       ],
       validation: [
-        { label: "Hit@1 / Hit@3 / Hit@5", value: "0.676 / 0.912 / 0.971", note: "curated eval set · production hybrid" },
-        { label: "MRR", value: "0.796", note: "curated eval set · production hybrid" },
+        { label: "Hit@1 / Hit@3 / Hit@5", value: "0.667 / 0.912 / 0.971", note: "curated eval set · production hybrid" },
+        { label: "MRR", value: "0.791", note: "curated eval set · production hybrid" },
         { label: "CONVO Hit@1", value: "0.70", note: "multi-turn curated evaluation" },
         { label: "Wrong-project", value: "0", note: "curated eval set" },
         { label: "Unsupported FP", value: "0", note: "curated eval set" },

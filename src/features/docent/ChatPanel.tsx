@@ -39,7 +39,7 @@ function VoiceLifecycleIndicator({ voice }: { voice: VoiceState }) {
   const active = voice.lifecycle === "VOICE_WARMING"
     || voice.lifecycle === "VOICE_DELAYED"
     || voice.lifecycle === "VOICE_SYNTHESIZING";
-  const dotColor = voice.lifecycle === "VOICE_ERROR" ? "bg-amber-300" : "bg-blue-300";
+  const dotColor = voice.lifecycle === "VOICE_ERROR" ? "bg-amber-500" : "bg-[var(--dd-accent)]";
 
   return (
     <div
@@ -57,7 +57,7 @@ function VoiceLifecycleIndicator({ voice }: { voice: VoiceState }) {
             animate={{ opacity: 1, y: 0 }}
             exit={reduceMotion ? { opacity: 0 } : { opacity: 0, y: -2 }}
             transition={{ duration: reduceMotion ? 0 : 0.18 }}
-            className="flex max-w-[min(58vw,24rem)] items-center justify-end gap-2 text-right text-[11px] leading-4 text-slate-400"
+            className="flex max-w-[min(58vw,24rem)] items-center justify-end gap-2 text-right text-[11px] leading-4 text-[color:var(--dd-soft)]"
           >
             <span
               aria-hidden="true"
@@ -95,23 +95,23 @@ function FailureRecovery({
 
   return (
     <div
-      className="mt-2 max-w-[92%] rounded-xl border border-amber-300/20 bg-amber-300/[0.07] p-3 text-xs text-amber-50"
+      className="mt-2 max-w-[92%] rounded-xl border border-[color:var(--dd-warn-rule)] bg-[var(--dd-warn-bg)] p-3 text-xs text-[color:var(--dd-warn-ink)]"
       data-docent-failure={failure.stage}
     >
       {/* 단계 이름은 진단용이다 — data-docent-failure 로만 남기고 방문자에게 보이지 않는다. */}
       <p className="leading-5">{failure.message}</p>
       <div className="mt-3 flex flex-wrap gap-2">
-        <button type="button" onClick={retry} disabled={waitSeconds > 0} className="inline-flex items-center gap-1.5 rounded-full border border-amber-200/25 px-3 py-1.5 text-amber-100 disabled:cursor-wait disabled:opacity-45">
+        <button type="button" onClick={retry} disabled={waitSeconds > 0} className="inline-flex items-center gap-1.5 rounded-full border border-[color:var(--dd-warn-rule)] px-3 py-1.5 text-[color:var(--dd-warn-ink)] disabled:cursor-wait disabled:opacity-45">
           <RotateCcw className="h-3 w-3" />
           {waitSeconds > 0 ? `${waitSeconds}초 후 다시 시도` : "다시 시도"}
         </button>
-        <button type="button" onClick={continueTextOnly} disabled={waitSeconds > 0} className="rounded-full border border-white/15 px-3 py-1.5 text-slate-200 disabled:cursor-wait disabled:opacity-45">
+        <button type="button" onClick={continueTextOnly} disabled={waitSeconds > 0} className="rounded-full border border-[color:var(--dd-rule)] px-3 py-1.5 text-[color:var(--dd-body)] disabled:cursor-wait disabled:opacity-45">
           텍스트로 계속
         </button>
       </div>
       <div className="mt-3 flex flex-wrap gap-1.5" aria-label="추천 질문">
         {docentStarterQuestions.slice(0, 2).map((question) => (
-          <button key={question} type="button" onClick={() => send(question)} className="rounded-full bg-white/[0.06] px-2.5 py-1 text-left text-[11px] text-slate-300 hover:bg-white/[0.1]">
+          <button key={question} type="button" onClick={() => send(question)} className="rounded-full bg-[var(--dd-surface)] px-2.5 py-1 text-left text-[11px] text-[color:var(--dd-body)] hover:bg-[var(--dd-surface)]">
             {question}
           </button>
         ))}
@@ -184,28 +184,28 @@ export function ChatPanel({
   return (
     <div
       className={fill
-        ? "flex h-full min-h-0 flex-1 flex-col rounded-[26px] border border-white/10 bg-white/[0.04] shadow-[inset_0_1px_0_rgba(255,255,255,0.03)] backdrop-blur-sm lg:rounded-[32px]"
+        ? "flex h-full min-h-0 flex-1 flex-col rounded-[26px] border border-[color:var(--dd-rule)] bg-[var(--dd-surface)] backdrop-blur-sm lg:rounded-[32px]"
         : compact
-          ? "flex h-[52vh] min-h-[360px] flex-col rounded-[24px] border border-white/10 bg-white/[0.04] backdrop-blur-sm"
-        : "flex h-[60vh] min-h-[420px] flex-col rounded-[32px] border border-white/10 bg-white/[0.04] backdrop-blur-sm lg:h-[560px]"}
+          ? "flex h-[52vh] min-h-[360px] flex-col rounded-[24px] border border-[color:var(--dd-rule)] bg-[var(--dd-surface)] backdrop-blur-sm"
+        : "flex h-[60vh] min-h-[420px] flex-col rounded-[32px] border border-[color:var(--dd-rule)] bg-[var(--dd-surface)] backdrop-blur-sm lg:h-[560px]"}
       data-docent-mode={mode ?? ""}
       data-docent-grounded={lastAnswer ? String(lastAnswer.grounded) : ""}
       data-docent-active-project={lastAnswer?.activeProject ?? ""}
     >
-      <div className="flex items-center justify-between border-b border-white/10 px-4 py-3 sm:px-6 sm:py-4">
-        <p className="hidden small-label text-slate-400 sm:block">Ask the docent</p>
+      <div className="flex items-center justify-between border-b border-[color:var(--dd-rule)] px-4 py-3 sm:px-6 sm:py-4">
+        <p className="hidden small-label text-[color:var(--dd-soft)] sm:block">Ask the docent</p>
         <div className="flex items-center gap-2">
           {mode === "fallback" ? (
             <span
               title={docentCopy.demoNotice}
-              className="rounded-full border border-amber-400/40 bg-amber-400/10 px-3 py-1 text-xs font-medium text-amber-300"
+              className="rounded-full border border-[color:var(--dd-warn-rule)] bg-[var(--dd-warn-bg)] px-3 py-1 text-xs font-medium text-[color:var(--dd-warn-ink)]"
             >
               {docentCopy.demoBadge}
             </span>
           ) : mode === "evidence" ? (
             <span
               title={docentCopy.evidenceNotice}
-              className="rounded-full border border-emerald-400/40 bg-emerald-400/10 px-3 py-1 text-xs font-medium text-emerald-300"
+              className="rounded-full border border-[color:var(--dd-ok-rule)] bg-[var(--dd-ok-bg)] px-3 py-1 text-xs font-medium text-[color:var(--dd-ok-ink)]"
             >
               {docentCopy.evidenceBadge}
             </span>
@@ -220,8 +220,8 @@ export function ChatPanel({
               title={voice.voiceEnabled ? "음성 답변 켜짐" : "음성 답변 꺼짐"}
               className={
                 voice.voiceEnabled
-                  ? "inline-flex h-8 w-8 items-center justify-center rounded-full border border-blue-400/50 bg-blue-400/15 text-blue-300"
-                  : "inline-flex h-8 w-8 items-center justify-center rounded-full border border-white/15 bg-white/[0.06] text-slate-400 transition-colors hover:text-slate-200"
+                  ? "inline-flex h-8 w-8 items-center justify-center rounded-full border border-[color:var(--dd-accent)] bg-[var(--dd-accent-soft)] text-[color:var(--dd-accent-ink)]"
+                  : "inline-flex h-8 w-8 items-center justify-center rounded-full border border-[color:var(--dd-rule)] bg-[var(--dd-surface)] text-[color:var(--dd-soft)] transition-colors hover:text-[color:var(--dd-body)]"
               }
             >
               {voice.voiceEnabled ? (
@@ -239,16 +239,16 @@ export function ChatPanel({
         aria-live="polite"
         data-docent-status={surfaceStatus}
         data-docent-stage={surfaceStage}
-        className="flex min-h-9 shrink-0 items-center gap-2 border-b border-white/[0.07] bg-sky-300/[0.035] px-4 text-[11px] text-slate-400 sm:px-6"
+        className="flex min-h-9 shrink-0 items-center gap-2 border-b border-[color:var(--dd-rule)] bg-[var(--dd-status)] px-4 text-[11px] text-[color:var(--dd-soft)] sm:px-6"
       >
-        <span aria-hidden="true" className={`h-1.5 w-1.5 rounded-full ${surfaceStatus === "failed" ? "bg-amber-300" : surfaceStatus === "ready" ? "bg-emerald-300" : "bg-sky-300"} ${surfaceStatus === "searching" || surfaceStatus === "answering" || surfaceStatus === "warming_voice" || surfaceStatus === "delayed" ? "animate-pulse motion-reduce:animate-none" : ""}`} />
+        <span aria-hidden="true" className={`h-1.5 w-1.5 rounded-full ${surfaceStatus === "failed" ? "bg-amber-500" : surfaceStatus === "ready" ? "bg-emerald-500" : "bg-[var(--dd-accent)]"} ${surfaceStatus === "searching" || surfaceStatus === "answering" || surfaceStatus === "warming_voice" || surfaceStatus === "delayed" ? "animate-pulse motion-reduce:animate-none" : ""}`} />
         <span>
           {avatarRecovering && surfaceStatus !== "ready" && surfaceStatus !== "failed"
             ? ACTIVATION_PENDING_COPY
             : DOCENT_STATUS_COPY[surfaceStatus]}
         </span>
         {voice.voiceEnabled && requestState.status !== "ready" ? (
-          <span className="ml-auto hidden text-slate-500 sm:inline">텍스트 우선</span>
+          <span className="ml-auto hidden text-[color:var(--dd-faint)] sm:inline">텍스트 우선</span>
         ) : null}
       </div>
 
@@ -262,7 +262,7 @@ export function ChatPanel({
       >
         {messages.length === 0 ? (
           <div className="flex min-h-full flex-col justify-end gap-2" data-docent-starters>
-            <p className="mb-2 text-sm text-slate-400">
+            <p className="mb-2 text-sm text-[color:var(--dd-soft)]">
               이런 질문으로 시작해 보세요:
             </p>
             {docentStarterQuestions.map((q) => (
@@ -270,7 +270,7 @@ export function ChatPanel({
                 key={q}
                 type="button"
                 onClick={() => send(q)}
-                className="w-fit rounded-full border border-white/15 bg-white/[0.06] px-4 py-2 text-left text-sm text-slate-200 transition-colors hover:border-blue-400/50 hover:bg-blue-400/10"
+                className="w-fit rounded-full border border-[color:var(--dd-rule)] bg-[var(--dd-surface)] px-4 py-2 text-left text-sm text-[color:var(--dd-body)] transition-colors hover:border-[color:var(--dd-accent)] hover:bg-[var(--dd-accent-soft)]"
               >
                 {q}
               </button>
@@ -294,8 +294,8 @@ export function ChatPanel({
                   {message.content || showCaret ? <div
                     className={
                       isUser
-                        ? "max-w-[85%] break-words rounded-2xl rounded-br-md bg-blue-500/90 px-4 py-3 text-sm leading-relaxed text-white"
-                        : "max-w-[85%] break-words rounded-2xl rounded-bl-md border border-white/10 bg-white/[0.07] px-4 py-3 text-sm leading-relaxed text-slate-100"
+                        ? "max-w-[85%] break-words rounded-2xl rounded-br-md bg-[var(--dd-accent)] px-4 py-3 text-sm leading-relaxed text-[color:var(--dd-on-accent)]"
+                        : "max-w-[85%] break-words rounded-2xl rounded-bl-md border border-[color:var(--dd-rule)] bg-[var(--dd-surface)] px-4 py-3 text-sm leading-relaxed text-[color:var(--dd-body)]"
                     }
                   >
                     {/* 아직 한 글자도 오지 않은 동안 커서만 두면 입력칸처럼 보인다 —
@@ -306,7 +306,7 @@ export function ChatPanel({
                           <span
                             key={delay}
                             aria-hidden="true"
-                            className="h-1.5 w-1.5 animate-pulse rounded-full bg-slate-400 motion-reduce:animate-none"
+                            className="h-1.5 w-1.5 animate-pulse rounded-full bg-[var(--dd-soft)] motion-reduce:animate-none"
                             style={{ animationDelay: `${delay}ms`, animationDuration: "1.1s" }}
                           />
                         ))}
@@ -315,7 +315,7 @@ export function ChatPanel({
                       <>
                         {(isUser ? message.content : stripEmphasisForDisplay(message.content)) || "…"}
                         {showCaret ? (
-                          <span className="ml-0.5 inline-block h-4 w-[2px] animate-pulse bg-blue-300 align-middle motion-reduce:animate-none" />
+                          <span className="ml-0.5 inline-block h-4 w-[2px] animate-pulse bg-[var(--dd-accent)] align-middle motion-reduce:animate-none" />
                         ) : null}
                       </>
                     )}
@@ -343,9 +343,9 @@ export function ChatPanel({
           event.preventDefault();
           submit();
         }}
-        className="border-t border-white/10 p-3 sm:p-4"
+        className="border-t border-[color:var(--dd-rule)] p-3 sm:p-4"
       >
-        <div className="mx-auto flex w-full max-w-[860px] items-center gap-2 rounded-full border border-white/15 bg-white/[0.06] pl-5 pr-2">
+        <div className="mx-auto flex w-full max-w-[860px] items-center gap-2 rounded-full border border-[color:var(--dd-rule)] bg-[var(--dd-surface)] pl-5 pr-2">
           <input
             ref={inputRef}
             type="text"
@@ -356,7 +356,7 @@ export function ChatPanel({
             }
             maxLength={docentConfig.maxInputLength}
             disabled={isStreaming || voice.listening}
-            className="h-12 flex-1 bg-transparent text-sm text-slate-100 placeholder:text-slate-500 focus:outline-none disabled:opacity-50"
+            className="h-12 flex-1 bg-transparent text-sm text-[color:var(--dd-text)] placeholder:text-[color:var(--dd-faint)] focus:outline-none disabled:opacity-50"
             aria-label="도슨트에게 질문하기"
           />
           {voice.sttSupported ? (
@@ -369,7 +369,7 @@ export function ChatPanel({
               className={
                 voice.listening
                   ? "inline-flex h-9 w-9 animate-pulse items-center justify-center rounded-full bg-red-500 text-white"
-                  : "inline-flex h-9 w-9 items-center justify-center rounded-full border border-white/15 bg-white/[0.06] text-slate-300 transition-colors hover:text-white disabled:opacity-30"
+                  : "inline-flex h-9 w-9 items-center justify-center rounded-full border border-[color:var(--dd-rule)] bg-[var(--dd-surface)] text-[color:var(--dd-body)] transition-colors hover:text-[color:var(--dd-text)] disabled:opacity-30"
               }
             >
               <Mic className="h-4 w-4" />
@@ -379,7 +379,7 @@ export function ChatPanel({
             type="submit"
             disabled={isStreaming || !input.trim()}
             aria-label="질문 보내기"
-            className="inline-flex h-9 w-9 items-center justify-center rounded-full bg-blue-500 text-white transition-opacity disabled:opacity-30"
+            className="inline-flex h-9 w-9 items-center justify-center rounded-full bg-[var(--dd-accent)] text-[color:var(--dd-on-accent)] transition-opacity disabled:opacity-30"
           >
             <SendHorizontal className="h-4 w-4" />
           </button>

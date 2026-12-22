@@ -15,9 +15,9 @@ const AvatarCanvas = dynamic(() => import("./AvatarCanvas"), {
 
 function AvatarSkeleton() {
   return (
-    <div className="mx-auto h-[clamp(148px,24dvh,210px)] w-full shrink-0 overflow-hidden rounded-[24px] bg-[radial-gradient(ellipse_at_center,rgba(59,130,246,0.15),rgba(11,17,32,0.6))] lg:aspect-square lg:h-auto lg:max-w-[520px] lg:rounded-[30px]">
+    <div className="mx-auto h-[clamp(148px,24dvh,210px)] w-full shrink-0 overflow-hidden rounded-[24px] bg-[var(--dd-stage)] lg:aspect-square lg:h-auto lg:max-w-[520px] lg:rounded-[30px]">
       <div className="flex h-full items-center justify-center">
-        <div className="h-3 w-3 animate-pulse rounded-full bg-blue-400/70 motion-reduce:animate-none" />
+        <div className="h-3 w-3 animate-pulse rounded-full bg-[var(--dd-accent)] motion-reduce:animate-none" />
       </div>
     </div>
   );
@@ -86,8 +86,8 @@ export function DocentExperience({ focusInputToken = 0, layout = "workspace", sh
         data-docent-page-type={runtime.pageContext.pageType}
         data-docent-project={runtime.pageContext.projectSlug ?? ""}
       >
-        <p className="shrink-0 truncate px-1 text-[11px] text-slate-500">
-          현재 보고 있는 내용 · <span className="text-slate-300">{contextLabel}</span>
+        <p className="shrink-0 truncate px-1 text-[11px] text-[color:var(--dd-faint)]">
+          현재 보고 있는 내용 · <span className="text-[color:var(--dd-body)]">{contextLabel}</span>
         </p>
         <section className="min-h-0 flex-1" data-docent-conversation-region aria-label="AI 도슨트 대화">
           <ChatPanel
@@ -120,19 +120,19 @@ export function DocentExperience({ focusInputToken = 0, layout = "workspace", sh
         className={
           sidecar
             ? "flex shrink-0 flex-col"
-            : "flex min-h-0 flex-col rounded-[26px] border border-white/[0.08] bg-[#07101f]/75 p-3 shadow-[inset_0_1px_0_rgba(255,255,255,0.035)] sm:p-4 lg:rounded-[32px] lg:p-5"
+            : "flex min-h-0 flex-col rounded-[26px] border border-[color:var(--dd-rule)] bg-[var(--dd-stage)] p-3 sm:p-4 lg:rounded-[32px] lg:p-5"
         }
         data-docent-avatar-region
         aria-label="AI 도슨트 아바타와 현재 문맥"
       >
         <div className={sidecar ? "hidden" : "mb-3 flex shrink-0 items-end justify-between gap-4 lg:mb-5 lg:items-start"}>
           <div>
-            <p className="cinematic-label text-[11px] text-sky-300">AI DOCENT</p>
-            <h2 className="mt-1 text-lg font-semibold tracking-[-0.02em] text-white lg:text-2xl">
+            <p className="cinematic-label text-[11px] text-[color:var(--dd-accent-ink)]">AI DOCENT</p>
+            <h2 className="mt-1 text-lg font-semibold tracking-[-0.02em] text-[color:var(--dd-text)] lg:text-2xl">
               포트폴리오를 함께 살펴봐요
             </h2>
           </div>
-          <span className="hidden rounded-full border border-emerald-300/20 bg-emerald-300/[0.06] px-3 py-1 text-[11px] text-emerald-200 sm:inline-flex">
+          <span className="hidden rounded-full border border-[color:var(--dd-ok-rule)] bg-[var(--dd-ok-bg)] px-3 py-1 text-[11px] text-[color:var(--dd-ok-ink)] sm:inline-flex">
             시스템 준비됨
           </span>
         </div>
@@ -152,19 +152,19 @@ export function DocentExperience({ focusInputToken = 0, layout = "workspace", sh
         />
 
         {sidecar ? (
-          <p className="mt-2 truncate px-1 text-[11px] text-slate-500">
-            현재 보고 있는 내용 · <span className="text-slate-300">{contextLabel}</span>
+          <p className="mt-2 truncate px-1 text-[11px] text-[color:var(--dd-faint)]">
+            현재 보고 있는 내용 · <span className="text-[color:var(--dd-body)]">{contextLabel}</span>
           </p>
         ) : null}
 
         <div className={sidecar ? "hidden" : "mt-3 grid shrink-0 grid-cols-2 gap-2 lg:mt-4"}>
-          <div className="rounded-2xl border border-white/[0.07] bg-white/[0.035] px-3 py-2.5 lg:px-4 lg:py-3">
-            <p className="text-[10px] uppercase tracking-[0.18em] text-slate-500">현재 보고 있는 내용</p>
-            <p className="mt-1 truncate text-xs font-medium text-slate-200 lg:text-sm">{contextLabel}</p>
+          <div className="rounded-2xl border border-[color:var(--dd-rule)] bg-[var(--dd-surface)] px-3 py-2.5 lg:px-4 lg:py-3">
+            <p className="text-[10px] uppercase tracking-[0.18em] text-[color:var(--dd-faint)]">현재 보고 있는 내용</p>
+            <p className="mt-1 truncate text-xs font-medium text-[color:var(--dd-body)] lg:text-sm">{contextLabel}</p>
           </div>
-          <div className="rounded-2xl border border-white/[0.07] bg-white/[0.035] px-3 py-2.5 lg:px-4 lg:py-3">
-            <p className="text-[10px] uppercase tracking-[0.18em] text-slate-500">대화 모드</p>
-            <p className="mt-1 text-xs font-medium text-slate-200 lg:text-sm">
+          <div className="rounded-2xl border border-[color:var(--dd-rule)] bg-[var(--dd-surface)] px-3 py-2.5 lg:px-4 lg:py-3">
+            <p className="text-[10px] uppercase tracking-[0.18em] text-[color:var(--dd-faint)]">대화 모드</p>
+            <p className="mt-1 text-xs font-medium text-[color:var(--dd-body)] lg:text-sm">
               {runtime.voice.voiceEnabled ? "텍스트 + 음성" : "텍스트"}
             </p>
           </div>
