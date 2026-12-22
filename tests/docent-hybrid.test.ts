@@ -176,7 +176,7 @@ test("dense 순위가 포트폴리오 목록·개요를 올리면 정규식 없�
   const dense = oracleQuery(["profile:portfolio:projects", "project:armi:overview:recap", "project:hangarae:overview:recap", "project:wedding:overview:recap", "project:claw-dev:overview:recap", "project:docent:overview:detail"]);
   const r = retrieve("뭐 만들었어?", null, { topK: 8, dense });
   assert.equal(r.scope, "portfolio");
-  assert.deepEqual([...new Set(r.results.map((x) => x.chunk.projectId).filter(Boolean))].sort(), ["armi", "claw-dev", "docent", "hangarae", "wedding"]);
+  assert.deepEqual([...new Set(r.results.map((x) => x.chunk.projectId).filter(Boolean))].sort(), ["armi", "claw-dev", "docent", "hangarae", "korail", "wedding"]);
 });
 
 test("문맥 질의 문자열: 직전 1~2 턴만, 어시스턴트 답은 잘라서 넣는다", () => {

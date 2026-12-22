@@ -9,7 +9,7 @@ import {
   type ReactNode,
 } from "react";
 
-import { ICONS, type IconKey } from "./content";
+import { ICONS, WIDE_SHAPES, type IconKey } from "./content";
 import s from "./story.module.css";
 
 const TIP = 0.7;
@@ -32,7 +32,7 @@ const curve = (ax: number, ay: number, bx: number, by: number) => {
 };
 
 /**
- * 선 한 줄이 흐르는 본문 틀. 안쪽의 [data-slot](아이콘 자리, 선택)과 [data-way="left|right|center"](글 블록)를
+ * 선 한 줄이 흐르는 본문 틀. 안쪽의 [data-slot](아이콘 자리, 선택), [data-shape](선이 그림이 되는 자리)와 [data-way="left|right|center"](글 블록)를
  * 찾아 경로를 만들고, 스크롤에 맞춰 그린다. [data-reveal] 블록은 화면에 들어올 때 나타난다.
  */
 export function StoryShell({
@@ -97,8 +97,21 @@ export function StoryShell({
         cur = back;
       }
     }
-    story.querySelectorAll<HTMLElement>("[data-way]").forEach((el) => {
+    story.querySelectorAll<HTMLElement>("[data-way],[data-shape]").forEach((el) => {
       const b = box(el);
+      const wide = el.dataset.shape ? WIDE_SHAPES[el.dataset.shape] : undefined;
+      if (wide) {
+        // 선이 이 자리에서 그림이 된다: 지금까지의 선을 끊고, 모양을 그린 뒤, 모양의 끝에서 다시 이어 간다.
+        const k = b.w / wide.w;
+        const entry = { x: b.x + wide.start[0] * k, y: b.y + wide.start[1] * k };
+        if (entry.y <= Math.max(cur.y, from) + 40) return;
+        next.push({ d: `${d}${curve(cur.x, cur.y, entry.x, entry.y)}`, tx: 0, ty: 0, k: 1, a: from, b: entry.y });
+        from = b.y + wide.h * k;
+        next.push({ d: wide.d, tx: b.x, ty: b.y, k, a: entry.y, b: from });
+        cur = { x: b.x + wide.end[0] * k, y: b.y + wide.end[1] * k };
+        d = `M ${cur.x} ${cur.y}`;
+        return;
+      }
       // 글이 왼쪽이면 선은 오른쪽으로, 가운데 블록이면 정중앙으로 지난다.
       const bow =
         mobile || el.dataset.way === "center"

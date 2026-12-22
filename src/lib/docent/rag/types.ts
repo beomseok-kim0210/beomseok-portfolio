@@ -10,7 +10,7 @@
  * 레거시 코퍼스(src/data 빌더)의 프로젝트 식별자. URL 슬러그와 같다. 큐레이션 스냅샷이 들어오면 프로젝트 목록은
  * 엔티티 등록부(src/lib/docent/corpus/registry.ts)가 정한다 — 그래서 ProjectId 는 문자열이다.
  */
-export const PROJECT_IDS = ["armi", "hangarae", "wedding", "claw-dev", "docent"] as const;
+export const PROJECT_IDS = ["korail", "armi", "hangarae", "wedding", "claw-dev", "docent"] as const;
 export type ProjectId = string;
 
 export const ENTITY_TYPES = [

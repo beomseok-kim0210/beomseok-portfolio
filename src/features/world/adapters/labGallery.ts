@@ -117,7 +117,7 @@ export function docentPrint() {
       x.fillStyle = ink.ink; x.font = `600 22px ${MONO}`; x.fillText(l as string, bx, yy + 25);
       x.fillStyle = i === 2 ? "#fff" : "#fff"; x.font = `700 20px ${MONO}`; x.fillText((v as number).toFixed(3), bx + 132, yy + 24);
     });
-    bigNumber(x, 960, 790, "0.980", "HIT@5", ink, 150);
+    bigNumber(x, 960, 790, "0.971", "HIT@5", ink, 150);
     x.fillStyle = ink.ink; x.font = `500 24px ${FONT}`; x.fillText("embedding 장애 → BM25만으로 답변", 965, 900);
     foot(x, "BM25 · text-embedding-3-small · RRF · Supertonic · LAM · React Three Fiber", ink);
   });

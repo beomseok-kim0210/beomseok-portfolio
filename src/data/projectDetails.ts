@@ -26,7 +26,7 @@ const weddingComparisonChallenge = {
   problem:
     "신부들은 드레스 투어에서 시착 1벌당 5~8만 원을 지불해야 하고, 충분한 비교 없이 제한된 선택지 안에서 결정해야 했습니다.",
   investigation:
-    "SMPL·PIFuHD·ICON·ECON·PaMIR을 비교하며 인체 복원 가정이 큰 드레스 부피와 레이어를 표현하기에 맞지 않음을 확인했습니다. 비용과 비교 기회의 제약을 푸는 방향으로 문제를 재정의했습니다.",
+    "SMPL·PIFuHD·ICON·ECON을 비교하며 인체 복원 가정이 큰 드레스 부피와 레이어를 표현하기에 맞지 않음을 확인했습니다. 비용과 비교 기회의 제약을 푸는 방향으로 문제를 재정의했습니다.",
   solution:
     "Stable Diffusion으로 사용자 얼굴 사진과 스타일 텍스트를 결합하고, Body·Color·Design·Accessory·Style 전문가 역할별 프롬프트 조건을 구조화했습니다. 여러 생성 옵션과 설명 근거를 비교하도록 구성했습니다.",
   result:
@@ -43,7 +43,7 @@ const projectDetailEntries: ProjectDetail[] = [
     theme: "armi",
     problemQuestion: ["병실에서", "AI는 어디까지", "사람을 도울 수 있을까?"],
     description:
-      "환자의 음성·텍스트 요청을 Qwen 30B 기반 LangGraph Agent가 구조화하고, 답변·검색·기억 조회·로봇 행동과 의료진 알림으로 연결한 팀 병상 보조 서비스입니다.",
+      "환자의 음성·텍스트 요청을 Qwen 30B 기반 LangGraph Agent가 구조화하고, 답변·검색·기억 조회·로봇 행동·간호사 호출의 다섯 갈래로 연결한 팀 병상 보조 서비스입니다.",
     role: [
       "Qwen 30B Agent 라우팅·구조화 출력·Tavily 검색 분기 설계",
       "Redis 원문·상태와 Chroma 장기 기억 검색 흐름 설계",
@@ -106,7 +106,7 @@ const projectDetailEntries: ProjectDetail[] = [
         { label: "정성 검토 · Watch 중복 알림 정책", value: "신규 PENDING", note: "최초 로드와 신규 호출을 구분하고 requestId 중복 제거·urgency별 강조 기준을 검토했습니다." },
         { label: "정성 검증 · KWS 실행 자산", value: "도입 중단", note: "클래스는 있었지만 model·tokens·keywords가 없어 시연 가능성을 보장하지 못했습니다." },
       ],
-      result: "Agent 판단을 답변·검색·기억 조회와 로봇 미션에 연결하고, 환자·의료진 UI에서 음성·실시간 상태를 다루는 기준을 정리했습니다.",
+      result: "Agent 판단을 답변·검색·기억 조회·로봇 미션·간호사 호출에 연결하고, 환자·의료진 UI에서 음성·실시간 상태를 다루는 기준을 정리했습니다.",
     },
     media: {
       videoSrc: fullVideoSources.armi,
@@ -173,7 +173,7 @@ const projectDetailEntries: ProjectDetail[] = [
     description:
       "재활 동작을 게임처럼 바꾸고, 사용자의 움직임이 즉시 피드백으로 돌아오는 AIoT 재활 보조 시스템입니다.",
     role: [
-      "발 데이터 20,507장 선별·수동 라벨링·YOLOv11-M fine-tuning",
+      "발 데이터 20,507장 선별·검수·YOLOv11-M fine-tuning",
       "온디바이스 모델 선택·성능 분석",
       "React·Three.js 실시간 피드백 UI 구현",
       "AI × 3D × UX 통합",
@@ -183,8 +183,8 @@ const projectDetailEntries: ProjectDetail[] = [
     techStack: [
       "YOLOv11-M",
       "MMPOSE",
-      "Jetson Nano",
-      "Manual Labeling",
+      "Jetson Orin Nano",
+      "Pseudo-label Review",
       "Fine-tuning",
       "Blender",
       "MCP",
@@ -202,19 +202,19 @@ const projectDetailEntries: ProjectDetail[] = [
       problem: "재활 운동의 발끝·뒤꿈치 인식 부족과 센서 좌표 흔들림, 오래된 프레임 누적이 현재 자세 피드백을 방해했습니다.",
       role: {
         personal: [
-          "발 데이터 20,507장 선별·수동 라벨링과 YOLOv11-M fine-tuning 참여",
-          "Jetson Nano 온디바이스 모델 선택·성능 분석 참여",
+          "발 데이터 20,507장 선별·검수과 YOLOv11-M fine-tuning 참여",
+          "Jetson Orin Nano 온디바이스 모델 선택·성능 분석 참여",
           "React·Three.js 피드백 UI·게이미피케이션·좌표→피드백 연결과 3D 자산 파이프라인 구현",
         ],
         team: [
-          "YOLO Pose + Depth로 18 keypoints·프레임당 54개 x/y/z 좌표를 처리하는 AIoT 자세 분석 시스템 구현",
-          "Jetson Nano 추론·depth jitter 완충·Redis 좌표 전송을 웹 게임 피드백에 연결",
+          "YOLO Pose + Depth로 21 keypoints (COCO 17 + 발 4)·프레임당 63개 x/y/z 좌표를 처리하는 AIoT 자세 분석 시스템 구현",
+          "Jetson Orin Nano 추론·depth jitter 완충·Redis 좌표 전송을 웹 게임 피드백에 연결",
         ],
       },
       decisions: [
         {
           title: "threshold 조정보다 발 데이터 재구축",
-          reason: "기존 모델이 발끝·뒤꿈치를 충분히 잡지 못해 임계값 조정만으로 해결되지 않았습니다. 문제에 맞는 발 데이터를 선별·수동 라벨링하고 YOLOv11-M을 재학습했습니다.",
+          reason: "기존 모델이 발끝·뒤꿈치를 충분히 잡지 못해 임계값 조정만으로 해결되지 않았습니다. 문제에 맞는 발 데이터를 선별·검수하고 YOLOv11-M을 재학습했습니다.",
         },
         {
           title: "과거 프레임 큐 대신 최신 좌표 우선",
@@ -228,7 +228,7 @@ const projectDetailEntries: ProjectDetail[] = [
       validation: [
         { label: "모델 평가 지표 · Precision", value: "0.447 → 0.982", note: "발 포인트 인식 개선 실험의 YOLOv11-M 재학습 전후 평가 지표입니다." },
         { label: "모델 평가 지표 · mAP50 / mAP50-95", value: "0.988 / 0.925", note: "재학습 전 각각 0.872 / 0.747에서 개선됐습니다." },
-        { label: "실시간 파이프라인", value: "약 30 FPS", note: "Jetson Nano 추론·Depth·Redis·웹 피드백 파이프라인입니다." },
+        { label: "실시간 파이프라인", value: "약 30 FPS", note: "Jetson Orin Nano 추론·Depth·Redis·웹 피드백 파이프라인입니다." },
       ],
       result: "발 포인트 모델 평가 지표를 개선하고 최신 자세를 3D 게임 피드백에 연결했습니다. 팀 프로젝트는 SSAFY 프로젝트 대회 1위를 수상했습니다.",
     },
@@ -239,14 +239,14 @@ const projectDetailEntries: ProjectDetail[] = [
     },
     highlights: [
       { label: "Award", value: "1위 수상", description: "SSAFY 프로젝트 대회" },
-      { label: "Data", value: "20,507장", description: "발 데이터 선별 및 수동 라벨링" },
+      { label: "Data", value: "20,507장", description: "발 데이터 선별 및 검수" },
       { label: "Precision", value: "0.447 → 0.982", description: "모델 평가 지표 · 발 포인트 인식 정확도" },
       { label: "mAP50", value: "0.872 → 0.988", description: "모델 평가 지표 · 재학습 전후" },
     ],
     architecture: {
       title: "움직임을 데이터로 바꾸고, 데이터는 다시 피드백이 됩니다.",
       description:
-        "YOLO Pose + Depth → Jetson Nano → Redis → React·Three.js 피드백으로 연결했습니다. 18 keypoints의 x/y/z, 프레임당 54개 좌표를 처리하며 depth jitter를 완충하고 최신 상태만 화면에 반영했습니다.",
+        "YOLO Pose + Depth → Jetson Orin Nano → Redis → React·Three.js 피드백으로 연결했습니다. 21 keypoints (COCO 17 + 발 4)의 x/y/z, 프레임당 63개 좌표를 처리하며 depth jitter를 완충하고 최신 상태만 화면에 반영했습니다.",
       items: [
         {
           title: "Gamification Frontend",
@@ -268,15 +268,15 @@ const projectDetailEntries: ProjectDetail[] = [
         {
           title: "On-device AI",
           description:
-            "Jetson Nano에서 모델 선택·성능을 분석했습니다. 과거 프레임 큐 누적을 제거하고 timestamp 기준 최신 좌표를 Redis로 전송해 현재 자세를 우선했습니다.",
-          tech: ["Jetson Nano", "YOLOv11-M", "Depth Camera", "Redis", "Latest-state"],
+            "Jetson Orin Nano에서 모델 선택·성능을 분석했습니다. 과거 프레임 큐 누적을 제거하고 timestamp 기준 최신 좌표를 Redis로 전송해 현재 자세를 우선했습니다.",
+          tech: ["Jetson Orin Nano", "YOLOv11-M", "Depth Camera", "Redis", "Latest-state"],
         },
       ],
     },
     troubleshooting: [challenges[4], gamificationChallenge],
     result: [
       "발 포인트 인식 정확도를 모델 평가 지표로 확인했습니다: Precision 0.447 → 0.982, mAP50 0.872 → 0.988, mAP50-95 0.747 → 0.925로 개선했습니다.",
-      "20,507장의 발 데이터를 직접 선별하고 수동 라벨링했습니다.",
+      "20,507장의 발 데이터를 선별하고, 자동 라벨링 결과를 검수해 학습 데이터로 만들었습니다.",
       "SSAFY 프로젝트 대회에서 1위를 수상했습니다.",
     ],
   },
@@ -288,7 +288,7 @@ const projectDetailEntries: ProjectDetail[] = [
     theme: "wedding",
     problemQuestion: ["사람은", "자신에게 가장 어울리는 선택을", "얼마나 알고 있을까?"],
     description:
-      "SMPL·PIFuHD·ICON·ECON·PaMIR의 인체 복원 가정과 드레스 부피 표현 한계를 분석한 뒤, Stable Diffusion 생성·전문가 역할 프롬프트·옵션 비교로 전환한 팀 프로젝트입니다.",
+      "SMPL·PIFuHD·ICON·ECON의 인체 복원 가정과 드레스 부피 표현 한계를 분석한 뒤, Stable Diffusion 생성·전문가 역할 프롬프트·옵션 비교로 전환한 팀 프로젝트입니다.",
     role: ["3D 복원 후보 검토·환경 검증", "실패 원인 분석·문제 재정의", "Stable Diffusion 전환", "전문가 역할별 프롬프트 구조 설계"],
     techStack: [
       "Generative AI",
@@ -323,7 +323,7 @@ const projectDetailEntries: ProjectDetail[] = [
       decisions: [
         {
           title: "인체 복원과 의상 복원 문제 구분",
-          reason: "SMPL·PIFuHD·ICON·ECON·PaMIR을 비교했지만 몸 중심의 복원 가정은 넓게 퍼지는 드레스의 빈 공간·볼륨·레이어에 맞지 않았습니다. 논문 성능보다 의상 표현과 환경 재현 가능성을 함께 봤습니다.",
+          reason: "SMPL·PIFuHD·ICON·ECON을 비교했지만 몸 중심의 복원 가정은 넓게 퍼지는 드레스의 빈 공간·볼륨·레이어에 맞지 않았습니다. 논문 성능보다 의상 표현과 환경 재현 가능성을 함께 봤습니다.",
         },
         {
           title: "3D 복원 중단 → Stable Diffusion 전환",
@@ -337,7 +337,7 @@ const projectDetailEntries: ProjectDetail[] = [
       validation: [
         { label: "정성 검증 · 복원 샘플", value: "ECON 부분 성공", note: "몸에 붙는 머메이드 라인은 비교적 복원됐지만 큰 볼가운의 내부 공간·스커트 부피는 유지하지 못했습니다." },
         { label: "정성 검증 · 환경 재현", value: "ICON 환경 실패", note: "공개 코드의 PyTorch·CUDA·PyTorch3D·Conda 버전 충돌로 안정적인 재현이 어려웠습니다." },
-        { label: "후보 모델 비교", value: "후보 비교", note: "SMPL·PIFuHD·ICON·ECON·PaMIR의 의상 표현과 환경 재현 가능성을 비교했습니다." },
+        { label: "후보 모델 비교", value: "후보 비교", note: "SMPL·PIFuHD·ICON·ECON의 의상 표현과 환경 재현 가능성을 비교했습니다." },
       ],
       result: "3D 복원 실패를 근거로 문제를 재정의하고 Stable Diffusion 생성·전문가 역할 프롬프트·옵션 비교로 전환했습니다. 생성형 AI 활용 산업융합 프로젝트 최우수상을 수상했습니다.",
     },
@@ -367,7 +367,7 @@ const projectDetailEntries: ProjectDetail[] = [
         {
           title: "Technology Decision",
           description:
-            "SMPL·PIFuHD·ICON·ECON·PaMIR을 비교 검토했습니다. ICON은 환경 재현이 어려웠고 ECON은 큰 드레스 부피를 유지하지 못해 3D 제품 방향을 중단했습니다.",
+            "SMPL·PIFuHD·ICON·ECON을 비교 검토했습니다. ICON은 환경 재현이 어려웠고 ECON은 큰 드레스 부피를 유지하지 못해 3D 제품 방향을 중단했습니다.",
         },
         {
           title: "Prompt Structure",
@@ -559,7 +559,7 @@ const projectDetailEntries: ProjectDetail[] = [
     highlights: [
       { label: "Context", value: "PageContext", description: "pathname과 현재 섹션을 질문 문맥으로 전달" },
       { label: "Retrieval", value: "Hybrid RAG", description: "BM25와 Dense 결과를 RRF로 융합" },
-      { label: "Evaluation", value: "Hit@5 0.980", description: "production hybrid · curated eval set" },
+      { label: "Evaluation", value: "Hit@5 0.971", description: "production hybrid · curated eval set" },
       { label: "Voice", value: "Supertonic + LAM", description: "같은 합성 음원 기반 4D lip-sync" },
     ],
     architecture: {
@@ -661,8 +661,8 @@ const projectDetailEntries: ProjectDetail[] = [
         },
       ],
       validation: [
-        { label: "Hit@1 / Hit@3 / Hit@5", value: "0.647 / 0.912 / 0.980", note: "curated eval set · production hybrid" },
-        { label: "MRR", value: "0.786", note: "curated eval set · production hybrid" },
+        { label: "Hit@1 / Hit@3 / Hit@5", value: "0.676 / 0.912 / 0.971", note: "curated eval set · production hybrid" },
+        { label: "MRR", value: "0.796", note: "curated eval set · production hybrid" },
         { label: "CONVO Hit@1", value: "0.70", note: "multi-turn curated evaluation" },
         { label: "Wrong-project", value: "0", note: "curated eval set" },
         { label: "Unsupported FP", value: "0", note: "curated eval set" },
@@ -796,6 +796,168 @@ const projectDetailEntries: ProjectDetail[] = [
         "비밀을 덜 아는 모델과 증거 기반 진행을 결합해 자유 질문이 흔들려도 끝까지 수사 가능한 V1 기준선을 완성했습니다.",
       status: "V1 · V2 planned",
       scope: "solo",
+    },
+  },
+  {
+    slug: "korail",
+    title: "KORAIL 안전교육 영상 에이전트",
+    subtitle: "Accident Report → 1-minute Safety Video",
+    label: "AI Agent",
+    theme: "lab",
+    problemQuestion: ["긴 사고보고서를", "현장에서 1분 안에 보는", "세로 영상으로"],
+    description:
+      "사고보고서 PDF 한 쪽을 올리면 대본, 그림, 영상, 합성을 에이전트가 이어서 처리해 1분짜리 세로 안전교육 영상을 내보내는 서비스입니다. 2026 한국철도공사 미래내일 일경험(프로젝트형)에서 4인 팀의 팀장으로 만들었습니다.",
+    role: [
+      "팀장 · 코레일 담당자와 요구사항 확정",
+      "AI 에이전트 설계·구현 (LangGraph)",
+      "영상 모델 비교와 비용 관리",
+      "서버 배포 자동화 (AWS Lightsail · GitHub Actions)",
+    ],
+    techStack: [
+      "Python",
+      "LangGraph",
+      "OpenAI API",
+      "fal",
+      "ElevenLabs",
+      "Tavily",
+      "ffmpeg",
+      "Spring Boot",
+      "PostgreSQL",
+      "React 19",
+      "Docker Compose",
+      "Caddy",
+      "GitHub Actions",
+      "AWS Lightsail",
+    ],
+    media: {
+      caption: "서버에서 사람 손 없이 완성한 66초 영상 (절연구간 판타 오취급, 2026-12-15)",
+    },
+    highlights: [
+      { label: "Unattended", value: "6편", description: "배포한 서버에서 사고보고서 4종으로 사람 손 없이 완성" },
+      { label: "Cost", value: "$3.77", description: "한 편 평균 · 범위 $2.82~$4.98" },
+      { label: "Time", value: "39.7분", description: "한 편 평균 · 범위 29~48분" },
+      { label: "Output", value: "1080×1920", description: "63~71초 · 9~16컷 · 한국어 음성과 자막" },
+    ],
+    architecture: {
+      title: "싼 단계에서 먼저 검사하고, 통과한 것만 비싼 단계로 넘깁니다.",
+      description:
+        "웹에서 PDF를 올리고 예상 비용을 확인하면 백엔드가 작업을 기록하고, 에이전트가 대본 → 그림 → 예행 → 음성 → 촬영 → 합성 순서로 진행합니다. 대본·그림·영상 단계마다 검사 역할이 있고, 떨어진 것만 다시 만듭니다.",
+      items: [
+        {
+          title: "Web · 비용 확인과 진행 보기",
+          description: "PDF 올리기, 만들기 전 예상 비용 확인, 진행 상황, 결과 확인과 '수정 필요' 기록까지 한 화면 흐름으로 묶었습니다.",
+          tech: ["React 19", "Vite"],
+        },
+        {
+          title: "Backend · 작업과 비용 기록",
+          description: "작업 상태, 실제 과금액, 결과 파일을 기록합니다. 한 편의 예산 한도에 닿으면 과금을 멈춥니다.",
+          tech: ["Spring Boot", "PostgreSQL"],
+        },
+        {
+          title: "Agent · 대본 → 그림 → 영상",
+          description: "보고서 1쪽을 '무슨 사고였나 → 왜 났나 → 무엇을 바꿔야 하나' 흐름의 컷으로 나누고, 설비의 실제 사진을 찾아 참고해 컷마다 첫 장면을 그린 뒤, 통과한 그림에 움직임만 더합니다.",
+          tech: ["LangGraph", "OpenAI API", "fal", "Tavily"],
+        },
+        {
+          title: "Review loop · 검사와 재시도",
+          description: "검사에서 떨어지면 감독 역할이 '지시를 고쳐 다시', '끝 장면을 고정해 다시', '구도를 바꿔 다시' 가운데 하나를 고릅니다. 세 번 모두 떨어지면 가장 나은 촬영본을 고르고 그 사실을 결과에 남깁니다.",
+          tech: ["Self-review", "Retry policy"],
+        },
+        {
+          title: "Deploy · 서버 한 대",
+          description: "웹, 백엔드, 에이전트, DB를 Docker Compose 컨테이너 4개로 올리고, master에 올리면 검사 → 이미지 빌드 → 서버 배포가 자동으로 이어집니다.",
+          tech: ["AWS Lightsail", "Docker Compose", "Caddy", "GitHub Actions"],
+        },
+      ],
+    },
+    troubleshooting: [
+      {
+        title: "다 만들고 멈춘 작업",
+        summary: "발표 전날 밤, 한 컷이 세 번 검사에 떨어지자 작업 전체가 멈췄습니다.",
+        problem: "서버 작업이 61.9초 미리보기까지 만들고 '차단됨'으로 끝났습니다. 한 컷이 세 번 모두 검사에 떨어지면 사람의 확인을 기다리도록 되어 있었습니다.",
+        investigation: "진행 기록을 따라가 멈춘 지점이 재시도 한도 뒤의 사람 확인 대기라는 것을 찾았습니다.",
+        solution: "세 번 다 떨어지면 AI가 촬영본들을 비교해 가장 나은 것을 고르고, 그 사실을 결과에 남기도록 바꿨습니다. 테스트를 추가하고 자동 검사를 통과시킨 뒤 배포했습니다.",
+        result: "같은 보고서를 다시 돌렸을 때 한 컷이 세 번 떨어졌지만 66초 영상이 완성됐고, 이 영상이 발표 기준 합격본이 됐습니다.",
+        tech: ["LangGraph", "Retry policy", "GitHub Actions"],
+      },
+      {
+        title: "모르는 설비를 지어 그리는 AI",
+        summary: "생김새를 모르는 설비를 그럴듯하게 지어 그렸습니다.",
+        problem: "보고서에 '전원공급 접속불량'이 나오자 에이전트가 실제로 없는 설비를 그렸습니다. 현장 직원이 보면 바로 틀린 것을 알 그림이었습니다.",
+        investigation: "'원인 설비가 화면에 없다'는 검사 지적이 오히려 지어 그리기를 유도하고 있었습니다.",
+        solution: "보고서의 그림, 지식 항목, 찾은 사진 중 어느 것도 생김새를 주지 않으면 그리지 않고, 그 일의 결과를 보여 주도록 규칙을 바꿨습니다.",
+        result: "같은 보고서에서 지어낸 설비가 사라졌습니다.",
+        tech: ["Prompt rules", "Reference search"],
+      },
+      {
+        title: "방향을 확인하기 전에 쓴 돈",
+        summary: "초기에 대본이 정해지기 전에 영상부터 만들어 약 $20~25를 결과 없이 썼습니다.",
+        problem: "영상 생성은 비싸고 결과를 예측하기 어려운데, 방향 확인 없이 바로 영상을 만들었습니다.",
+        investigation: "그림은 한 장에 약 100원, 영상은 한 컷에 많게는 약 440원이었습니다. 틀린 것을 그림에서 잡으면 다시 찍는 영상이 줄어듭니다.",
+        solution: "대본 → 그림 → 영상 순서를 원칙으로 세우고, 과금 없이 끝까지 돌려 보는 예행 모드와 한 편의 예산 한도를 만들었습니다.",
+        result: "이후 서버 실행은 한 편 $2.82~$4.98 안에서 끝났고, 시연 영상은 16컷 중 2컷만 다시 찍었습니다.",
+        tech: ["Dry run", "Budget cap"],
+      },
+      {
+        title: "요금표와 청구액의 차이",
+        summary: "영상 모델 5개를 같은 조건으로 비교하고, 실제 청구액을 요금표와 대조했습니다.",
+        problem: "어느 영상 모델이 철도 장면에 맞는지, 실제로 얼마가 드는지 알 수 없었습니다.",
+        investigation: "같은 첫 그림과 같은 지시로 5개 모델을 약 $0.9에 비교했고, 한 달 사용 내역을 요금표와 대조했습니다.",
+        solution: "차량이 끝까지 제 선로를 지킨 모델 하나를 골랐고, 720p가 표시 단가의 약 3배로 청구되는 것을 확인해 360p로 만들고 내보낼 때 키우도록 정했습니다.",
+        result: "고른 모델이 비교한 5개 중 가격도 가장 낮았습니다.",
+        tech: ["fal", "Model comparison"],
+      },
+    ],
+    result: [
+      "배포한 서버에서 서로 다른 사고보고서 4종으로 영상 6편을 사람 손 없이 완성했습니다. 한 편 평균 $3.77, 39.7분입니다.",
+      "2026-12-16 한국철도공사 최종 발표에서 시연했습니다. 실제 도입 범위는 정해지지 않았습니다.",
+      "한계: 지금은 보고서 1쪽(사고 1건)만 읽고, 신호·전차선처럼 지식 항목이 없는 분야의 설비는 그리지 않고 넘어갑니다.",
+    ],
+    brief: {
+      problem:
+        "사고조사 보고서는 전부 글이고, 정작 알아야 할 기관사와 현장 직원은 긴 글을 읽을 틈이 없었습니다. 사람이 영상으로 만들면 보고서마다 요약·장면 구성·그림·촬영·검수·편집을 처음부터 반복해야 했습니다.",
+      role: {
+        personal: [
+          "팀장으로 코레일 담당자와 흐름·세로 영상·비용 확인 요구를 확정",
+          "LangGraph 제작 그래프와 단계별 검사·재시도 구조 설계·구현",
+          "영상 모델 5종 비교, 요금표와 실제 청구액 대조",
+          "AWS Lightsail 한 대에 Docker Compose · GitHub Actions 배포 자동화",
+        ],
+        team: ["웹 화면(React)", "백엔드(Spring Boot · PostgreSQL)"],
+      },
+      decisions: [
+        {
+          title: "영상보다 그림을 먼저 그렸습니다.",
+          reason: "그림은 한 장에 약 100원, 영상은 한 컷에 많게는 약 440원이라, 틀린 것을 싼 단계에서 걸러야 다시 찍는 영상이 줄기 때문입니다.",
+        },
+        {
+          title: "단계마다 에이전트가 스스로 검사하게 했습니다.",
+          reason: "대본은 1분 안에 끝나는지와 현장 용어를, 그림과 영상은 문장과 장면이 맞는지를 봐야 사람 손 없이 끝까지 갈 수 있기 때문입니다.",
+        },
+        {
+          title: "모르는 설비는 그리지 않게 했습니다.",
+          reason: "안전교육에서는 그럴듯한 그림보다 틀리지 않는 그림이 먼저이고, 현장 직원은 기기 모양이 조금만 달라도 알아보기 때문입니다.",
+        },
+        {
+          title: "세 번 떨어지면 멈추지 않고 가장 나은 것을 골랐습니다.",
+          reason: "자동화에서는 완벽하지 않다고 멈추는 것보다, 결과를 내고 무엇이 부족했는지 알리는 쪽이 쓰는 사람에게 더 쓸모 있기 때문입니다.",
+        },
+      ],
+      validation: [
+        { label: "서버 무인 완성", value: "6편", note: "사고보고서 4종 · 63~71초 · 9~16컷" },
+        { label: "한 편 평균", value: "$3.77 · 39.7분", note: "범위 $2.82~$4.98 · 29~48분" },
+        { label: "대본 자체 점검", value: "82곳", note: "6편에서 에이전트가 스스로 찾아 다시 쓴 곳 · 편당 8~30곳" },
+        { label: "그림 첫 검사 통과", value: "71 / 83컷", note: "나머지 12컷은 15번 다시 그려 통과" },
+        { label: "영상 한 번에 통과", value: "71 / 83컷", note: "12컷을 15번 재촬영 · 끝 장면 고정 8, 지시문 새로 5, 구도 변경 1, 표현 완화 1" },
+        { label: "끝내 검사 못 넘은 컷", value: "1 / 83컷", note: "가장 나은 촬영본을 넣고 결과에 그 사실을 남김" },
+        { label: "검사 모델 자체 시험", value: "5 / 6컷", note: "사람 판정과 일치 · 깨진 4컷은 모두 잡음 · 공개 데이터 93개 중 63개 일치" },
+        { label: "비용 구성", value: "영상 62% · 그림 37%", note: "6편 합계 $22.63 중 영상 $13.92 · 그림 $8.40 · 음성 $0.31" },
+        { label: "에이전트 코드", value: "16,716줄", note: "파이썬 · 테스트 함수 280개 · 제작 규칙 16개 절 · 철도 지식 11항목" },
+      ],
+      result:
+        "대본 → 그림 → 영상 순서와 단계별 자체 검사로, 배포한 서버에서 1분 안전교육 영상 6편을 사람 손 없이 완성하고 최종 발표에서 시연했습니다.",
+      status: "한국철도공사 일경험 · 4인 팀 · 팀장 · 2026.10 ~ 12",
+      scope: "team",
     },
   },
   {
@@ -940,6 +1102,7 @@ const projectDetailEntries: ProjectDetail[] = [
 ];
 
 const projectOrder: ProjectDetail["slug"][] = [
+  "korail",
   "ai-docent",
   "bcos",
   "armi",

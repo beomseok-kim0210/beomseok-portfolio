@@ -4,9 +4,9 @@ export const hangaraeHero = {
   eyebrow: "Realtime Motion Feedback Case Study",
   title: ["움직임을 데이터로,", "데이터를 피드백으로 바꾸기까지."],
   subtitle:
-    "행가래는 발 데이터 선별·수동 라벨링과 YOLOv11-M 재학습부터, Jetson Nano·Depth·Redis 좌표 파이프라인과 React·Three.js 자세 피드백을 연결한 팀 프로젝트입니다.",
+    "행가래는 발 데이터 선별·검수과 YOLOv11-M 재학습부터, Jetson Orin Nano·Depth·Redis 좌표 파이프라인과 React·Three.js 자세 피드백을 연결한 팀 프로젝트입니다.",
   metrics: [
-    "18 Keypoints",
+    "21 Keypoints",
     "200+ Tests",
     "약 30 FPS · 실시간 파이프라인",
     "3D Pinpoint",
@@ -110,10 +110,10 @@ export const hangaraeTroubles: HangaraeTrouble[] = [
       "재활 보행 동작에 맞는 발 이미지가 부족했고, 일반 데이터로는 발의 미세한 위치를 안정적으로 잡지 못했습니다.",
     approaches: [
       "기존 모델을 유지하고 confidence threshold만 조정한다",
-      "발 데이터를 직접 선별·라벨링해 YOLOv11-M을 재학습한다",
+      "발 데이터를 선별·검수해 YOLOv11-M을 재학습한다",
     ],
     decision:
-      "발 이미지 66,950장 중 품질 좋은 20,507장을 직접 선별·라벨링하고 YOLOv11-M을 재학습했습니다.",
+      "발 이미지 66,950장 중 품질 좋은 20,507장을 선별·검수하고 YOLOv11-M을 재학습했습니다.",
     rationale:
       "threshold 조정으로는 애초에 발을 못 잡는 문제가 풀리지 않았습니다. 문제 도메인(재활 보행)에 맞는 데이터를 직접 만들어 재학습하는 것이 정확도를 가장 크게 끌어올린다고 판단했습니다.",
     result:
@@ -125,7 +125,7 @@ export const hangaraeTroubles: HangaraeTrouble[] = [
       { label: "모델 평가 지표 · mAP50", before: "0.872", after: "0.988" },
       { label: "모델 평가 지표 · mAP50-95", before: "0.747", after: "0.925" },
     ],
-    tech: ["YOLOv11-M", "Data Labeling", "Re-training", "Pose Detection"],
+    tech: ["YOLOv11-M", "Data Curation", "Re-training", "Pose Detection"],
     visualType: "yolo-metrics",
   },
   {
@@ -212,7 +212,7 @@ export const hangaraeTroubles: HangaraeTrouble[] = [
     title: "좌표를 다 처리하니 화면이 오히려 늦어졌습니다.",
     diagnosis: "실시간에서 중요한 건 '모든 데이터 처리'가 아니라 '현재 상태 반영'이었습니다.",
     problem:
-      "Jetson Nano의 좌표 생성 주기와 브라우저 렌더 주기가 달라, 오래된 좌표가 늦게 반영되면 캐릭터가 튀거나 이전 자세가 보였습니다.",
+      "Jetson Orin Nano의 좌표 생성 주기와 브라우저 렌더 주기가 달라, 오래된 좌표가 늦게 반영되면 캐릭터가 튀거나 이전 자세가 보였습니다.",
     cause:
       "Redis로 들어오는 좌표를 순서대로 모두 처리하면 실제 동작보다 화면이 뒤처졌고, Three.js는 requestAnimationFrame으로 돌아 수신과 렌더 주기가 어긋났습니다.",
     approaches: [
@@ -266,14 +266,14 @@ export const hangaraeResultMetrics = [
     description: "자산 제작부터 실시간 피드백까지 전체 흐름을 하나의 필름으로 정리했습니다.",
   },
   {
-    value: "18",
+    value: "21",
     label: "Tracked Keypoints",
-    description: "YOLO Pose + Depth로 발끝·뒤꿈치를 포함한 18 keypoints를 처리했습니다.",
+    description: "YOLO Pose + Depth로 발끝·뒤꿈치를 포함한 21 keypoints (COCO 17 + 발 4)를 처리했습니다.",
   },
   {
-    value: "54",
+    value: "63",
     label: "Coordinate Values per Frame",
-    description: "18개 keypoint의 3축 좌표를 프레임 단위 스트림으로 처리했습니다.",
+    description: "21개 keypoint의 3축 좌표를 프레임 단위 스트림으로 처리했습니다.",
   },
   {
     value: "200+",
@@ -288,7 +288,7 @@ export const hangaraeResultMetrics = [
   {
     value: "약 30 FPS",
     label: "Redis Coordinate Stream",
-    description: "Jetson Nano 추론·Depth·Redis·웹 피드백 파이프라인입니다. 최신 좌표를 Redis로 전송하며 과거 프레임 큐 누적을 제거했습니다.",
+    description: "Jetson Orin Nano 추론·Depth·Redis·웹 피드백 파이프라인입니다. 최신 좌표를 Redis로 전송하며 과거 프레임 큐 누적을 제거했습니다.",
   },
 ] as const;
 
@@ -306,7 +306,7 @@ export const hangaraeTechGroups = [
   },
   {
     label: "Realtime Coordinates",
-    items: ["Jetson Nano", "Depth Camera", "YOLO Pose", "Redis", "Realtime State"],
+    items: ["Jetson Orin Nano", "Depth Camera", "YOLO Pose", "Redis", "Realtime State"],
   },
   {
     label: "Visual Layer",
@@ -314,17 +314,17 @@ export const hangaraeTechGroups = [
   },
   {
     label: "Model & Data",
-    items: ["20,507장 수동 라벨링", "YOLOv11-M Fine-tuning", "On-device Model Selection", "Performance Analysis"],
+    items: ["20,507장 선별·검수", "YOLOv11-M Fine-tuning", "On-device Model Selection", "Performance Analysis"],
   },
 ] as const;
 
 export const hangaraeRecap = {
   definition:
-    "행가래는 YOLO Pose + Depth로 18 keypoints·프레임당 54개 좌표를 처리하고, Jetson Nano·Redis를 거쳐 게임 피드백에 연결한 팀 AIoT 재활 보조 시스템입니다. 저는 20,507장 발 데이터 선별·수동 라벨링, YOLOv11-M fine-tuning, 온디바이스 모델 선택·성능 분석에 참여하고 React·Three.js 피드백 UI·게이미피케이션·3D 자산 파이프라인을 맡았습니다.",
+    "행가래는 YOLO Pose + Depth로 21 keypoints (COCO 17 + 발 4)·프레임당 63개 좌표를 처리하고, Jetson Orin Nano·Redis를 거쳐 게임 피드백에 연결한 팀 AIoT 재활 보조 시스템입니다. 저는 20,507장 발 데이터 선별·검수, YOLOv11-M fine-tuning, 온디바이스 모델 선택·성능 분석에 참여하고 React·Three.js 피드백 UI·게이미피케이션·3D 자산 파이프라인을 맡았습니다.",
   takeaways: [
     {
       label: "Realtime Coordinates",
-      note: "프레임당 54개 좌표를 최신 상태로 저장하고, 과거 프레임 누적 없이 현재 자세를 화면에 반영했습니다.",
+      note: "프레임당 63개 좌표를 최신 상태로 저장하고, 과거 프레임 누적 없이 현재 자세를 화면에 반영했습니다.",
     },
     {
       label: "Threshold Tuning",

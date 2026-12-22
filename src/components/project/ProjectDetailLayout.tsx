@@ -2,6 +2,7 @@ import { PaperHeader } from "@/components/ui/PaperHeader";
 import { projectDetails } from "@/data/projectDetails";
 import { OpenGlobalDocentButton } from "@/features/docent/OpenGlobalDocentButton";
 import type { IconKey } from "@/features/linehome/content";
+import { KorailProcess, ReportToVideo } from "@/features/linehome/KorailProcess";
 import { pitches } from "@/features/linehome/pitch";
 import { ProjectStory } from "@/features/linehome/ProjectStory";
 import { CrimeSceneLaunchButton } from "@/features/playground/CrimeSceneLaunchButton";
@@ -22,6 +23,7 @@ type ProjectDetailLayoutProps = {
 };
 
 const ICON: Record<string, IconKey> = {
+  korail: "korail",
   "ai-docent": "docent",
   bcos: "agents",
   "claw-dev": "agents",
@@ -31,8 +33,8 @@ const ICON: Record<string, IconKey> = {
   wedding: "wedding",
 };
 
-/** 홈 레일과 같은 순서. Claw Dev 는 후속작인 BCOS 로 이어진다. */
-const ORDER = ["ai-docent", "bcos", "armi", "crime-scene", "hangarae", "wedding"];
+/** 홈 레일과 같은 순서. BCOS 는 홈에서 내렸고, Claw Dev 에서만 이어진다. */
+const ORDER = ["korail", "ai-docent", "armi", "crime-scene", "hangarae", "wedding"];
 
 /**
  * 상세 페이지 (3차 리메이크): 위쪽은 한 프로젝트 = 한 메시지(주장 → 문제 → 한 수 → 증거 → 내 몫),
@@ -65,6 +67,15 @@ export function ProjectDetailLayout({ project }: ProjectDetailLayoutProps) {
       <HangaraeCaseStudy />
     ) : project.slug === "armi" ? (
       <ArmiCaseStudy />
+    ) : project.slug === "korail" ? (
+      <>
+        <KorailProcess />
+        <ProjectOverview project={project} />
+        <ProjectRole project={project} />
+        <ProjectArchitecture project={project} />
+        <ProjectTroubleshooting project={project} />
+        <ProjectResult project={project} />
+      </>
     ) : project.personalStory ? (
       <PersonalProjectStory project={project} />
     ) : (
@@ -95,6 +106,7 @@ export function ProjectDetailLayout({ project }: ProjectDetailLayoutProps) {
         role={brief?.role.personal ?? project.role}
         tech={project.techStack}
         videoSrc={project.media.videoSrc}
+        media={project.slug === "korail" ? <ReportToVideo /> : undefined}
         links={project.personalStory?.links}
         next={{ href: `/projects/${nextProject.slug}`, title: nextProject.title }}
         action={

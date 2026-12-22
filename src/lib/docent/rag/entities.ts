@@ -13,6 +13,7 @@ export interface ProjectEntity {
 }
 
 export const PROJECT_ENTITIES: readonly ProjectEntity[] = [
+  { id: "korail", title: "KORAIL 안전교육 영상 에이전트", aliases: ["korail", "코레일", "한국철도공사", "철도공사", "안전교육 영상", "사고보고서 영상"], pathname: "/projects/korail" },
   { id: "armi", title: "ARMI", aliases: ["armi", "아르미", "알미"], pathname: "/projects/armi" },
   { id: "hangarae", title: "행가래", aliases: ["행가래", "hangarae", "항가래"], pathname: "/projects/hangarae" },
   { id: "wedding", title: "Wedding AI", aliases: ["wedding", "웨딩", "드레스", "dress"], pathname: "/projects/wedding" },

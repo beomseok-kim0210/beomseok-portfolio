@@ -84,17 +84,17 @@ export const projects: Project[] = [
     label: "Rehabilitation AI",
     headline: "재활 동작을 게임처럼 바꾸고,\n움직임이 즉시 피드백으로 돌아오게 했습니다.",
     description:
-      "팀은 YOLO Pose + Depth·Jetson Nano·Redis로 자세 좌표를 게임 피드백에 연결했습니다. 저는 발 데이터 선별·라벨링과 모델 fine-tuning·성능 분석에 참여하고 React·Three.js UI·게이미피케이션을 구현했습니다.",
+      "팀은 YOLO Pose + Depth·Jetson Orin Nano·Redis로 자세 좌표를 게임 피드백에 연결했습니다. 저는 발 데이터 선별·검수과 모델 fine-tuning·성능 분석에 참여하고 React·Three.js UI·게이미피케이션을 구현했습니다.",
     background: "#F7FFFB",
     foreground: "text-[#111827]",
     muted: "text-slate-600",
     core: "운동은 했지만,\n정말 올바르게\n움직인 걸까?",
     sections: ["Gamification", "AI × 3D", "Elderly UX", "On-device AI"],
-    points: ["데이터 선별·수동 라벨링", "YOLOv11-M Fine-tuning", "React·Three.js 피드백", "온디바이스 성능 분석"],
+    points: ["데이터 선별·검수", "YOLOv11-M Fine-tuning", "React·Three.js 피드백", "온디바이스 성능 분석"],
     identity: "AIoT 재활 보조 시스템 — 발 포인트 모델·실시간 3D 피드백",
-    role: "개인: 20,507장 데이터 선별·수동 라벨링·YOLOv11-M fine-tuning·온디바이스 모델 선택·성능 분석·React/Three.js UI·게임화 / 팀: YOLO Pose + Depth·Jetson·Redis 자세 분석 연동",
+    role: "개인: 20,507장 데이터 선별·검수·YOLOv11-M fine-tuning·온디바이스 모델 선택·성능 분석·React/Three.js UI·게임화 / 팀: YOLO Pose + Depth·Jetson·Redis 자세 분석 연동",
     award: "SSAFY 프로젝트 대회 1위 수상",
-    technologies: ["Claude", "Blender MCP", "YOLOv11-M", "MMPOSE", "Jetson Nano", "LLM Report", "React", "Three.js", "YOLO Pose", "Depth Camera", "Redis", "Manual Labeling", "Fine-tuning"],
+    technologies: ["Claude", "Blender MCP", "YOLOv11-M", "MMPOSE", "Jetson Orin Nano", "LLM Report", "React", "Three.js", "YOLO Pose", "Depth Camera", "Redis", "Pseudo-label Review", "Fine-tuning"],
     productCards: [
       {
         title: "Gamification Frontend",
@@ -114,20 +114,20 @@ export const projects: Project[] = [
       {
         title: "On-device AI",
         description:
-          "20,507장 발 데이터를 선별·수동 라벨링하고 YOLOv11-M을 fine-tuning했습니다. Jetson Nano 온디바이스 모델 선택·성능 분석에도 참여했습니다.",
+          "20,507장 발 데이터를 선별·검수하고 YOLOv11-M을 fine-tuning했습니다. Jetson Orin Nano 온디바이스 모델 선택·성능 분석에도 참여했습니다.",
       },
       {
         title: "Latest-state Coordinates",
         description:
-          "YOLO Pose + Depth의 18 keypoints·프레임당 54개 x/y/z 좌표를 처리했습니다. depth jitter를 완충하고 Redis 전송·웹 렌더에서 과거 프레임 큐 누적을 제거해 timestamp 기준 최신 좌표를 우선했습니다.",
+          "YOLO Pose + Depth의 21 keypoints (COCO 17 + 발 4)·프레임당 63개 x/y/z 좌표를 처리했습니다. depth jitter를 완충하고 Redis 전송·웹 렌더에서 과거 프레임 큐 누적을 제거해 timestamp 기준 최신 좌표를 우선했습니다.",
       },
     ],
     metrics: [
       { label: "모델 평가 지표 · Precision", before: "0.447", after: "0.982", caption: "발 포인트 인식 정확도 · 재학습 전후" },
       { label: "모델 평가 지표 · mAP50", before: "0.872", after: "0.988", caption: "YOLOv11-M 재학습 전후" },
       { label: "모델 평가 지표 · mAP50-95", before: "0.747", after: "0.925", caption: "YOLOv11-M 재학습 전후" },
-      { label: "Labeled Foot Data", after: "20,507", caption: "직접 선별·수동 라벨링한 이미지" },
-      { label: "Realtime Pipeline", after: "약 30 FPS", caption: "Jetson Nano 추론·Depth·Redis·웹 피드백 파이프라인" },
+      { label: "Curated Foot Data", after: "20,507", caption: "선별·검수한 학습 이미지" },
+      { label: "Realtime Pipeline", after: "약 30 FPS", caption: "Jetson Orin Nano 추론·Depth·Redis·웹 피드백 파이프라인" },
     ],
     impact:
       "발 포인트 인식 정확도(모델 평가 지표)를 개선하고 최신 자세를 게임 피드백에 연결했습니다. 팀 프로젝트는 SSAFY 프로젝트 대회 1위를 수상했습니다.",
@@ -139,7 +139,7 @@ export const projects: Project[] = [
     label: "Choice Intelligence",
     headline: "AI를 현실 재현 기술이 아니라\n의사결정을 돕는 비교 도구로 설계했습니다.",
     description:
-      "SMPL·PIFuHD·ICON·ECON·PaMIR의 인체 복원 가정과 큰 드레스 부피 표현 한계를 분석하고, Stable Diffusion 생성·전문가 역할 프롬프트·옵션 비교로 전환한 팀 프로젝트입니다.",
+      "SMPL·PIFuHD·ICON·ECON의 인체 복원 가정과 큰 드레스 부피 표현 한계를 분석하고, Stable Diffusion 생성·전문가 역할 프롬프트·옵션 비교로 전환한 팀 프로젝트입니다.",
     background: "#FFF9F8",
     foreground: "text-[#111827]",
     muted: "text-slate-600",

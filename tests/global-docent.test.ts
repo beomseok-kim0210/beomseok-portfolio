@@ -64,7 +64,7 @@ test("hints are deterministic, section-specific, and limited to meaningful proje
 test("authored hint facts match canonical data", () => {
   const hangarae = read("src/data/hangaraeCaseStudy.ts");
   const armi = read("src/data/armiCaseStudy.ts");
-  for (const fact of ["66,950", "20,507", "0.447", "0.982", "18개 keypoint"]) {
+  for (const fact of ["66,950", "20,507", "0.447", "0.982", "21개 keypoint"]) {
     assert.ok(hangarae.includes(fact), `missing canonical Hangarae fact: ${fact}`);
   }
   for (const fact of ["connectionState", "subscriptionState", "활성 sessionId", "gRPC", "Robot State Event"]) {

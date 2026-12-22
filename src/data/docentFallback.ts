@@ -20,25 +20,33 @@ export const docentFallbackEntries: DocentFallbackEntry[] = [
     keywords: ["프로젝트", "만들었", "작품", "projects", "built", "portfolio", "works", "bcos", "crime scene", "crime-scene", "크라임"],
     emotion: "smile",
     answer:
-      "공개 프로젝트는 Digital Docent(하이브리드 RAG 포트폴리오 안내), BCOS(작업·세션 중심 AI 코딩 오케스트레이션), ARMI(병상 환자 AI 에이전트), Crime Scene(3D 탐색·AI 심문 추리 게임), 행가래(재활 운동 자세 분석), Claw Dev(역할 기반 멀티에이전트 개발 도구), Wedding Dress AI(드레스 착용 이미지 생성)입니다.",
+      "공개 프로젝트는 KORAIL 안전교육 영상 에이전트(사고보고서 한 쪽을 1분 세로 영상으로 만드는 AI 에이전트), Digital Docent(하이브리드 RAG 포트폴리오 안내), BCOS(작업·세션 중심 AI 코딩 오케스트레이션), ARMI(병상 환자 AI 에이전트), Crime Scene(3D 탐색·AI 심문 추리 게임), 행가래(재활 운동 자세 분석), Claw Dev(역할 기반 멀티에이전트 개발 도구), Wedding Dress AI(드레스 착용 이미지 생성)입니다.",
     answerEn:
-      "Public projects: Digital Docent (hybrid RAG portfolio guide), BCOS (task and session AI coding orchestration), ARMI (bedside AI agent), Crime Scene (3D investigation and AI interrogation game), Hangarae (rehab exercise pose analysis), Claw Dev (role-based multi-agent development tool), and Wedding Dress AI (dress try-on image generation).",
+      "Public projects: the KORAIL safety video agent (turns one page of an accident report into a one-minute vertical video), Digital Docent (hybrid RAG portfolio guide), BCOS (task and session AI coding orchestration), ARMI (bedside AI agent), Crime Scene (3D investigation and AI interrogation game), Hangarae (rehab exercise pose analysis), Claw Dev (role-based multi-agent development tool), and Wedding Dress AI (dress try-on image generation).",
+  },
+  {
+    keywords: ["korail", "코레일", "철도", "안전교육", "사고보고서", "일경험", "쇼츠", "railway", "safety video"],
+    emotion: "smile",
+    answer:
+      "KORAIL 안전교육 영상 에이전트는 2026년 한국철도공사 미래내일 일경험에서 4인 팀의 팀장으로 만든 프로젝트입니다. 사고보고서 PDF 한 쪽을 올리면 대본 → 그림 → 영상 순서로 만들고 단계마다 스스로 검사해, 1분짜리 세로 안전교육 영상을 내보냅니다. 범석 님은 LangGraph 에이전트 설계·구현과 서버 배포를 맡았습니다. 배포한 서버에서 6편을 사람 손 없이 완성했고 한 편 평균 3.77달러, 39.7분이 들었으며, 최종 발표에서 시연했습니다.",
+    answerEn:
+      "The KORAIL safety video agent was built in 2026 during a Korea Railroad work-experience program, with Beomseok leading a team of four. It turns one page of an accident report PDF into a one-minute vertical safety video, working script → stills → video and checking itself at each stage. Beomseok designed and built the LangGraph agent and the server deployment. The deployed server finished six videos with no manual edits, averaging $3.77 and 39.7 minutes each, and it was demonstrated at the final presentation.",
   },
   {
     keywords: ["armi", "아르미", "병실", "간호", "음성", "voice", "healthcare", "hospital"],
     emotion: "smile",
     answer:
-      "ARMI는 병상 환자의 음성·텍스트 요청을 Qwen 30B 기반 LangGraph 에이전트가 답변·로봇 동작·검색·기억 조회로 연결하는 팀 프로젝트입니다. 범석 님은 에이전트 라우팅과 구조화 출력, Tavily 검색, Redis·Chroma 기억 흐름, 환자·의료진·Watch UI와 음성 상태 흐름을 담당했습니다.",
+      "ARMI는 병상 환자의 음성·텍스트 요청을 Qwen 30B 기반 LangGraph 에이전트가 답변·로봇 동작·검색·기억 조회·간호사 호출의 다섯 갈래로 연결하는 팀 프로젝트입니다. 범석 님은 에이전트 라우팅과 구조화 출력, Tavily 검색, Redis·Chroma 기억 흐름, 환자·의료진·Watch UI와 음성 상태 흐름을 담당했습니다.",
     answerEn:
-      "ARMI is a team project using a Qwen 30B LangGraph agent to route bedside voice or text requests to answers, robot actions, search, or memory retrieval. Beomseok handled agent routing, structured output, Tavily search, Redis/Chroma memory, patient/staff/Watch UIs, and voice state flows.",
+      "ARMI is a team project using a Qwen 30B LangGraph agent to route bedside voice or text requests to five paths: answers, robot actions, search, memory retrieval, or a nurse call. Beomseok handled agent routing, structured output, Tavily search, Redis/Chroma memory, patient/staff/Watch UIs, and voice state flows.",
   },
   {
     keywords: ["행가래", "hangarae", "재활", "운동", "요로", "비전", "yolo", "rehab", "pose"],
     emotion: "smile",
     answer:
-      "행가래는 YOLO Pose와 뎁스 카메라로 재활 운동 자세를 분석하는 팀 프로젝트로, SSAFY 프로젝트 대회 1위를 수상했습니다. 범석 님은 실시간 피드백 UI·Three.js 시각화와 발 이미지 20,507장 선별·라벨링, YOLOv11-M 파인튜닝을 담당했습니다. 모델 평가 Precision은 0.447에서 0.982로 개선됐습니다.",
+      "행가래는 YOLO Pose와 뎁스 카메라로 재활 운동 자세를 분석하는 팀 프로젝트로, SSAFY 프로젝트 대회 1위를 수상했습니다. 범석 님은 실시간 피드백 UI·Three.js 시각화와 발 이미지 20,507장 선별·검수, YOLOv11-M 파인튜닝을 담당했습니다. 모델 평가 Precision은 0.447에서 0.982로 개선됐습니다.",
     answerEn:
-      "Hangarae is a team project analyzing rehab exercise poses with YOLO Pose and a depth camera. It won 1st place in the SSAFY Project Competition. Beomseok handled realtime feedback UI, Three.js visualization, selection and labeling of 20,507 foot images, and YOLOv11-M fine-tuning. Model evaluation precision improved from 0.447 to 0.982.",
+      "Hangarae is a team project analyzing rehab exercise poses with YOLO Pose and a depth camera. It won 1st place in the SSAFY Project Competition. Beomseok handled realtime feedback UI, Three.js visualization, selection and review of 20,507 foot images, and YOLOv11-M fine-tuning. Model evaluation precision improved from 0.447 to 0.982.",
   },
   {
     keywords: ["wedding", "웨딩", "드레스", "dress", "생성형", "stable diffusion"],
@@ -60,9 +68,9 @@ export const docentFallbackEntries: DocentFallbackEntry[] = [
     keywords: ["기술", "스택", "스킬", "skills", "tech", "stack", "다루"],
     emotion: "neutral",
     answer:
-      "역량은 AI Agent / LLM(LangGraph·Qwen·Tool Calling), RAG / Retrieval(BM25·Dense Embedding·RRF·Chroma·검색 평가), Multi-Agent / AI Dev Workflow(Claude Code·Codex·작업·세션 오케스트레이션), Backend / Realtime(Spring Boot·Redis·WebSocket·gRPC), Computer Vision(YOLO·뎁스 카메라·Jetson Nano·Stable Diffusion), Frontend / 3D(React·Next.js·Flutter·Three.js), Infra / Production(Vercel·RunPod Serverless·Docker)로 나뉩니다.",
+      "역량은 AI Agent / LLM(LangGraph·Qwen·Tool Calling), RAG / Retrieval(BM25·Dense Embedding·RRF·Chroma·검색 평가), Multi-Agent / AI Dev Workflow(Claude Code·Codex·작업·세션 오케스트레이션), Backend / Realtime(Spring Boot·Redis·WebSocket·gRPC), Computer Vision(YOLO·뎁스 카메라·Jetson Orin Nano·Stable Diffusion), Frontend / 3D(React·Next.js·Flutter·Three.js), Infra / Production(Vercel·RunPod Serverless·Docker)로 나뉩니다.",
     answerEn:
-      "Capability groups: AI Agent / LLM (LangGraph, Qwen, tool calling); RAG / Retrieval (BM25, dense embeddings, RRF, Chroma, retrieval evaluation); Multi-Agent / AI Dev Workflow (Claude Code, Codex, task/session orchestration); Backend / Realtime (Spring Boot, Redis, WebSocket, gRPC); Computer Vision (YOLO, depth cameras, Jetson Nano, Stable Diffusion); Frontend / 3D (React, Next.js, Flutter, Three.js); Infra / Production (Vercel, RunPod Serverless, Docker).",
+      "Capability groups: AI Agent / LLM (LangGraph, Qwen, tool calling); RAG / Retrieval (BM25, dense embeddings, RRF, Chroma, retrieval evaluation); Multi-Agent / AI Dev Workflow (Claude Code, Codex, task/session orchestration); Backend / Realtime (Spring Boot, Redis, WebSocket, gRPC); Computer Vision (YOLO, depth cameras, Jetson Orin Nano, Stable Diffusion); Frontend / 3D (React, Next.js, Flutter, Three.js); Infra / Production (Vercel, RunPod Serverless, Docker).",
   },
   {
     keywords: ["수상", "award", "prize", "우승", "1위", "1등"],
@@ -117,7 +125,7 @@ export const docentFallbackEntries: DocentFallbackEntry[] = [
 export const docentFallbackDefault = {
   emotion: "thinking" as DocentEmotion,
   answer:
-    "그 질문에 맞는 준비된 답변은 없습니다. Digital Docent, BCOS, ARMI, Crime Scene, 행가래, Claw Dev, Wedding Dress AI와 기술 역량, 수상 경력, 성장 여정에 대해 물어보실 수 있습니다.",
+    "그 질문에 맞는 준비된 답변은 없습니다. KORAIL 안전교육 영상 에이전트, Digital Docent, BCOS, ARMI, Crime Scene, 행가래, Claw Dev, Wedding Dress AI와 기술 역량, 수상 경력, 성장 여정에 대해 물어보실 수 있습니다.",
   answerEn:
-    "I don't have a prepared answer for that. You can ask about Digital Docent, BCOS, ARMI, Crime Scene, Hangarae, Claw Dev, Wedding Dress AI, capabilities, awards, or Beomseok's background.",
+    "I don't have a prepared answer for that. You can ask about the KORAIL safety video agent, Digital Docent, BCOS, ARMI, Crime Scene, Hangarae, Claw Dev, Wedding Dress AI, capabilities, awards, or Beomseok's background.",
 };

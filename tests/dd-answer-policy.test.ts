@@ -75,7 +75,7 @@ test("어시스턴트의 이전 답변은 사실의 출처가 아니라고 프�
 
 test("정본 프로젝트 목록이 모든 프롬프트에 실린다 — 검색이 치우쳐도 AI Docent 가 빠지지 않는다", () => {
   const inventory = projectInventory();
-  for (const title of ["ARMI", "행가래", "Wedding AI", "Claw Dev", "AI Docent"]) assert.match(inventory, new RegExp(`- ${title}: \\S`));
+  for (const title of ["KORAIL 안전교육 영상 에이전트", "ARMI", "행가래", "Wedding AI", "Claw Dev", "AI Docent"]) assert.match(inventory, new RegExp(`- ${title}: \\S`));
   for (const q of ["어떤 프로젝트를 만들었나요?", "ARMI가 뭔데?", "오늘 날씨 어때?"]) {
     const p = buildGroundedSystemPrompt(null, query(q));
     assert.ok(p.includes(inventory), q);
@@ -93,8 +93,8 @@ test("LLM 없는 포트폴리오 개요 폴백: 프로젝트마다 한 줄, 내�
   assert.equal(r.scope, "portfolio");
   const answer = answerFromEvidence("어떤 프로젝트를 만들었나요?", null, r).answer;
   const lines = answer.split("\n").filter((line) => line.startsWith("- "));
-  assert.equal(lines.length, 5, answer);
-  for (const title of ["ARMI", "행가래", "Wedding AI", "Claw Dev", "AI Docent"]) assert.equal(lines.filter((l) => l.includes(title)).length, 1, title);
+  assert.equal(lines.length, 6, answer);
+  for (const title of ["KORAIL", "ARMI", "행가래", "Wedding AI", "Claw Dev", "AI Docent"]) assert.equal(lines.filter((l) => l.includes(title)).length, 1, title);
   assert.doesNotMatch(answer, /5~8만|node --check|tsc --noEmit|Precision|mAP|2026\.07\.16|시작한 계기/);
 });
 

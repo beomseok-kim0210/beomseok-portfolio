@@ -20,7 +20,7 @@ const featuredProjects = [
     label: "Rehabilitation AI",
     href: "/projects/hangarae",
     problem: "재활 동작은 어떻게 게임처럼 지속 가능한 경험이 될 수 있을까?",
-    chips: ["YOLOv11-M", "Jetson Nano", "3D UX", "MCP", "Gamification"],
+    chips: ["YOLOv11-M", "Jetson Orin Nano", "3D UX", "MCP", "Gamification"],
     className: "bg-[#F6FFFB] text-[#111827]",
     accent: "#24C27A",
     visual: "hangarae",

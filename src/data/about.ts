@@ -10,17 +10,17 @@ export const aboutProfile = [
   },
   {
     label: "Current Focus",
-    value: ["AI Coding Orchestration"],
+    value: ["AI Agent · Self-review Pipelines"],
   },
-  { label: "Selected Work", value: ["Digital Docent · BCOS · ARMI"] },
+  { label: "Selected Work", value: ["KORAIL · Digital Docent · ARMI"] },
   { label: "Awards", value: ["2 Awards"] },
 ] as const;
 
 export const aboutSnapshot = [
-  { value: "0.980", label: "Digital Docent Hit@5" },
-  { value: "272/272", label: "BCOS Tests" },
+  { value: "0.971", label: "Digital Docent Hit@5" },
+  { value: "6편", label: "KORAIL 무인 완성 영상" },
   { value: "0.988", label: "행가래 mAP50 · Model Eval" },
-  { value: "5", label: "3D Reconstruction Models Compared" },
+  { value: "4", label: "3D Reconstruction Models Compared" },
   { value: "6", label: "Claw Dev Agent Roles" },
   { value: "1st", label: "SSAFY Project Competition" },
 ] as const;
@@ -39,15 +39,14 @@ export const aboutJourney = [
         items: ["Python", "Stable Diffusion", "RAG", "Prompt Engineering"],
       },
       { label: "Project", items: ["Wedding Dress AI"] },
-      { label: "Achievement", items: ["Best Project Award"] },
     ],
   },
   {
     step: "Step 02",
     year: "2024",
-    title: "Generative AI Grand Prize",
+    title: "Generative AI Project · 최우수상",
     groups: [
-      { label: "Achievement", items: ["Best Project Award"] },
+      { label: "Achievement", items: ["Wedding Dress AI · 최우수상"] },
       { label: "Focus", items: ["Generative AI", "Prompt-based Product Design"] },
     ],
   },
@@ -83,7 +82,7 @@ export const aboutJourney = [
       },
       {
         label: "Metrics",
-        items: ["18 Keypoints", "54 Values / Frame", "mAP50 0.988 · Model Eval"],
+        items: ["21 Keypoints", "63 Values / Frame", "mAP50 0.988 · Model Eval"],
       },
       { label: "Achievement", items: ["SSAFY Project Competition 1st"] },
     ],
@@ -91,13 +90,12 @@ export const aboutJourney = [
   {
     step: "Step 06",
     year: "2026",
-    title: "Claw Dev → BCOS",
+    title: "Claw Dev",
     groups: [
       {
-        label: "Progression",
-        items: ["6개 역할 협업", "Task / Session Orchestration", "RFC / ADR"],
+        label: "Multi-Agent Lab",
+        items: ["6개 역할 협업", "검증·수리 루프 ≤ 3", "Gemini → Ollama fallback"],
       },
-      { label: "BCOS v1", items: ["제품 범위 Done", "Tests 272/272"] },
     ],
   },
   {
@@ -107,12 +105,28 @@ export const aboutJourney = [
     groups: [
       {
         label: "Production",
-        items: ["Hybrid RAG", "Korean Lip-sync", "Hit@5 0.980"],
+        items: ["Hybrid RAG", "Korean Lip-sync", "Hit@5 0.971"],
       },
       {
         label: "Game System",
         items: ["Crime Scene V1", "Evidence-driven Progression"],
       },
+    ],
+  },
+  {
+    step: "Step 08",
+    year: "2026",
+    title: "KORAIL 안전교육 영상 에이전트",
+    groups: [
+      {
+        label: "Core Skills",
+        items: ["LangGraph", "Self-review Loop", "Cost Control", "Docker Compose · CI/CD"],
+      },
+      {
+        label: "Metrics",
+        items: ["6편 무인 완성", "82 / 83컷 자체 검사 통과", "한 편 평균 $3.77"],
+      },
+      { label: "Role", items: ["한국철도공사 일경험 · 4인 팀 팀장"] },
     ],
   },
 ] as const;
@@ -122,7 +136,7 @@ export const aboutFocusAreas = [
     title: "AI Agent & Tool Action",
     description: "요청을 구조화하고 도구 호출과 실제 시스템 행동으로 연결합니다.",
     technologies: ["LangGraph", "Qwen", "Tool Calling", "Agent Orchestration"],
-    projects: ["ARMI", "Claw Dev"],
+    projects: ["KORAIL", "ARMI", "Claw Dev"],
   },
   {
     title: "RAG & Evaluation",
@@ -139,7 +153,7 @@ export const aboutFocusAreas = [
   {
     title: "Computer Vision",
     description: "모델 평가와 실패 분석을 실제 제품 방향과 실시간 파이프라인으로 연결합니다.",
-    technologies: ["YOLO Pose", "Depth Camera", "Jetson Nano", "Stable Diffusion"],
+    technologies: ["YOLO Pose", "Depth Camera", "Jetson Orin Nano", "Stable Diffusion"],
     projects: ["행가래", "Wedding Dress AI"],
   },
 ] as const;
@@ -149,7 +163,8 @@ export const aboutCapabilities = [
     title: "AI Agent / LLM",
     summary: "모델의 판단을 도구 선택과 시스템 행동으로 연결합니다.",
     items: [
-      { name: "LangGraph", usedIn: ["ARMI"] },
+      { name: "LangGraph", usedIn: ["KORAIL", "ARMI"] },
+      { name: "Self-review / retry loop", usedIn: ["KORAIL"] },
       { name: "Tool Calling", usedIn: ["ARMI"] },
       { name: "Agent orchestration", usedIn: ["Claw Dev", "BCOS"] },
       { name: "Prompt / grounding", usedIn: ["Digital Docent", "Wedding Dress AI"] },
@@ -196,9 +211,9 @@ export const aboutCapabilities = [
     items: [
       { name: "YOLO Pose / YOLOv11-M", usedIn: ["행가래"] },
       { name: "Depth camera", usedIn: ["행가래"] },
-      { name: "Jetson Nano on-device", usedIn: ["행가래"] },
+      { name: "Jetson Orin Nano on-device", usedIn: ["행가래"] },
       {
-        name: "3D human reconstruction — SMPL / PIFuHD / ICON / ECON / PaMIR",
+        name: "3D human reconstruction — SMPL / PIFuHD / ICON / ECON",
         usedIn: ["Wedding Dress AI"],
       },
       { name: "Stable Diffusion", usedIn: ["Wedding Dress AI"] },
@@ -223,6 +238,9 @@ export const aboutCapabilities = [
       { name: "Vercel", usedIn: ["Digital Docent"] },
       { name: "RunPod Serverless", usedIn: ["Digital Docent voice"] },
       { name: "Docker", usedIn: ["Digital Docent voice worker"] },
+      { name: "Docker Compose", usedIn: ["KORAIL"] },
+      { name: "GitHub Actions CI/CD", usedIn: ["KORAIL"] },
+      { name: "AWS Lightsail", usedIn: ["KORAIL"] },
     ],
   },
 ] as const;
@@ -235,7 +253,7 @@ export const aboutToolbox = aboutCapabilities.map((group) => ({
 
 export const aboutAwards = [
   {
-    title: "Generative AI Grand Prize",
+    title: "Generative AI Project · 최우수상",
     description: "Wedding Dress AI · 생성형 AI 활용 산업융합 프로젝트 최우수상",
   },
   {
@@ -246,7 +264,6 @@ export const aboutAwards = [
 
 export const aboutExploration = [
   { title: "Hybrid RAG", status: "Production" },
-  { title: "AI Coding Orchestration", status: "v1 Shipped" },
   { title: "Korean Lip-sync", status: "Production" },
   { title: "Crime Scene V2", status: "Planned" },
 ] as const;

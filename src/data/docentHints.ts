@@ -38,8 +38,8 @@ export const docentContextualHints: readonly DocentContextualHint[] = [
     pathname: "/projects/hangarae",
     projectSlug: "hangarae",
     sectionId: "technology",
-    label: "18개 keypoint를 어떻게 처리했는지 물어보세요.",
-    question: "행가래에서 18개 keypoint의 3축 좌표를 어떻게 처리했나요?",
+    label: "21개 keypoint를 어떻게 처리했는지 물어보세요.",
+    question: "행가래에서 21개 keypoint의 3축 좌표를 어떻게 처리했나요?",
     source: "src/data/hangaraeCaseStudy.ts:269-276",
   },
   {

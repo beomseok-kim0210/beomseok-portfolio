@@ -23,6 +23,8 @@ export interface StoryProps {
   role: string[];
   tech: string[];
   videoSrc?: string;
+  /** 영상 자리에 대신 넣는 프로젝트 고유 블록 */
+  media?: ReactNode;
   links?: { label: string; href: string }[];
   next: { href: string; title: string };
   /** 프로젝트 고유 버튼(도슨트 열기, 게임 실행 등) */
@@ -74,7 +76,9 @@ export function ProjectStory(p: StoryProps) {
           </div>
         </section>
 
-        {p.videoSrc && (
+        {p.media ? (
+          <section className={`${s.beat} ${s.media}`}>{p.media}</section>
+        ) : p.videoSrc && (
           <section className={`${s.beat} ${s.media}`}>
             <figure data-way="center" data-reveal>
               <video src={p.videoSrc} controls preload="none" playsInline />

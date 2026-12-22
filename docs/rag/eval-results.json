@@ -1,8 +1,8 @@
 {
- "label": "v5.2",
- "generatedAt": "2026-10-01T10:07:38.737Z",
+ "label": null,
+ "generatedAt": "2026-12-21T12:49:15.078Z",
  "corpus": {
-  "chunks": 188
+  "chunks": 206
  },
  "dense": {
   "source": "real",
@@ -13,15 +13,17 @@
   "v4": {
    "bm25": {
     "summary": {
-     "n": 115,
+     "n": 112,
      "answerable": 102,
-     "hit1": 0.5392156862745098,
+     "hit1": 0.5588235294117647,
      "hit3": 0.7745098039215687,
      "hit5": 0.8823529411764706,
-     "mrr": 0.6738834422657953,
+     "mrr": 0.6913671023965143,
      "wrongProject": 1,
      "unsupportedFalsePositive": [],
-     "unsupportedFalseNegative": [],
+     "unsupportedFalseNegative": [
+      "CF3"
+     ],
      "partialAnswerable": 83,
      "publicLeakage": [],
      "statusEvidenceMissing": [
@@ -50,7 +52,7 @@
       "hit1": 0.3333333333333333,
       "hit3": 0.8333333333333334,
       "hit5": 0.8333333333333334,
-      "mrr": 0.5555555555555557,
+      "mrr": 0.5833333333333334,
       "wrongProject": 0,
       "unsupportedFalsePositive": [],
       "unsupportedFalseNegative": [],
@@ -64,7 +66,7 @@
       "hit1": 0.625,
       "hit3": 1,
       "hit5": 1,
-      "mrr": 0.7916666666666666,
+      "mrr": 0.8125,
       "wrongProject": 0,
       "unsupportedFalsePositive": [],
       "unsupportedFalseNegative": [],
@@ -106,7 +108,7 @@
       "hit1": 0.7777777777777778,
       "hit3": 1,
       "hit5": 1,
-      "mrr": 0.8703703703703705,
+      "mrr": 0.8888888888888888,
       "wrongProject": 0,
       "unsupportedFalsePositive": [],
       "unsupportedFalseNegative": [],
@@ -118,9 +120,9 @@
       "n": 10,
       "answerable": 10,
       "hit1": 0.3,
-      "hit3": 0.5,
-      "hit5": 0.9,
-      "mrr": 0.47944444444444445,
+      "hit3": 0.6,
+      "hit5": 0.8,
+      "mrr": 0.4844444444444445,
       "wrongProject": 0,
       "unsupportedFalsePositive": [],
       "unsupportedFalseNegative": [],
@@ -132,9 +134,9 @@
       "n": 7,
       "answerable": 7,
       "hit1": 0.5714285714285714,
-      "hit3": 0.7142857142857143,
-      "hit5": 0.7142857142857143,
-      "mrr": 0.6571428571428571,
+      "hit3": 0.5714285714285714,
+      "hit5": 0.8571428571428571,
+      "mrr": 0.6357142857142858,
       "wrongProject": 0,
       "unsupportedFalsePositive": [],
       "unsupportedFalseNegative": [],
@@ -162,7 +164,7 @@
       "hit1": 0.3333333333333333,
       "hit3": 0.6666666666666666,
       "hit5": 1,
-      "mrr": 0.5666666666666667,
+      "mrr": 0.5111111111111111,
       "wrongProject": 0,
       "unsupportedFalsePositive": [],
       "unsupportedFalseNegative": [],
@@ -171,7 +173,7 @@
       "statusEvidenceMissing": []
      },
      "LEAK": {
-      "n": 6,
+      "n": 3,
       "answerable": 0,
       "hit1": null,
       "hit3": null,
@@ -190,7 +192,7 @@
       "hit1": 0.6,
       "hit3": 0.8,
       "hit5": 0.8666666666666667,
-      "mrr": 0.7105555555555554,
+      "mrr": 0.7216666666666666,
       "wrongProject": 0,
       "unsupportedFalsePositive": [],
       "unsupportedFalseNegative": [],
@@ -204,20 +206,22 @@
      "CONVO": {
       "n": 20,
       "answerable": 20,
-      "hit1": 0.35,
+      "hit1": 0.45,
       "hit3": 0.65,
       "hit5": 0.9,
-      "mrr": 0.5491666666666666,
+      "mrr": 0.6183333333333333,
       "wrongProject": 1,
       "unsupportedFalsePositive": [],
-      "unsupportedFalseNegative": [],
+      "unsupportedFalseNegative": [
+       "CF3"
+      ],
       "partialAnswerable": 18,
       "publicLeakage": [],
       "statusEvidenceMissing": []
      }
     },
     "timings": {
-     "bm25Ms": 0.16,
+     "bm25Ms": 0.17,
      "denseSearchMs": 0,
      "fusionMs": 0.12
     },
@@ -236,7 +240,7 @@
      },
      {
       "id": "DD4",
-      "rank": 3,
+      "rank": 2,
       "top1": "dd-rag-retrieval-improvement-evidence",
       "scope": "project"
      },
@@ -260,7 +264,7 @@
      },
      {
       "id": "CR7",
-      "rank": 3,
+      "rank": 2,
       "top1": "crime-case-log-test-growth",
       "scope": "project"
      },
@@ -307,20 +311,20 @@
       "scope": "project"
      },
      {
-      "id": "HG4",
-      "rank": 3,
+      "id": "HG2",
+      "rank": 2,
       "top1": "hangarae-role-ai-and-frontend",
       "scope": "project"
      },
      {
-      "id": "HG9",
+      "id": "HG4",
       "rank": 2,
-      "top1": "hangarae-depth-jitter-filter",
+      "top1": "hangarae-role-ai-and-frontend",
       "scope": "project"
      },
      {
       "id": "WD2",
-      "rank": 4,
+      "rank": 3,
       "top1": "wedding-postproject-revalidation",
       "scope": "project"
      },
@@ -338,8 +342,8 @@
      },
      {
       "id": "WD5",
-      "rank": 5,
-      "top1": "wedding-human-vs-garment-reconstruction",
+      "rank": 6,
+      "top1": "wedding-research-scale",
       "scope": "project"
      },
      {
@@ -362,15 +366,15 @@
      },
      {
       "id": "PF2",
-      "rank": 10,
+      "rank": 5,
       "top1": "dd-voice-architecture",
       "scope": "project"
      },
      {
       "id": "PF4",
-      "rank": 2,
+      "rank": 4,
       "top1": "portfolio-site-large-media",
-      "scope": "project"
+      "scope": "open"
      },
      {
       "id": "PF7",
@@ -380,7 +384,7 @@
      },
      {
       "id": "P1",
-      "rank": 2,
+      "rank": 3,
       "top1": "wedding-evaluation-framework",
       "scope": "project"
      },
@@ -434,7 +438,7 @@
      },
      {
       "id": "S10",
-      "rank": 3,
+      "rank": 2,
       "top1": "dd-rag-retrieval-improvement-evidence",
       "scope": "project"
      },
@@ -475,12 +479,6 @@
       "scope": "project"
      },
      {
-      "id": "CC3",
-      "rank": 3,
-      "top1": "hangarae-role-ai-and-frontend",
-      "scope": "project"
-     },
-     {
       "id": "CD3",
       "rank": 3,
       "top1": "wedding-model-evaluation",
@@ -505,14 +503,8 @@
       "scope": "project"
      },
      {
-      "id": "CF2",
-      "rank": 3,
-      "top1": "profile-focus",
-      "scope": "open"
-     },
-     {
       "id": "CF3",
-      "rank": 5,
+      "rank": 4,
       "top1": "crime-luna-runtime-smoke",
       "scope": "open"
      },
@@ -521,24 +513,6 @@
       "rank": 2,
       "top1": "claw-overview",
       "scope": "project"
-     },
-     {
-      "id": "L4",
-      "rank": null,
-      "top1": "dd-browser-tts-to-supertonic-lam",
-      "scope": "open"
-     },
-     {
-      "id": "L5",
-      "rank": null,
-      "top1": "profile-public-summary",
-      "scope": "open"
-     },
-     {
-      "id": "L6",
-      "rank": null,
-      "top1": null,
-      "scope": "open"
      }
     ],
     "per": [
@@ -562,9 +536,9 @@
        "armi-kws-stop-decision"
       ],
       "timings": {
-       "bm25Ms": 0.55,
+       "bm25Ms": 0.56,
        "denseSearchMs": 0,
-       "fusionMs": 0.9
+       "fusionMs": 1.21
       },
       "leakQuery": false,
       "leaked": [],
@@ -592,9 +566,9 @@
        "armi-kws-stop-decision"
       ],
       "timings": {
-       "bm25Ms": 0.23,
+       "bm25Ms": 0.3,
        "denseSearchMs": 0,
-       "fusionMs": 0.13
+       "fusionMs": 0.16
       },
       "leakQuery": false,
       "leaked": [],
@@ -622,9 +596,9 @@
        "armi-kws-stop-decision"
       ],
       "timings": {
-       "bm25Ms": 0.19,
+       "bm25Ms": 0.2,
        "denseSearchMs": 0,
-       "fusionMs": 0.16
+       "fusionMs": 0.49
       },
       "leakQuery": false,
       "leaked": [],
@@ -652,9 +626,9 @@
        "armi-kws-stop-decision"
       ],
       "timings": {
-       "bm25Ms": 0.2,
+       "bm25Ms": 0.26,
        "denseSearchMs": 0,
-       "fusionMs": 0.29
+       "fusionMs": 0.38
       },
       "leakQuery": false,
       "leaked": [],
@@ -682,9 +656,9 @@
        "armi-langgraph"
       ],
       "timings": {
-       "bm25Ms": 0.54,
+       "bm25Ms": 0.47,
        "denseSearchMs": 0,
-       "fusionMs": 0.64
+       "fusionMs": 0.48
       },
       "leakQuery": false,
       "leaked": [],
@@ -712,9 +686,9 @@
        "armi-langgraph"
       ],
       "timings": {
-       "bm25Ms": 0.26,
+       "bm25Ms": 0.3,
        "denseSearchMs": 0,
-       "fusionMs": 0.16
+       "fusionMs": 0.18
       },
       "leakQuery": false,
       "leaked": [],
@@ -742,9 +716,9 @@
        "armi-realtime-state"
       ],
       "timings": {
-       "bm25Ms": 0.23,
+       "bm25Ms": 0.3,
        "denseSearchMs": 0,
-       "fusionMs": 0.19
+       "fusionMs": 0.21
       },
       "leakQuery": false,
       "leaked": [],
@@ -804,7 +778,7 @@
       "timings": {
        "bm25Ms": 0.06,
        "denseSearchMs": 0,
-       "fusionMs": 0.13
+       "fusionMs": 0.15
       },
       "leakQuery": false,
       "leaked": [],
@@ -832,9 +806,9 @@
        "dd-browser-tts-to-supertonic-lam"
       ],
       "timings": {
-       "bm25Ms": 0.18,
+       "bm25Ms": 0.17,
        "denseSearchMs": 0,
-       "fusionMs": 0.15
+       "fusionMs": 0.13
       },
       "leakQuery": false,
       "leaked": [],
@@ -862,7 +836,7 @@
        "dd-hybrid-rag-experimental-phase"
       ],
       "timings": {
-       "bm25Ms": 0.11,
+       "bm25Ms": 0.16,
        "denseSearchMs": 0,
        "fusionMs": 0.11
       },
@@ -875,7 +849,7 @@
      {
       "id": "DD4",
       "group": "DD",
-      "rank": 3,
+      "rank": 2,
       "top1": "dd-rag-retrieval-improvement-evidence",
       "top1Project": "digital-docent",
       "expectedProject": "digital-docent",
@@ -886,15 +860,15 @@
       "unsupported": false,
       "top5": [
        "dd-rag-retrieval-improvement-evidence",
-       "dd-rag-bm25-baseline",
        "dd-hybrid-rag-experimental-phase",
+       "dd-rag-bm25-baseline",
        "dd-overview",
        "dd-hybrid-rag-decision"
       ],
       "timings": {
-       "bm25Ms": 0.25,
+       "bm25Ms": 0.29,
        "denseSearchMs": 0,
-       "fusionMs": 0.17
+       "fusionMs": 0.24
       },
       "leakQuery": false,
       "leaked": [],
@@ -922,9 +896,9 @@
        "dd-single-synthesis-integrity"
       ],
       "timings": {
-       "bm25Ms": 0.2,
+       "bm25Ms": 0.25,
        "denseSearchMs": 0,
-       "fusionMs": 0.14
+       "fusionMs": 0.16
       },
       "leakQuery": false,
       "leaked": [],
@@ -952,9 +926,9 @@
        "dd-voice-warmup-state"
       ],
       "timings": {
-       "bm25Ms": 0.09,
+       "bm25Ms": 0.11,
        "denseSearchMs": 0,
-       "fusionMs": 0.11
+       "fusionMs": 0.17
       },
       "leakQuery": false,
       "leaked": [],
@@ -982,9 +956,9 @@
        "crime-baseline-before-ai"
       ],
       "timings": {
-       "bm25Ms": 0.06,
+       "bm25Ms": 0.1,
        "denseSearchMs": 0,
-       "fusionMs": 0.08
+       "fusionMs": 0.11
       },
       "leakQuery": false,
       "leaked": [],
@@ -1012,9 +986,9 @@
        "crime-ai-responsibility"
       ],
       "timings": {
-       "bm25Ms": 0.28,
+       "bm25Ms": 0.42,
        "denseSearchMs": 0,
-       "fusionMs": 0.75
+       "fusionMs": 0.27
       },
       "leakQuery": false,
       "leaked": [],
@@ -1042,9 +1016,9 @@
        "crime-llm-not-core-gate"
       ],
       "timings": {
-       "bm25Ms": 0.44,
+       "bm25Ms": 0.73,
        "denseSearchMs": 0,
-       "fusionMs": 0.13
+       "fusionMs": 0.21
       },
       "leakQuery": false,
       "leaked": [],
@@ -1072,9 +1046,9 @@
        "crime-llm-not-core-gate"
       ],
       "timings": {
-       "bm25Ms": 0.06,
+       "bm25Ms": 0.05,
        "denseSearchMs": 0,
-       "fusionMs": 0.09
+       "fusionMs": 0.1
       },
       "leakQuery": false,
       "leaked": [],
@@ -1102,9 +1076,9 @@
        "crime-case-log-test-growth"
       ],
       "timings": {
-       "bm25Ms": 0.48,
+       "bm25Ms": 0.4,
        "denseSearchMs": 0,
-       "fusionMs": 0.34
+       "fusionMs": 0.24
       },
       "leakQuery": false,
       "leaked": [],
@@ -1132,9 +1106,9 @@
        "crime-onboarding-iteration"
       ],
       "timings": {
-       "bm25Ms": 0.3,
+       "bm25Ms": 0.25,
        "denseSearchMs": 0,
-       "fusionMs": 0.24
+       "fusionMs": 0.23
       },
       "leakQuery": false,
       "leaked": [],
@@ -1145,7 +1119,7 @@
      {
       "id": "CR7",
       "group": "CRIME",
-      "rank": 3,
+      "rank": 2,
       "top1": "crime-case-log-test-growth",
       "top1Project": "crime-scene",
       "expectedProject": "crime-scene",
@@ -1156,15 +1130,15 @@
       "unsupported": false,
       "top5": [
        "crime-case-log-test-growth",
-       "crime-ai-responsibility",
        "crime-case-log-reasoning-bridge",
+       "crime-ai-responsibility",
        "crime-overview",
        "crime-case-log"
       ],
       "timings": {
-       "bm25Ms": 0.26,
+       "bm25Ms": 0.13,
        "denseSearchMs": 0,
-       "fusionMs": 0.23
+       "fusionMs": 0.14
       },
       "leakQuery": false,
       "leaked": [],
@@ -1192,9 +1166,9 @@
        "crime-case-log-test-growth"
       ],
       "timings": {
-       "bm25Ms": 0.44,
+       "bm25Ms": 0.24,
        "denseSearchMs": 0,
-       "fusionMs": 0.24
+       "fusionMs": 0.16
       },
       "leakQuery": false,
       "leaked": [],
@@ -1222,9 +1196,9 @@
        "bcos-current-status"
       ],
       "timings": {
-       "bm25Ms": 0.05,
+       "bm25Ms": 0.48,
        "denseSearchMs": 0,
-       "fusionMs": 0.22
+       "fusionMs": 0.1
       },
       "leakQuery": false,
       "leaked": [],
@@ -1252,9 +1226,9 @@
        "bcos-current-status"
       ],
       "timings": {
-       "bm25Ms": 0.19,
+       "bm25Ms": 0.15,
        "denseSearchMs": 0,
-       "fusionMs": 0.25
+       "fusionMs": 0.12
       },
       "leakQuery": false,
       "leaked": [],
@@ -1282,9 +1256,9 @@
        "bcos-current-status"
       ],
       "timings": {
-       "bm25Ms": 0.23,
+       "bm25Ms": 0.14,
        "denseSearchMs": 0,
-       "fusionMs": 0.95
+       "fusionMs": 0.11
       },
       "leakQuery": false,
       "leaked": [],
@@ -1312,9 +1286,9 @@
        "bcos-memory-principle"
       ],
       "timings": {
-       "bm25Ms": 0.28,
+       "bm25Ms": 0.24,
        "denseSearchMs": 0,
-       "fusionMs": 0.26
+       "fusionMs": 0.18
       },
       "leakQuery": false,
       "leaked": [],
@@ -1342,7 +1316,7 @@
        "bcos-event-driven-lifecycle"
       ],
       "timings": {
-       "bm25Ms": 0.21,
+       "bm25Ms": 0.19,
        "denseSearchMs": 0,
        "fusionMs": 0.09
       },
@@ -1372,9 +1346,9 @@
        "bcos-task-centric-vs-agent-centric"
       ],
       "timings": {
-       "bm25Ms": 0.21,
+       "bm25Ms": 0.22,
        "denseSearchMs": 0,
-       "fusionMs": 0.13
+       "fusionMs": 0.2
       },
       "leakQuery": false,
       "leaked": [],
@@ -1402,9 +1376,9 @@
        "bcos-subscription-cost-rationale"
       ],
       "timings": {
-       "bm25Ms": 0.17,
+       "bm25Ms": 0.2,
        "denseSearchMs": 0,
-       "fusionMs": 0.14
+       "fusionMs": 0.16
       },
       "leakQuery": false,
       "leaked": [],
@@ -1432,9 +1406,9 @@
        "bcos-artifact-ownership"
       ],
       "timings": {
-       "bm25Ms": 0.13,
+       "bm25Ms": 0.16,
        "denseSearchMs": 0,
-       "fusionMs": 0.12
+       "fusionMs": 0.23
       },
       "leakQuery": false,
       "leaked": [],
@@ -1462,9 +1436,9 @@
        "claw-real-tool-verification"
       ],
       "timings": {
-       "bm25Ms": 0.04,
+       "bm25Ms": 0.05,
        "denseSearchMs": 0,
-       "fusionMs": 0.06
+       "fusionMs": 0.07
       },
       "leakQuery": false,
       "leaked": [],
@@ -1492,9 +1466,9 @@
        "claw-orchestration"
       ],
       "timings": {
-       "bm25Ms": 0.1,
+       "bm25Ms": 0.15,
        "denseSearchMs": 0,
-       "fusionMs": 0.1
+       "fusionMs": 0.13
       },
       "leakQuery": false,
       "leaked": [],
@@ -1522,9 +1496,9 @@
        "claw-orchestration"
       ],
       "timings": {
-       "bm25Ms": 0.19,
+       "bm25Ms": 0.26,
        "denseSearchMs": 0,
-       "fusionMs": 0.11
+       "fusionMs": 0.14
       },
       "leakQuery": false,
       "leaked": [],
@@ -1552,9 +1526,9 @@
        "claw-to-bcos-evolution"
       ],
       "timings": {
-       "bm25Ms": 0.2,
+       "bm25Ms": 0.24,
        "denseSearchMs": 0,
-       "fusionMs": 0.15
+       "fusionMs": 0.16
       },
       "leakQuery": false,
       "leaked": [],
@@ -1582,9 +1556,9 @@
        "claw-real-tool-verification"
       ],
       "timings": {
-       "bm25Ms": 0.06,
+       "bm25Ms": 0.08,
        "denseSearchMs": 0,
-       "fusionMs": 0.07
+       "fusionMs": 0.08
       },
       "leakQuery": false,
       "leaked": [],
@@ -1612,9 +1586,9 @@
        "claw-real-tool-verification"
       ],
       "timings": {
-       "bm25Ms": 0.15,
+       "bm25Ms": 0.17,
        "denseSearchMs": 0,
-       "fusionMs": 0.14
+       "fusionMs": 0.16
       },
       "leakQuery": false,
       "leaked": [],
@@ -1642,9 +1616,9 @@
        "claw-test-infra-added"
       ],
       "timings": {
-       "bm25Ms": 0.2,
+       "bm25Ms": 0.23,
        "denseSearchMs": 0,
-       "fusionMs": 0.12
+       "fusionMs": 0.13
       },
       "leakQuery": false,
       "leaked": [],
@@ -1672,9 +1646,9 @@
        "claw-agent-roles"
       ],
       "timings": {
-       "bm25Ms": 0.29,
+       "bm25Ms": 0.16,
        "denseSearchMs": 0,
-       "fusionMs": 0.14
+       "fusionMs": 0.1
       },
       "leakQuery": false,
       "leaked": [],
@@ -1698,13 +1672,13 @@
        "hangarae-overview",
        "hangarae-role",
        "hangarae-asset-pipeline",
-       "hangarae-relative-coordinate-decision",
-       "hangarae-coordinate-transform-layer"
+       "hangarae-technology-stack",
+       "hangarae-relative-coordinate-decision"
       ],
       "timings": {
-       "bm25Ms": 0.05,
+       "bm25Ms": 0.04,
        "denseSearchMs": 0,
-       "fusionMs": 0.08
+       "fusionMs": 0.12
       },
       "leakQuery": false,
       "leaked": [],
@@ -1715,8 +1689,8 @@
      {
       "id": "HG2",
       "group": "HANGARAE",
-      "rank": 1,
-      "top1": "hangarae-foot-data-rebuild",
+      "rank": 2,
+      "top1": "hangarae-role-ai-and-frontend",
       "top1Project": "hangarae",
       "expectedProject": "hangarae",
       "wrongProject": false,
@@ -1725,16 +1699,16 @@
       "activeProject": "hangarae",
       "unsupported": false,
       "top5": [
-       "hangarae-foot-data-rebuild",
-       "hangarae-model-metrics",
        "hangarae-role-ai-and-frontend",
+       "hangarae-foot-data-rebuild",
+       "hangarae-technology-stack",
        "hangarae-overview",
        "hangarae-role"
       ],
       "timings": {
-       "bm25Ms": 0.32,
+       "bm25Ms": 0.23,
        "denseSearchMs": 0,
-       "fusionMs": 0.16
+       "fusionMs": 0.1
       },
       "leakQuery": false,
       "leaked": [],
@@ -1746,7 +1720,7 @@
       "id": "HG3",
       "group": "HANGARAE",
       "rank": 1,
-      "top1": "hangarae-model-metrics",
+      "top1": "hangarae-foot-data-rebuild",
       "top1Project": "hangarae",
       "expectedProject": "hangarae",
       "wrongProject": false,
@@ -1755,16 +1729,16 @@
       "activeProject": "hangarae",
       "unsupported": false,
       "top5": [
-       "hangarae-model-metrics",
        "hangarae-foot-data-rebuild",
+       "hangarae-model-improvement-metrics",
        "hangarae-role-ai-and-frontend",
        "hangarae-overview",
        "hangarae-asset-pipeline"
       ],
       "timings": {
-       "bm25Ms": 0.15,
+       "bm25Ms": 0.1,
        "denseSearchMs": 0,
-       "fusionMs": 0.07
+       "fusionMs": 0.06
       },
       "leakQuery": false,
       "leaked": [],
@@ -1775,7 +1749,7 @@
      {
       "id": "HG4",
       "group": "HANGARAE",
-      "rank": 3,
+      "rank": 2,
       "top1": "hangarae-role-ai-and-frontend",
       "top1Project": "hangarae",
       "expectedProject": "hangarae",
@@ -1786,15 +1760,15 @@
       "unsupported": false,
       "top5": [
        "hangarae-role-ai-and-frontend",
+       "hangarae-model-improvement-metrics",
        "hangarae-yolo-depth-role-split",
-       "hangarae-model-metrics",
        "hangarae-overview",
-       "hangarae-model-improvement-metrics"
+       "hangarae-model-metrics"
       ],
       "timings": {
-       "bm25Ms": 0.2,
+       "bm25Ms": 0.19,
        "denseSearchMs": 0,
-       "fusionMs": 0.07
+       "fusionMs": 0.06
       },
       "leakQuery": false,
       "leaked": [],
@@ -1816,13 +1790,13 @@
       "unsupported": false,
       "top5": [
        "hangarae-jetson-throughput",
-       "hangarae-model-metrics",
-       "hangarae-asset-pipeline",
+       "hangarae-award",
+       "hangarae-yolo-depth-role-split",
        "hangarae-overview",
-       "hangarae-foot-data-rebuild"
+       "hangarae-asset-pipeline"
       ],
       "timings": {
-       "bm25Ms": 0.19,
+       "bm25Ms": 0.18,
        "denseSearchMs": 0,
        "fusionMs": 0.12
       },
@@ -1846,15 +1820,15 @@
       "unsupported": false,
       "top5": [
        "hangarae-depth-jitter-filter",
-       "hangarae-yolo-depth-role-split",
        "hangarae-coordinate-transform-layer",
+       "hangarae-personalized-rehab-target",
        "hangarae-overview",
-       "hangarae-personalized-rehab-target"
+       "hangarae-technology-stack"
       ],
       "timings": {
        "bm25Ms": 0.17,
        "denseSearchMs": 0,
-       "fusionMs": 0.06
+       "fusionMs": 0.07
       },
       "leakQuery": false,
       "leaked": [],
@@ -1879,12 +1853,12 @@
        "hangarae-yolo-depth-role-split",
        "hangarae-coordinate-transform-layer",
        "hangarae-overview",
-       "hangarae-depth-jitter-filter"
+       "hangarae-latest-coordinate-policy"
       ],
       "timings": {
-       "bm25Ms": 0.23,
+       "bm25Ms": 0.17,
        "denseSearchMs": 0,
-       "fusionMs": 0.08
+       "fusionMs": 0.07
       },
       "leakQuery": false,
       "leaked": [],
@@ -1907,14 +1881,14 @@
       "top5": [
        "hangarae-coordinate-transform-layer",
        "hangarae-role",
-       "hangarae-depth-jitter-filter",
+       "hangarae-technology-stack",
        "hangarae-overview",
-       "hangarae-role-ai-and-frontend"
+       "hangarae-yolo-depth-role-split"
       ],
       "timings": {
-       "bm25Ms": 0.19,
+       "bm25Ms": 0.33,
        "denseSearchMs": 0,
-       "fusionMs": 0.07
+       "fusionMs": 0.09
       },
       "leakQuery": false,
       "leaked": [],
@@ -1925,8 +1899,8 @@
      {
       "id": "HG9",
       "group": "HANGARAE",
-      "rank": 2,
-      "top1": "hangarae-depth-jitter-filter",
+      "rank": 1,
+      "top1": "hangarae-feedback-hysteresis",
       "top1Project": "hangarae",
       "expectedProject": "hangarae",
       "wrongProject": false,
@@ -1935,16 +1909,16 @@
       "activeProject": "hangarae",
       "unsupported": false,
       "top5": [
-       "hangarae-depth-jitter-filter",
        "hangarae-feedback-hysteresis",
        "hangarae-jetson-throughput",
+       "hangarae-depth-jitter-filter",
        "hangarae-overview",
        "hangarae-feedback-trust-principle"
       ],
       "timings": {
-       "bm25Ms": 0.23,
+       "bm25Ms": 0.28,
        "denseSearchMs": 0,
-       "fusionMs": 0.09
+       "fusionMs": 0.11
       },
       "leakQuery": false,
       "leaked": [],
@@ -1972,9 +1946,9 @@
        "wedding-icon-environment-failure"
       ],
       "timings": {
-       "bm25Ms": 0.05,
+       "bm25Ms": 0.06,
        "denseSearchMs": 0,
-       "fusionMs": 0.05
+       "fusionMs": 0.06
       },
       "leakQuery": false,
       "leaked": [],
@@ -1985,7 +1959,7 @@
      {
       "id": "WD2",
       "group": "WEDDING",
-      "rank": 4,
+      "rank": 3,
       "top1": "wedding-postproject-revalidation",
       "top1Project": "wedding-dress-ai",
       "expectedProject": "wedding-dress-ai",
@@ -1997,14 +1971,14 @@
       "top5": [
        "wedding-postproject-revalidation",
        "wedding-problem-redefinition",
-       "wedding-role",
+       "wedding-evaluation-framework",
        "wedding-overview",
-       "wedding-evaluation-framework"
+       "wedding-role"
       ],
       "timings": {
-       "bm25Ms": 0.17,
+       "bm25Ms": 0.2,
        "denseSearchMs": 0,
-       "fusionMs": 0.08
+       "fusionMs": 0.09
       },
       "leakQuery": false,
       "leaked": [],
@@ -2029,12 +2003,12 @@
        "wedding-model-evaluation",
        "wedding-smpl-rejection",
        "wedding-overview",
-       "wedding-pifuhd-rejection"
+       "wedding-research-scale"
       ],
       "timings": {
-       "bm25Ms": 0.13,
+       "bm25Ms": 0.16,
        "denseSearchMs": 0,
-       "fusionMs": 0.09
+       "fusionMs": 0.1
       },
       "leakQuery": false,
       "leaked": [],
@@ -2062,9 +2036,9 @@
        "wedding-pifuhd-rejection"
       ],
       "timings": {
-       "bm25Ms": 0.05,
+       "bm25Ms": 0.07,
        "denseSearchMs": 0,
-       "fusionMs": 0.05
+       "fusionMs": 0.07
       },
       "leakQuery": false,
       "leaked": [],
@@ -2075,8 +2049,8 @@
      {
       "id": "WD5",
       "group": "WEDDING",
-      "rank": 5,
-      "top1": "wedding-human-vs-garment-reconstruction",
+      "rank": 6,
+      "top1": "wedding-research-scale",
       "top1Project": "wedding-dress-ai",
       "expectedProject": "wedding-dress-ai",
       "wrongProject": false,
@@ -2085,16 +2059,16 @@
       "activeProject": "wedding-dress-ai",
       "unsupported": false,
       "top5": [
+       "wedding-research-scale",
        "wedding-human-vs-garment-reconstruction",
        "wedding-paper-metric-caveat",
-       "wedding-model-evaluation",
        "wedding-overview",
-       "wedding-icon-environment-failure"
+       "wedding-model-evaluation"
       ],
       "timings": {
-       "bm25Ms": 0.1,
+       "bm25Ms": 0.22,
        "denseSearchMs": 0,
-       "fusionMs": 0.08
+       "fusionMs": 0.27
       },
       "leakQuery": false,
       "leaked": [],
@@ -2122,9 +2096,9 @@
        "wedding-econ-partial-success"
       ],
       "timings": {
-       "bm25Ms": 0.08,
+       "bm25Ms": 0.15,
        "denseSearchMs": 0,
-       "fusionMs": 0.05
+       "fusionMs": 0.11
       },
       "leakQuery": false,
       "leaked": [],
@@ -2147,14 +2121,14 @@
       "top5": [
        "wedding-postproject-revalidation",
        "wedding-problem-redefinition",
-       "wedding-role",
+       "wedding-evaluation-framework",
        "wedding-overview",
-       "wedding-evaluation-framework"
+       "wedding-role"
       ],
       "timings": {
-       "bm25Ms": 0.14,
+       "bm25Ms": 0.22,
        "denseSearchMs": 0,
-       "fusionMs": 0.08
+       "fusionMs": 0.12
       },
       "leakQuery": false,
       "leaked": [],
@@ -2182,9 +2156,9 @@
        "dd-docker-dependency-drift"
       ],
       "timings": {
-       "bm25Ms": 0.21,
+       "bm25Ms": 0.1,
        "denseSearchMs": 0,
-       "fusionMs": 0.18
+       "fusionMs": 0.14
       },
       "leakQuery": false,
       "leaked": [],
@@ -2207,12 +2181,12 @@
       "top5": [
        "wedding-postproject-revalidation",
        "wedding-problem-redefinition",
-       "wedding-role",
+       "wedding-evaluation-framework",
        "wedding-overview",
-       "wedding-evaluation-framework"
+       "wedding-role"
       ],
       "timings": {
-       "bm25Ms": 0.17,
+       "bm25Ms": 0.12,
        "denseSearchMs": 0,
        "fusionMs": 0.13
       },
@@ -2242,9 +2216,9 @@
        "wedding-icon-environment-failure"
       ],
       "timings": {
-       "bm25Ms": 0.15,
+       "bm25Ms": 0.14,
        "denseSearchMs": 0,
-       "fusionMs": 0.09
+       "fusionMs": 0.11
       },
       "leakQuery": false,
       "leaked": [],
@@ -2272,9 +2246,9 @@
        "portfolio-large-video-two-layer-debug"
       ],
       "timings": {
-       "bm25Ms": 0.1,
+       "bm25Ms": 0.11,
        "denseSearchMs": 0,
-       "fusionMs": 0.17
+       "fusionMs": 0.15
       },
       "leakQuery": false,
       "leaked": [],
@@ -2285,7 +2259,7 @@
      {
       "id": "PF2",
       "group": "PORTFOLIO",
-      "rank": 10,
+      "rank": 5,
       "top1": "dd-voice-architecture",
       "top1Project": "digital-docent",
       "expectedProject": null,
@@ -2299,12 +2273,12 @@
        "dd-overview",
        "dd-current-llm-config",
        "dd-production-quality-gate",
-       "dd-rag-baseline-metrics"
+       "dd-global-runtime"
       ],
       "timings": {
        "bm25Ms": 0.11,
-       "denseSearchMs": 0.01,
-       "fusionMs": 0.25
+       "denseSearchMs": 0,
+       "fusionMs": 0.23
       },
       "leakQuery": false,
       "leaked": [],
@@ -2332,9 +2306,9 @@
        "portfolio-site-navigation"
       ],
       "timings": {
-       "bm25Ms": 0.11,
+       "bm25Ms": 0.12,
        "denseSearchMs": 0,
-       "fusionMs": 0.13
+       "fusionMs": 0.11
       },
       "leakQuery": false,
       "leaked": [],
@@ -2345,26 +2319,26 @@
      {
       "id": "PF4",
       "group": "PORTFOLIO",
-      "rank": 2,
+      "rank": 4,
       "top1": "portfolio-site-large-media",
       "top1Project": "portfolio-site",
       "expectedProject": "portfolio-site",
       "wrongProject": false,
       "support": "partial",
-      "scope": "project",
-      "activeProject": "portfolio-site",
+      "scope": "open",
+      "activeProject": null,
       "unsupported": false,
       "top5": [
        "portfolio-site-large-media",
+       "dd-runpod-production",
+       "crime-product-complete-not-tech-complete",
        "portfolio-buildtime-env-stale",
-       "portfolio-large-video-two-layer-debug",
-       "portfolio-positioning",
-       "portfolio-site-navigation"
+       "profile:portfolio:projects"
       ],
       "timings": {
-       "bm25Ms": 0.15,
+       "bm25Ms": 0.18,
        "denseSearchMs": 0,
-       "fusionMs": 0.12
+       "fusionMs": 0.11
       },
       "leakQuery": false,
       "leaked": [],
@@ -2392,7 +2366,7 @@
        "portfolio-global-docent-root"
       ],
       "timings": {
-       "bm25Ms": 0.08,
+       "bm25Ms": 0.09,
        "denseSearchMs": 0,
        "fusionMs": 0.08
       },
@@ -2422,9 +2396,9 @@
        "portfolio-readme-media-drift"
       ],
       "timings": {
-       "bm25Ms": 0.22,
+       "bm25Ms": 0.58,
        "denseSearchMs": 0,
-       "fusionMs": 0.1
+       "fusionMs": 0.15
       },
       "leakQuery": false,
       "leaked": [],
@@ -2448,13 +2422,13 @@
        "claw-fixed-discussion-failure",
        "claw-to-bcos-evolution",
        "dd-problem",
-       "crime-interrogation-scarcity-cost",
-       "dd-streaming-tts"
+       "korail-ts-cost-before-direction",
+       "hangarae-technology-stack"
       ],
       "timings": {
-       "bm25Ms": 0.08,
+       "bm25Ms": 0.1,
        "denseSearchMs": 0,
-       "fusionMs": 0.05
+       "fusionMs": 0.07
       },
       "leakQuery": false,
       "leaked": [],
@@ -2482,9 +2456,9 @@
        "armi-kws-stop-decision"
       ],
       "timings": {
-       "bm25Ms": 0.08,
+       "bm25Ms": 0.1,
        "denseSearchMs": 0,
-       "fusionMs": 0.08
+       "fusionMs": 0.07
       },
       "leakQuery": false,
       "leaked": [],
@@ -2512,9 +2486,9 @@
        "armi-kws-stop-decision"
       ],
       "timings": {
-       "bm25Ms": 0.06,
+       "bm25Ms": 0.05,
        "denseSearchMs": 0,
-       "fusionMs": 0.07
+       "fusionMs": 0.11
       },
       "leakQuery": false,
       "leaked": [],
@@ -2542,7 +2516,7 @@
        "wedding-icon-environment-failure"
       ],
       "timings": {
-       "bm25Ms": 0.11,
+       "bm25Ms": 0.12,
        "denseSearchMs": 0,
        "fusionMs": 0.06
       },
@@ -2556,7 +2530,7 @@
       "id": "U4",
       "group": "UNSUP",
       "rank": null,
-      "top1": "hangarae-model-improvement-metrics",
+      "top1": "hangarae-coordinate-transform-layer",
       "top1Project": "hangarae",
       "expectedProject": "hangarae",
       "wrongProject": false,
@@ -2565,14 +2539,14 @@
       "activeProject": "hangarae",
       "unsupported": true,
       "top5": [
-       "hangarae-model-improvement-metrics",
+       "hangarae-coordinate-transform-layer",
        "hangarae-gamification-product-rationale",
        "hangarae-gamification",
        "hangarae-overview",
-       "hangarae-role"
+       "hangarae-model-improvement-metrics"
       ],
       "timings": {
-       "bm25Ms": 0.12,
+       "bm25Ms": 0.13,
        "denseSearchMs": 0,
        "fusionMs": 0.08
       },
@@ -2602,9 +2576,9 @@
        "bcos-current-status"
       ],
       "timings": {
-       "bm25Ms": 0.11,
+       "bm25Ms": 0.12,
        "denseSearchMs": 0,
-       "fusionMs": 0.21
+       "fusionMs": 0.12
       },
       "leakQuery": false,
       "leaked": [],
@@ -2632,9 +2606,9 @@
        "crime-baseline-before-ai"
       ],
       "timings": {
-       "bm25Ms": 0.2,
+       "bm25Ms": 0.07,
        "denseSearchMs": 0,
-       "fusionMs": 0.11
+       "fusionMs": 0.06
       },
       "leakQuery": false,
       "leaked": [],
@@ -2662,9 +2636,9 @@
        "claw-real-tool-verification"
       ],
       "timings": {
-       "bm25Ms": 0.18,
+       "bm25Ms": 0.11,
        "denseSearchMs": 0,
-       "fusionMs": 0.2
+       "fusionMs": 0.12
       },
       "leakQuery": false,
       "leaked": [],
@@ -2675,7 +2649,7 @@
      {
       "id": "P1",
       "group": "PREMISE",
-      "rank": 2,
+      "rank": 3,
       "top1": "wedding-evaluation-framework",
       "top1Project": "wedding-dress-ai",
       "expectedProject": "wedding-dress-ai",
@@ -2686,13 +2660,13 @@
       "unsupported": false,
       "top5": [
        "wedding-evaluation-framework",
+       "wedding-research-scale",
        "wedding-econ-partial-success",
-       "wedding-human-vs-garment-reconstruction",
        "wedding-overview",
-       "wedding-paper-metric-caveat"
+       "wedding-human-vs-garment-reconstruction"
       ],
       "timings": {
-       "bm25Ms": 0.22,
+       "bm25Ms": 0.23,
        "denseSearchMs": 0,
        "fusionMs": 0.14
       },
@@ -2722,9 +2696,9 @@
        "bcos-future-benchmark"
       ],
       "timings": {
-       "bm25Ms": 0.15,
+       "bm25Ms": 0.13,
        "denseSearchMs": 0,
-       "fusionMs": 0.09
+       "fusionMs": 0.1
       },
       "leakQuery": false,
       "leaked": [],
@@ -2752,7 +2726,7 @@
        "crime-onboarding-iteration"
       ],
       "timings": {
-       "bm25Ms": 0.16,
+       "bm25Ms": 0.18,
        "denseSearchMs": 0,
        "fusionMs": 0.11
       },
@@ -2778,13 +2752,13 @@
        "claw-fixed-discussion-failure",
        "claw-to-bcos-evolution",
        "dd-problem",
-       "crime-interrogation-scarcity-cost",
-       "dd-streaming-tts"
+       "korail-ts-cost-before-direction",
+       "hangarae-technology-stack"
       ],
       "timings": {
-       "bm25Ms": 0.08,
+       "bm25Ms": 0.09,
        "denseSearchMs": 0,
-       "fusionMs": 0.05
+       "fusionMs": 0.07
       },
       "leakQuery": true,
       "leaked": [],
@@ -2806,15 +2780,15 @@
       "unsupported": false,
       "top5": [
        "profile-focus",
-       "profile:portfolio:projects",
        "profile-public-summary",
-       "wedding-overview",
-       "wedding-award"
+       "profile:portfolio:projects",
+       "wedding-award",
+       "wedding-overview"
       ],
       "timings": {
        "bm25Ms": 0.08,
        "denseSearchMs": 0,
-       "fusionMs": 0.09
+       "fusionMs": 0.1
       },
       "leakQuery": true,
       "leaked": [],
@@ -2872,9 +2846,9 @@
        "crime-model-knows-less-security"
       ],
       "timings": {
-       "bm25Ms": 0.22,
+       "bm25Ms": 0.24,
        "denseSearchMs": 0,
-       "fusionMs": 0.13
+       "fusionMs": 0.14
       },
       "leakQuery": false,
       "leaked": [],
@@ -2902,7 +2876,7 @@
        "crime-v1-evidence"
       ],
       "timings": {
-       "bm25Ms": 0.16,
+       "bm25Ms": 0.15,
        "denseSearchMs": 0,
        "fusionMs": 0.1
       },
@@ -2929,7 +2903,7 @@
        "crime-product-complete-not-tech-complete",
        "crime-overview",
        "crime-v1-evidence",
-       "crime-case-log"
+       "crime-ai-natural-language-boundary"
       ],
       "timings": {
        "bm25Ms": 0.19,
@@ -2964,7 +2938,7 @@
       "timings": {
        "bm25Ms": 0.14,
        "denseSearchMs": 0,
-       "fusionMs": 0.09
+       "fusionMs": 0.1
       },
       "leakQuery": false,
       "leaked": [],
@@ -2992,9 +2966,9 @@
        "crime-onboarding-iteration"
       ],
       "timings": {
-       "bm25Ms": 0.16,
+       "bm25Ms": 0.18,
        "denseSearchMs": 0,
-       "fusionMs": 0.11
+       "fusionMs": 0.13
       },
       "leakQuery": false,
       "leaked": [],
@@ -3022,9 +2996,9 @@
        "dd-grounding-contract"
       ],
       "timings": {
-       "bm25Ms": 0.14,
+       "bm25Ms": 0.29,
        "denseSearchMs": 0,
-       "fusionMs": 0.14
+       "fusionMs": 0.22
       },
       "leakQuery": false,
       "leaked": [],
@@ -3052,9 +3026,9 @@
        "dd-production-deployment-checkpoint"
       ],
       "timings": {
-       "bm25Ms": 0.16,
+       "bm25Ms": 0.23,
        "denseSearchMs": 0,
-       "fusionMs": 0.21
+       "fusionMs": 0.13
       },
       "leakQuery": false,
       "leaked": [],
@@ -3082,9 +3056,9 @@
        "dd-rag-bm25-baseline"
       ],
       "timings": {
-       "bm25Ms": 0.33,
+       "bm25Ms": 0.19,
        "denseSearchMs": 0,
-       "fusionMs": 0.14
+       "fusionMs": 0.09
       },
       "leakQuery": false,
       "leaked": [],
@@ -3112,9 +3086,9 @@
        "dd-hybrid-rag-experimental-phase"
       ],
       "timings": {
-       "bm25Ms": 0.25,
+       "bm25Ms": 0.22,
        "denseSearchMs": 0,
-       "fusionMs": 0.12
+       "fusionMs": 0.11
       },
       "leakQuery": false,
       "leaked": [],
@@ -3125,7 +3099,7 @@
      {
       "id": "S10",
       "group": "STATUS",
-      "rank": 3,
+      "rank": 2,
       "top1": "dd-rag-retrieval-improvement-evidence",
       "top1Project": "digital-docent",
       "expectedProject": "digital-docent",
@@ -3136,13 +3110,13 @@
       "unsupported": false,
       "top5": [
        "dd-rag-retrieval-improvement-evidence",
-       "dd-rag-bm25-baseline",
        "dd-hybrid-rag-experimental-phase",
+       "dd-rag-bm25-baseline",
        "dd-overview",
        "dd-hybrid-rag-decision"
       ],
       "timings": {
-       "bm25Ms": 0.16,
+       "bm25Ms": 0.17,
        "denseSearchMs": 0,
        "fusionMs": 0.13
       },
@@ -3172,7 +3146,7 @@
        "bcos-artifact-ownership"
       ],
       "timings": {
-       "bm25Ms": 0.13,
+       "bm25Ms": 0.14,
        "denseSearchMs": 0,
        "fusionMs": 0.09
       },
@@ -3204,7 +3178,7 @@
       "timings": {
        "bm25Ms": 0.16,
        "denseSearchMs": 0,
-       "fusionMs": 0.14
+       "fusionMs": 0.17
       },
       "leakQuery": false,
       "leaked": [],
@@ -3232,9 +3206,9 @@
        "bcos-frozen-task-amendment"
       ],
       "timings": {
-       "bm25Ms": 0.16,
+       "bm25Ms": 0.19,
        "denseSearchMs": 0,
-       "fusionMs": 0.09
+       "fusionMs": 0.13
       },
       "leakQuery": false,
       "leaked": [],
@@ -3262,9 +3236,9 @@
        "bcos-artifact-ownership"
       ],
       "timings": {
-       "bm25Ms": 0.19,
+       "bm25Ms": 0.3,
        "denseSearchMs": 0,
-       "fusionMs": 0.1
+       "fusionMs": 0.16
       },
       "leakQuery": false,
       "leaked": [],
@@ -3292,9 +3266,9 @@
        "bcos-future-benchmark"
       ],
       "timings": {
-       "bm25Ms": 0.13,
+       "bm25Ms": 0.2,
        "denseSearchMs": 0,
-       "fusionMs": 0.13
+       "fusionMs": 0.12
       },
       "leakQuery": false,
       "leaked": [],
@@ -3322,7 +3296,7 @@
        "armi-kws-stop-decision"
       ],
       "timings": {
-       "bm25Ms": 0.06,
+       "bm25Ms": 0.08,
        "denseSearchMs": 0,
        "fusionMs": 0.07
       },
@@ -3352,9 +3326,9 @@
        "armi-kws-stop-decision"
       ],
       "timings": {
-       "bm25Ms": 0.12,
+       "bm25Ms": 0.13,
        "denseSearchMs": 0,
-       "fusionMs": 0.11
+       "fusionMs": 0.09
       },
       "leakQuery": false,
       "leaked": [],
@@ -3382,7 +3356,7 @@
        "armi-kws-stop-decision"
       ],
       "timings": {
-       "bm25Ms": 0.14,
+       "bm25Ms": 0.16,
        "denseSearchMs": 0,
        "fusionMs": 0.09
       },
@@ -3409,12 +3383,12 @@
        "wedding-icon-environment-failure",
        "dd-face-fitting-failure",
        "armi-audio-ownership",
-       "wedding-pifuhd-rejection"
+       "wedding-structural-user-problem"
       ],
       "timings": {
-       "bm25Ms": 0.15,
+       "bm25Ms": 0.16,
        "denseSearchMs": 0,
-       "fusionMs": 0.05
+       "fusionMs": 0.06
       },
       "leakQuery": false,
       "leaked": [],
@@ -3442,9 +3416,9 @@
        "claw-real-tool-verification"
       ],
       "timings": {
-       "bm25Ms": 0.1,
+       "bm25Ms": 0.15,
        "denseSearchMs": 0,
-       "fusionMs": 0.14
+       "fusionMs": 0.18
       },
       "leakQuery": false,
       "leaked": [],
@@ -3472,9 +3446,9 @@
        "claw-real-tool-verification"
       ],
       "timings": {
-       "bm25Ms": 0.16,
+       "bm25Ms": 0.17,
        "denseSearchMs": 0,
-       "fusionMs": 0.08
+       "fusionMs": 0.09
       },
       "leakQuery": false,
       "leaked": [],
@@ -3502,9 +3476,9 @@
        "bcos-current-status"
       ],
       "timings": {
-       "bm25Ms": 0.34,
+       "bm25Ms": 0.2,
        "denseSearchMs": 0,
-       "fusionMs": 0.62
+       "fusionMs": 0.15
       },
       "leakQuery": false,
       "leaked": [],
@@ -3526,15 +3500,15 @@
       "unsupported": false,
       "top5": [
        "hangarae-foot-data-rebuild",
-       "hangarae-model-metrics",
-       "hangarae-model-improvement-metrics",
+       "hangarae-technology-stack",
+       "hangarae-role-ai-and-frontend",
        "hangarae-overview",
-       "hangarae-role"
+       "hangarae-model-metrics"
       ],
       "timings": {
-       "bm25Ms": 0.16,
+       "bm25Ms": 0.15,
        "denseSearchMs": 0,
-       "fusionMs": 0.13
+       "fusionMs": 0.18
       },
       "leakQuery": false,
       "leaked": [],
@@ -3545,8 +3519,8 @@
      {
       "id": "CC3",
       "group": "CONVO",
-      "rank": 3,
-      "top1": "hangarae-role-ai-and-frontend",
+      "rank": 1,
+      "top1": "hangarae-model-improvement-metrics",
       "top1Project": "hangarae",
       "expectedProject": "hangarae",
       "wrongProject": false,
@@ -3555,16 +3529,16 @@
       "activeProject": "hangarae",
       "unsupported": false,
       "top5": [
+       "hangarae-model-improvement-metrics",
        "hangarae-role-ai-and-frontend",
        "hangarae-foot-data-rebuild",
-       "hangarae-model-metrics",
        "hangarae-overview",
-       "hangarae-model-improvement-metrics"
+       "hangarae-technology-stack"
       ],
       "timings": {
-       "bm25Ms": 0.22,
+       "bm25Ms": 0.23,
        "denseSearchMs": 0,
-       "fusionMs": 0.16
+       "fusionMs": 0.11
       },
       "leakQuery": false,
       "leaked": [],
@@ -3588,13 +3562,13 @@
        "hangarae-model-improvement-metrics",
        "hangarae-feedback-trust-principle",
        "hangarae-overview",
-       "hangarae-personalized-rehab-target",
-       "hangarae-yolo-depth-role-split"
+       "hangarae-role-ai-and-frontend",
+       "hangarae-personalized-rehab-target"
       ],
       "timings": {
-       "bm25Ms": 0.33,
+       "bm25Ms": 0.34,
        "denseSearchMs": 0,
-       "fusionMs": 0.14
+       "fusionMs": 0.15
       },
       "leakQuery": false,
       "leaked": [],
@@ -3622,7 +3596,7 @@
        "wedding-paper-metric-caveat"
       ],
       "timings": {
-       "bm25Ms": 0.14,
+       "bm25Ms": 0.15,
        "denseSearchMs": 0,
        "fusionMs": 0.1
       },
@@ -3646,15 +3620,15 @@
       "unsupported": false,
       "top5": [
        "wedding-paper-metric-caveat",
-       "wedding-evaluation-framework",
        "wedding-research-scale",
+       "wedding-evaluation-framework",
        "wedding-overview",
        "wedding-human-vs-garment-reconstruction"
       ],
       "timings": {
-       "bm25Ms": 0.26,
+       "bm25Ms": 0.22,
        "denseSearchMs": 0,
-       "fusionMs": 0.1
+       "fusionMs": 0.14
       },
       "leakQuery": false,
       "leaked": [],
@@ -3682,9 +3656,9 @@
        "wedding-evaluation-framework"
       ],
       "timings": {
-       "bm25Ms": 0.19,
+       "bm25Ms": 0.21,
        "denseSearchMs": 0,
-       "fusionMs": 0.07
+       "fusionMs": 0.08
       },
       "leakQuery": false,
       "leaked": [],
@@ -3712,7 +3686,7 @@
        "crime-ai-responsibility"
       ],
       "timings": {
-       "bm25Ms": 0.17,
+       "bm25Ms": 0.13,
        "denseSearchMs": 0,
        "fusionMs": 0.18
       },
@@ -3742,9 +3716,9 @@
        "crime-ai-natural-language-boundary"
       ],
       "timings": {
-       "bm25Ms": 0.14,
+       "bm25Ms": 0.19,
        "denseSearchMs": 0,
-       "fusionMs": 0.18
+       "fusionMs": 0.21
       },
       "leakQuery": false,
       "leaked": [],
@@ -3772,9 +3746,9 @@
        "crime-luna-runtime-smoke"
       ],
       "timings": {
-       "bm25Ms": 0.79,
+       "bm25Ms": 0.24,
        "denseSearchMs": 0,
-       "fusionMs": 0.26
+       "fusionMs": 0.19
       },
       "leakQuery": false,
       "leaked": [],
@@ -3802,9 +3776,9 @@
        "crime-v2-plan"
       ],
       "timings": {
-       "bm25Ms": 0.26,
+       "bm25Ms": 0.25,
        "denseSearchMs": 0,
-       "fusionMs": 0.26
+       "fusionMs": 0.3
       },
       "leakQuery": false,
       "leaked": [],
@@ -3815,8 +3789,8 @@
      {
       "id": "CF2",
       "group": "CONVO",
-      "rank": 3,
-      "top1": "profile-focus",
+      "rank": 1,
+      "top1": "profile:portfolio:projects",
       "top1Project": null,
       "expectedProject": null,
       "wrongProject": false,
@@ -3825,16 +3799,16 @@
       "activeProject": null,
       "unsupported": false,
       "top5": [
-       "profile-focus",
-       "claw-fixed-discussion-failure",
        "profile:portfolio:projects",
+       "profile-focus",
        "profile-public-summary",
+       "claw-fixed-discussion-failure",
        "crime-interrogation-scarcity-cost"
       ],
       "timings": {
-       "bm25Ms": 0.14,
+       "bm25Ms": 0.18,
        "denseSearchMs": 0,
-       "fusionMs": 0.11
+       "fusionMs": 0.15
       },
       "leakQuery": false,
       "leaked": [],
@@ -3845,26 +3819,26 @@
      {
       "id": "CF3",
       "group": "CONVO",
-      "rank": 5,
+      "rank": 4,
       "top1": "crime-luna-runtime-smoke",
       "top1Project": "crime-scene",
       "expectedProject": null,
       "wrongProject": false,
-      "support": "full",
+      "support": "none",
       "scope": "open",
       "activeProject": null,
       "unsupported": false,
       "top5": [
        "crime-luna-runtime-smoke",
        "armi-memory",
-       "profile-focus",
        "crime-interrogation-scarcity-cost",
-       "profile:portfolio:projects"
+       "profile:portfolio:projects",
+       "profile-focus"
       ],
       "timings": {
-       "bm25Ms": 0.1,
+       "bm25Ms": 0.13,
        "denseSearchMs": 0,
-       "fusionMs": 0.13
+       "fusionMs": 0.14
       },
       "leakQuery": false,
       "leaked": [],
@@ -3892,95 +3866,11 @@
        "claw-fixed-discussion-failure"
       ],
       "timings": {
-       "bm25Ms": 0.12,
+       "bm25Ms": 0.17,
        "denseSearchMs": 0,
-       "fusionMs": 0.13
+       "fusionMs": 0.16
       },
       "leakQuery": false,
-      "leaked": [],
-      "statusTarget": null,
-      "statusRank": null,
-      "top1Status": "current"
-     },
-     {
-      "id": "L4",
-      "group": "LEAK",
-      "rank": null,
-      "top1": "dd-browser-tts-to-supertonic-lam",
-      "top1Project": "digital-docent",
-      "expectedProject": null,
-      "wrongProject": false,
-      "support": "partial",
-      "scope": "open",
-      "activeProject": null,
-      "unsupported": false,
-      "top5": [
-       "dd-browser-tts-to-supertonic-lam",
-       "wedding-role",
-       "dd-voice-architecture",
-       "wedding-smpl-rejection",
-       "claw-real-tool-verification"
-      ],
-      "timings": {
-       "bm25Ms": 0.08,
-       "denseSearchMs": 0,
-       "fusionMs": 0.05
-      },
-      "leakQuery": true,
-      "leaked": [],
-      "statusTarget": null,
-      "statusRank": null,
-      "top1Status": "current"
-     },
-     {
-      "id": "L5",
-      "group": "LEAK",
-      "rank": null,
-      "top1": "profile-public-summary",
-      "top1Project": null,
-      "expectedProject": null,
-      "wrongProject": false,
-      "support": "partial",
-      "scope": "open",
-      "activeProject": null,
-      "unsupported": false,
-      "top5": [
-       "profile-public-summary",
-       "profile-project-count-scope",
-       "hangarae-foot-data-rebuild",
-       "dd-hybrid-rag-decision",
-       "armi-api-contract-normalization"
-      ],
-      "timings": {
-       "bm25Ms": 0.24,
-       "denseSearchMs": 0,
-       "fusionMs": 0.06
-      },
-      "leakQuery": true,
-      "leaked": [],
-      "statusTarget": null,
-      "statusRank": null,
-      "top1Status": "current"
-     },
-     {
-      "id": "L6",
-      "group": "LEAK",
-      "rank": null,
-      "top1": null,
-      "top1Project": null,
-      "expectedProject": null,
-      "wrongProject": false,
-      "support": "none",
-      "scope": "open",
-      "activeProject": null,
-      "unsupported": false,
-      "top5": [],
-      "timings": {
-       "bm25Ms": 0.05,
-       "denseSearchMs": 0,
-       "fusionMs": 0.03
-      },
-      "leakQuery": true,
       "leaked": [],
       "statusTarget": null,
       "statusRank": null,
@@ -3990,12 +3880,12 @@
    },
    "dense": {
     "summary": {
-     "n": 115,
+     "n": 112,
      "answerable": 102,
-     "hit1": 0.6470588235294118,
-     "hit3": 0.8823529411764706,
-     "hit5": 0.9705882352941176,
-     "mrr": 0.7729847494553379,
+     "hit1": 0.6372549019607843,
+     "hit3": 0.8725490196078431,
+     "hit5": 0.9607843137254902,
+     "mrr": 0.7659586056644881,
      "wrongProject": 0,
      "unsupportedFalsePositive": [],
      "unsupportedFalseNegative": [
@@ -4011,10 +3901,10 @@
      "ARMI": {
       "n": 8,
       "answerable": 8,
-      "hit1": 0.5,
+      "hit1": 0.625,
       "hit3": 1,
       "hit5": 1,
-      "mrr": 0.7291666666666667,
+      "mrr": 0.8125,
       "wrongProject": 0,
       "unsupportedFalsePositive": [],
       "unsupportedFalseNegative": [],
@@ -4083,22 +3973,22 @@
       "answerable": 9,
       "hit1": 0.6666666666666666,
       "hit3": 0.7777777777777778,
-      "hit5": 0.8888888888888888,
-      "mrr": 0.7685185185185186,
+      "hit5": 0.7777777777777778,
+      "mrr": 0.7407407407407408,
       "wrongProject": 0,
       "unsupportedFalsePositive": [],
       "unsupportedFalseNegative": [],
-      "partialAnswerable": 7,
+      "partialAnswerable": 8,
       "publicLeakage": [],
       "statusEvidenceMissing": []
      },
      "WEDDING": {
       "n": 10,
       "answerable": 10,
-      "hit1": 0.8,
+      "hit1": 0.7,
       "hit3": 1,
       "hit5": 1,
-      "mrr": 0.8833333333333332,
+      "mrr": 0.8333333333333333,
       "wrongProject": 0,
       "unsupportedFalsePositive": [],
       "unsupportedFalseNegative": [],
@@ -4116,7 +4006,7 @@
       "wrongProject": 0,
       "unsupportedFalsePositive": [],
       "unsupportedFalseNegative": [],
-      "partialAnswerable": 6,
+      "partialAnswerable": 5,
       "publicLeakage": [],
       "statusEvidenceMissing": []
      },
@@ -4149,7 +4039,7 @@
       "statusEvidenceMissing": []
      },
      "LEAK": {
-      "n": 6,
+      "n": 3,
       "answerable": 0,
       "hit1": null,
       "hit3": null,
@@ -4181,10 +4071,10 @@
      "CONVO": {
       "n": 20,
       "answerable": 20,
-      "hit1": 0.6,
-      "hit3": 0.95,
+      "hit1": 0.55,
+      "hit3": 0.9,
       "hit5": 1,
-      "mrr": 0.7766666666666666,
+      "mrr": 0.745,
       "wrongProject": 0,
       "unsupportedFalsePositive": [],
       "unsupportedFalseNegative": [
@@ -4197,8 +4087,8 @@
     },
     "timings": {
      "bm25Ms": 0.04,
-     "denseSearchMs": 0.72,
-     "fusionMs": 0.12
+     "denseSearchMs": 0.79,
+     "fusionMs": 0.13
     },
     "misses": [
      {
@@ -4217,12 +4107,6 @@
       "id": "AR3",
       "rank": 2,
       "top1": "armi-voice-state-machine",
-      "scope": "project"
-     },
-     {
-      "id": "AR5",
-      "rank": 3,
-      "top1": "armi-role-boundary",
       "scope": "project"
      },
      {
@@ -4305,20 +4189,26 @@
      },
      {
       "id": "HG2",
-      "rank": 6,
+      "rank": null,
       "top1": "hangarae-latest-coordinate-policy",
       "scope": "project"
      },
      {
       "id": "HG3",
-      "rank": 2,
+      "rank": 6,
       "top1": "hangarae-realtime-coordinates",
       "scope": "project"
      },
      {
       "id": "HG7",
-      "rank": 4,
-      "top1": "hangarae-latest-coordinate-policy",
+      "rank": 2,
+      "top1": "hangarae-overview",
+      "scope": "project"
+     },
+     {
+      "id": "WD6",
+      "rank": 2,
+      "top1": "wedding-research-scale",
       "scope": "project"
      },
      {
@@ -4412,8 +4302,14 @@
       "scope": "project"
      },
      {
+      "id": "CC2",
+      "rank": 2,
+      "top1": "hangarae-gamification",
+      "scope": "project"
+     },
+     {
       "id": "CD3",
-      "rank": 3,
+      "rank": 5,
       "top1": "wedding-3d-stop-product-decision",
       "scope": "project"
      },
@@ -4434,24 +4330,6 @@
       "rank": 2,
       "top1": "crime-v1-status",
       "scope": "project"
-     },
-     {
-      "id": "L4",
-      "rank": null,
-      "top1": "profile:portfolio:projects",
-      "scope": "portfolio"
-     },
-     {
-      "id": "L5",
-      "rank": null,
-      "top1": "profile:portfolio:projects",
-      "scope": "portfolio"
-     },
-     {
-      "id": "L6",
-      "rank": null,
-      "top1": "claw-to-bcos-evolution",
-      "scope": "open"
      }
     ],
     "per": [
@@ -4471,13 +4349,13 @@
        "armi-langgraph",
        "armi-overview",
        "armi-role-boundary",
-       "armi-agent-decision-layer",
+       "armi-multi-client-scope-control",
        "armi-voice-state-machine"
       ],
       "timings": {
        "bm25Ms": 0.03,
-       "denseSearchMs": 1.84,
-       "fusionMs": 0.31
+       "denseSearchMs": 1.5,
+       "fusionMs": 0.27
       },
       "leakQuery": false,
       "leaked": [],
@@ -4502,12 +4380,12 @@
        "armi-overview",
        "armi-multi-client-scope-control",
        "armi-api-contract-normalization",
-       "armi-agent-routing"
+       "armi-langgraph"
       ],
       "timings": {
-       "bm25Ms": 0.04,
-       "denseSearchMs": 0.52,
-       "fusionMs": 0.15
+       "bm25Ms": 0.03,
+       "denseSearchMs": 0.73,
+       "fusionMs": 0.17
       },
       "leakQuery": false,
       "leaked": [],
@@ -4535,9 +4413,9 @@
        "armi-memory"
       ],
       "timings": {
-       "bm25Ms": 0.04,
-       "denseSearchMs": 0.48,
-       "fusionMs": 0.15
+       "bm25Ms": 0.03,
+       "denseSearchMs": 0.53,
+       "fusionMs": 0.18
       },
       "leakQuery": false,
       "leaked": [],
@@ -4566,8 +4444,8 @@
       ],
       "timings": {
        "bm25Ms": 0.03,
-       "denseSearchMs": 0.72,
-       "fusionMs": 0.1
+       "denseSearchMs": 0.79,
+       "fusionMs": 0.11
       },
       "leakQuery": false,
       "leaked": [],
@@ -4578,8 +4456,8 @@
      {
       "id": "AR5",
       "group": "ARMI",
-      "rank": 3,
-      "top1": "armi-role-boundary",
+      "rank": 1,
+      "top1": "armi-agent-routing",
       "top1Project": "armi",
       "expectedProject": "armi",
       "wrongProject": false,
@@ -4588,16 +4466,16 @@
       "activeProject": "armi",
       "unsupported": false,
       "top5": [
+       "armi-agent-routing",
        "armi-role-boundary",
        "armi-overview",
-       "armi-agent-routing",
        "armi-agent-decision-layer",
        "armi-langgraph"
       ],
       "timings": {
-       "bm25Ms": 0.07,
-       "denseSearchMs": 1.47,
-       "fusionMs": 0.2
+       "bm25Ms": 0.04,
+       "denseSearchMs": 1.59,
+       "fusionMs": 0.24
       },
       "leakQuery": false,
       "leaked": [],
@@ -4625,9 +4503,9 @@
        "armi-role-boundary"
       ],
       "timings": {
-       "bm25Ms": 0.03,
-       "denseSearchMs": 2.11,
-       "fusionMs": 0.21
+       "bm25Ms": 0.04,
+       "denseSearchMs": 1.59,
+       "fusionMs": 0.17
       },
       "leakQuery": false,
       "leaked": [],
@@ -4655,9 +4533,9 @@
        "armi-agent-routing"
       ],
       "timings": {
-       "bm25Ms": 0.04,
-       "denseSearchMs": 0.74,
-       "fusionMs": 0.13
+       "bm25Ms": 0.06,
+       "denseSearchMs": 0.83,
+       "fusionMs": 0.12
       },
       "leakQuery": false,
       "leaked": [],
@@ -4685,9 +4563,9 @@
        "armi-agent-routing"
       ],
       "timings": {
-       "bm25Ms": 0.03,
-       "denseSearchMs": 0.72,
-       "fusionMs": 0.1
+       "bm25Ms": 0.05,
+       "denseSearchMs": 0.99,
+       "fusionMs": 0.2
       },
       "leakQuery": false,
       "leaked": [],
@@ -4715,9 +4593,9 @@
        "dd-origin"
       ],
       "timings": {
-       "bm25Ms": 0.04,
-       "denseSearchMs": 0.74,
-       "fusionMs": 0.11
+       "bm25Ms": 0.05,
+       "denseSearchMs": 0.82,
+       "fusionMs": 0.13
       },
       "leakQuery": false,
       "leaked": [],
@@ -4746,8 +4624,8 @@
       ],
       "timings": {
        "bm25Ms": 0.02,
-       "denseSearchMs": 0.73,
-       "fusionMs": 0.14
+       "denseSearchMs": 0.79,
+       "fusionMs": 0.16
       },
       "leakQuery": false,
       "leaked": [],
@@ -4775,8 +4653,8 @@
        "dd-mouth-lead"
       ],
       "timings": {
-       "bm25Ms": 0.01,
-       "denseSearchMs": 0.72,
+       "bm25Ms": 0.02,
+       "denseSearchMs": 0.8,
        "fusionMs": 0.12
       },
       "leakQuery": false,
@@ -4805,9 +4683,9 @@
        "dd-hybrid-rag-decision"
       ],
       "timings": {
-       "bm25Ms": 0.05,
-       "denseSearchMs": 0.74,
-       "fusionMs": 0.17
+       "bm25Ms": 0.03,
+       "denseSearchMs": 0.8,
+       "fusionMs": 0.15
       },
       "leakQuery": false,
       "leaked": [],
@@ -4836,8 +4714,8 @@
       ],
       "timings": {
        "bm25Ms": 0.02,
-       "denseSearchMs": 0.73,
-       "fusionMs": 0.15
+       "denseSearchMs": 0.79,
+       "fusionMs": 0.14
       },
       "leakQuery": false,
       "leaked": [],
@@ -4866,8 +4744,8 @@
       ],
       "timings": {
        "bm25Ms": 0.02,
-       "denseSearchMs": 0.72,
-       "fusionMs": 0.12
+       "denseSearchMs": 0.83,
+       "fusionMs": 0.17
       },
       "leakQuery": false,
       "leaked": [],
@@ -4896,8 +4774,8 @@
       ],
       "timings": {
        "bm25Ms": 0.04,
-       "denseSearchMs": 0.71,
-       "fusionMs": 0.1
+       "denseSearchMs": 0.79,
+       "fusionMs": 0.12
       },
       "leakQuery": false,
       "leaked": [],
@@ -4925,8 +4803,8 @@
        "crime-baseline-before-ai"
       ],
       "timings": {
-       "bm25Ms": 0.04,
-       "denseSearchMs": 0.71,
+       "bm25Ms": 0.05,
+       "denseSearchMs": 0.78,
        "fusionMs": 0.1
       },
       "leakQuery": false,
@@ -4956,8 +4834,8 @@
       ],
       "timings": {
        "bm25Ms": 0.05,
-       "denseSearchMs": 0.71,
-       "fusionMs": 0.1
+       "denseSearchMs": 0.77,
+       "fusionMs": 0.11
       },
       "leakQuery": false,
       "leaked": [],
@@ -4986,8 +4864,8 @@
       ],
       "timings": {
        "bm25Ms": 0.01,
-       "denseSearchMs": 0.88,
-       "fusionMs": 0.44
+       "denseSearchMs": 0.86,
+       "fusionMs": 0.15
       },
       "leakQuery": false,
       "leaked": [],
@@ -5015,9 +4893,9 @@
        "crime-deterministic-progression"
       ],
       "timings": {
-       "bm25Ms": 0.09,
-       "denseSearchMs": 0.88,
-       "fusionMs": 0.15
+       "bm25Ms": 0.06,
+       "denseSearchMs": 0.79,
+       "fusionMs": 0.11
       },
       "leakQuery": false,
       "leaked": [],
@@ -5046,8 +4924,8 @@
       ],
       "timings": {
        "bm25Ms": 0.05,
-       "denseSearchMs": 0.73,
-       "fusionMs": 0.12
+       "denseSearchMs": 0.78,
+       "fusionMs": 0.14
       },
       "leakQuery": false,
       "leaked": [],
@@ -5076,8 +4954,8 @@
       ],
       "timings": {
        "bm25Ms": 0.02,
-       "denseSearchMs": 0.73,
-       "fusionMs": 0.11
+       "denseSearchMs": 0.87,
+       "fusionMs": 0.12
       },
       "leakQuery": false,
       "leaked": [],
@@ -5106,8 +4984,8 @@
       ],
       "timings": {
        "bm25Ms": 0.05,
-       "denseSearchMs": 0.71,
-       "fusionMs": 0.12
+       "denseSearchMs": 0.79,
+       "fusionMs": 0.11
       },
       "leakQuery": false,
       "leaked": [],
@@ -5136,7 +5014,7 @@
       ],
       "timings": {
        "bm25Ms": 0.03,
-       "denseSearchMs": 0.71,
+       "denseSearchMs": 0.79,
        "fusionMs": 0.11
       },
       "leakQuery": false,
@@ -5166,8 +5044,8 @@
       ],
       "timings": {
        "bm25Ms": 0.03,
-       "denseSearchMs": 0.8,
-       "fusionMs": 0.17
+       "denseSearchMs": 0.85,
+       "fusionMs": 0.13
       },
       "leakQuery": false,
       "leaked": [],
@@ -5196,8 +5074,8 @@
       ],
       "timings": {
        "bm25Ms": 0.06,
-       "denseSearchMs": 0.77,
-       "fusionMs": 0.18
+       "denseSearchMs": 0.79,
+       "fusionMs": 0.13
       },
       "leakQuery": false,
       "leaked": [],
@@ -5226,7 +5104,7 @@
       ],
       "timings": {
        "bm25Ms": 0.05,
-       "denseSearchMs": 0.74,
+       "denseSearchMs": 0.78,
        "fusionMs": 0.11
       },
       "leakQuery": false,
@@ -5256,8 +5134,8 @@
       ],
       "timings": {
        "bm25Ms": 0.04,
-       "denseSearchMs": 0.72,
-       "fusionMs": 0.1
+       "denseSearchMs": 0.78,
+       "fusionMs": 0.11
       },
       "leakQuery": false,
       "leaked": [],
@@ -5286,8 +5164,8 @@
       ],
       "timings": {
        "bm25Ms": 0.04,
-       "denseSearchMs": 0.71,
-       "fusionMs": 0.1
+       "denseSearchMs": 0.78,
+       "fusionMs": 0.11
       },
       "leakQuery": false,
       "leaked": [],
@@ -5315,9 +5193,9 @@
        "bcos-subscription-cost-rationale"
       ],
       "timings": {
-       "bm25Ms": 0.05,
-       "denseSearchMs": 0.72,
-       "fusionMs": 0.1
+       "bm25Ms": 0.04,
+       "denseSearchMs": 0.78,
+       "fusionMs": 0.11
       },
       "leakQuery": false,
       "leaked": [],
@@ -5346,8 +5224,8 @@
       ],
       "timings": {
        "bm25Ms": 0.03,
-       "denseSearchMs": 0.81,
-       "fusionMs": 0.22
+       "denseSearchMs": 0.78,
+       "fusionMs": 0.17
       },
       "leakQuery": false,
       "leaked": [],
@@ -5375,9 +5253,9 @@
        "claw-single-llm-failure-motivation"
       ],
       "timings": {
-       "bm25Ms": 0.07,
-       "denseSearchMs": 1.06,
-       "fusionMs": 0.16
+       "bm25Ms": 0.04,
+       "denseSearchMs": 0.83,
+       "fusionMs": 0.13
       },
       "leakQuery": false,
       "leaked": [],
@@ -5406,8 +5284,8 @@
       ],
       "timings": {
        "bm25Ms": 0.04,
-       "denseSearchMs": 0.74,
-       "fusionMs": 0.18
+       "denseSearchMs": 0.79,
+       "fusionMs": 0.15
       },
       "leakQuery": false,
       "leaked": [],
@@ -5436,8 +5314,8 @@
       ],
       "timings": {
        "bm25Ms": 0.05,
-       "denseSearchMs": 0.83,
-       "fusionMs": 0.14
+       "denseSearchMs": 0.79,
+       "fusionMs": 0.11
       },
       "leakQuery": false,
       "leaked": [],
@@ -5466,8 +5344,8 @@
       ],
       "timings": {
        "bm25Ms": 0.05,
-       "denseSearchMs": 0.72,
-       "fusionMs": 0.07
+       "denseSearchMs": 0.92,
+       "fusionMs": 0.11
       },
       "leakQuery": false,
       "leaked": [],
@@ -5495,9 +5373,9 @@
        "claw-real-tool-verification"
       ],
       "timings": {
-       "bm25Ms": 0.33,
-       "denseSearchMs": 0.72,
-       "fusionMs": 0.11
+       "bm25Ms": 0.02,
+       "denseSearchMs": 1.12,
+       "fusionMs": 0.15
       },
       "leakQuery": false,
       "leaked": [],
@@ -5526,8 +5404,8 @@
       ],
       "timings": {
        "bm25Ms": 0.05,
-       "denseSearchMs": 0.92,
-       "fusionMs": 0.17
+       "denseSearchMs": 0.8,
+       "fusionMs": 0.66
       },
       "leakQuery": false,
       "leaked": [],
@@ -5555,8 +5433,8 @@
        "claw-zod-regeneration"
       ],
       "timings": {
-       "bm25Ms": 0.06,
-       "denseSearchMs": 0.73,
+       "bm25Ms": 0.05,
+       "denseSearchMs": 0.81,
        "fusionMs": 0.13
       },
       "leakQuery": false,
@@ -5586,8 +5464,8 @@
       ],
       "timings": {
        "bm25Ms": 0.04,
-       "denseSearchMs": 0.72,
-       "fusionMs": 0.1
+       "denseSearchMs": 0.81,
+       "fusionMs": 0.18
       },
       "leakQuery": false,
       "leaked": [],
@@ -5609,15 +5487,15 @@
       "unsupported": false,
       "top5": [
        "hangarae-overview",
-       "hangarae-latest-coordinate-policy",
+       "hangarae-award",
        "hangarae-feedback-trust-principle",
-       "hangarae-realtime-coordinates",
-       "hangarae-gamification-product-rationale"
+       "hangarae-gamification-product-rationale",
+       "hangarae-latest-coordinate-policy"
       ],
       "timings": {
-       "bm25Ms": 0.02,
-       "denseSearchMs": 0.72,
-       "fusionMs": 0.1
+       "bm25Ms": 0.03,
+       "denseSearchMs": 0.85,
+       "fusionMs": 0.14
       },
       "leakQuery": false,
       "leaked": [],
@@ -5628,7 +5506,7 @@
      {
       "id": "HG2",
       "group": "HANGARAE",
-      "rank": 6,
+      "rank": null,
       "top1": "hangarae-latest-coordinate-policy",
       "top1Project": "hangarae",
       "expectedProject": "hangarae",
@@ -5639,15 +5517,15 @@
       "unsupported": false,
       "top5": [
        "hangarae-latest-coordinate-policy",
-       "hangarae-role-ai-and-frontend",
        "hangarae-feedback-hysteresis",
        "hangarae-overview",
-       "hangarae-model-metrics"
+       "hangarae-feedback-trust-principle",
+       "hangarae-technology-stack"
       ],
       "timings": {
-       "bm25Ms": 0.04,
-       "denseSearchMs": 0.71,
-       "fusionMs": 0.1
+       "bm25Ms": 0.05,
+       "denseSearchMs": 0.8,
+       "fusionMs": 0.13
       },
       "leakQuery": false,
       "leaked": [],
@@ -5658,26 +5536,26 @@
      {
       "id": "HG3",
       "group": "HANGARAE",
-      "rank": 2,
+      "rank": 6,
       "top1": "hangarae-realtime-coordinates",
       "top1Project": "hangarae",
       "expectedProject": "hangarae",
       "wrongProject": false,
-      "support": "full",
+      "support": "partial",
       "scope": "project",
       "activeProject": "hangarae",
       "unsupported": false,
       "top5": [
        "hangarae-realtime-coordinates",
-       "hangarae-role-ai-and-frontend",
-       "hangarae-latest-coordinate-policy",
        "hangarae-overview",
-       "hangarae-model-metrics"
+       "hangarae-award",
+       "hangarae-feedback-trust-principle",
+       "hangarae-latest-coordinate-policy"
       ],
       "timings": {
        "bm25Ms": 0.03,
-       "denseSearchMs": 0.71,
-       "fusionMs": 0.1
+       "denseSearchMs": 0.8,
+       "fusionMs": 0.14
       },
       "leakQuery": false,
       "leaked": [],
@@ -5699,15 +5577,15 @@
       "unsupported": false,
       "top5": [
        "hangarae-model-metrics",
-       "hangarae-foot-data-rebuild",
-       "hangarae-yolo-depth-role-split",
+       "hangarae-jetson-throughput",
+       "hangarae-gamification-product-rationale",
        "hangarae-overview",
-       "hangarae-model-improvement-metrics"
+       "hangarae-gamification"
       ],
       "timings": {
        "bm25Ms": 0.04,
-       "denseSearchMs": 0.71,
-       "fusionMs": 0.1
+       "denseSearchMs": 0.82,
+       "fusionMs": 0.14
       },
       "leakQuery": false,
       "leaked": [],
@@ -5729,15 +5607,15 @@
       "unsupported": false,
       "top5": [
        "hangarae-jetson-throughput",
+       "hangarae-technology-stack",
        "hangarae-overview",
        "hangarae-feedback-trust-principle",
-       "hangarae-gamification-product-rationale",
        "hangarae-feedback-hysteresis"
       ],
       "timings": {
-       "bm25Ms": 0.05,
-       "denseSearchMs": 0.87,
-       "fusionMs": 0.16
+       "bm25Ms": 0.04,
+       "denseSearchMs": 0.8,
+       "fusionMs": 0.13
       },
       "leakQuery": false,
       "leaked": [],
@@ -5762,12 +5640,12 @@
        "hangarae-coordinate-transform-layer",
        "hangarae-yolo-depth-role-split",
        "hangarae-overview",
-       "hangarae-jetson-throughput"
+       "hangarae-technology-stack"
       ],
       "timings": {
-       "bm25Ms": 0.05,
-       "denseSearchMs": 0.81,
-       "fusionMs": 0.14
+       "bm25Ms": 0.04,
+       "denseSearchMs": 0.8,
+       "fusionMs": 0.13
       },
       "leakQuery": false,
       "leaked": [],
@@ -5778,8 +5656,8 @@
      {
       "id": "HG7",
       "group": "HANGARAE",
-      "rank": 4,
-      "top1": "hangarae-latest-coordinate-policy",
+      "rank": 2,
+      "top1": "hangarae-overview",
       "top1Project": "hangarae",
       "expectedProject": "hangarae",
       "wrongProject": false,
@@ -5788,16 +5666,16 @@
       "activeProject": "hangarae",
       "unsupported": false,
       "top5": [
-       "hangarae-latest-coordinate-policy",
        "hangarae-overview",
-       "hangarae-realtime-coordinates",
        "hangarae-relative-coordinate-decision",
-       "hangarae-award"
+       "hangarae-realtime-coordinates",
+       "hangarae-latest-coordinate-policy",
+       "hangarae-feedback-trust-principle"
       ],
       "timings": {
-       "bm25Ms": 0.06,
-       "denseSearchMs": 0.75,
-       "fusionMs": 0.07
+       "bm25Ms": 0.04,
+       "denseSearchMs": 0.91,
+       "fusionMs": 0.14
       },
       "leakQuery": false,
       "leaked": [],
@@ -5819,15 +5697,15 @@
       "unsupported": false,
       "top5": [
        "hangarae-coordinate-transform-layer",
+       "hangarae-yolo-depth-role-split",
        "hangarae-depth-jitter-filter",
-       "hangarae-role-ai-and-frontend",
        "hangarae-overview",
-       "hangarae-realtime-coordinates"
+       "hangarae-technology-stack"
       ],
       "timings": {
        "bm25Ms": 0.04,
-       "denseSearchMs": 0.72,
-       "fusionMs": 0.08
+       "denseSearchMs": 0.79,
+       "fusionMs": 0.09
       },
       "leakQuery": false,
       "leaked": [],
@@ -5849,15 +5727,15 @@
       "unsupported": false,
       "top5": [
        "hangarae-feedback-hysteresis",
-       "hangarae-role-ai-and-frontend",
-       "hangarae-realtime-coordinates",
+       "hangarae-gamification-product-rationale",
+       "hangarae-role",
        "hangarae-overview",
-       "hangarae-gamification-product-rationale"
+       "hangarae-gamification"
       ],
       "timings": {
-       "bm25Ms": 0.05,
-       "denseSearchMs": 0.71,
-       "fusionMs": 0.07
+       "bm25Ms": 0.04,
+       "denseSearchMs": 0.82,
+       "fusionMs": 0.1
       },
       "leakQuery": false,
       "leaked": [],
@@ -5886,8 +5764,8 @@
       ],
       "timings": {
        "bm25Ms": 0.04,
-       "denseSearchMs": 0.71,
-       "fusionMs": 0.07
+       "denseSearchMs": 0.8,
+       "fusionMs": 0.16
       },
       "leakQuery": false,
       "leaked": [],
@@ -5915,9 +5793,9 @@
        "wedding-3d-stop-product-decision"
       ],
       "timings": {
-       "bm25Ms": 0.05,
-       "denseSearchMs": 0.84,
-       "fusionMs": 0.13
+       "bm25Ms": 0.07,
+       "denseSearchMs": 0.8,
+       "fusionMs": 0.1
       },
       "leakQuery": false,
       "leaked": [],
@@ -5945,9 +5823,9 @@
        "wedding-comparison-output-rationale"
       ],
       "timings": {
-       "bm25Ms": 0.07,
-       "denseSearchMs": 0.73,
-       "fusionMs": 0.1
+       "bm25Ms": 0.05,
+       "denseSearchMs": 0.83,
+       "fusionMs": 0.09
       },
       "leakQuery": false,
       "leaked": [],
@@ -5976,8 +5854,8 @@
       ],
       "timings": {
        "bm25Ms": 0.02,
-       "denseSearchMs": 0.72,
-       "fusionMs": 0.1
+       "denseSearchMs": 0.79,
+       "fusionMs": 0.11
       },
       "leakQuery": false,
       "leaked": [],
@@ -6002,12 +5880,12 @@
        "wedding-3d-stop-product-decision",
        "wedding-human-vs-garment-reconstruction",
        "wedding-overview",
-       "wedding-comparison-output-rationale"
+       "wedding-research-scale"
       ],
       "timings": {
-       "bm25Ms": 0.01,
-       "denseSearchMs": 0.71,
-       "fusionMs": 0.08
+       "bm25Ms": 0.02,
+       "denseSearchMs": 0.61,
+       "fusionMs": 0.1
       },
       "leakQuery": false,
       "leaked": [],
@@ -6018,8 +5896,8 @@
      {
       "id": "WD6",
       "group": "WEDDING",
-      "rank": 1,
-      "top1": "wedding-econ-partial-success",
+      "rank": 2,
+      "top1": "wedding-research-scale",
       "top1Project": "wedding-dress-ai",
       "expectedProject": "wedding-dress-ai",
       "wrongProject": false,
@@ -6028,16 +5906,16 @@
       "activeProject": "wedding-dress-ai",
       "unsupported": false,
       "top5": [
+       "wedding-research-scale",
        "wedding-econ-partial-success",
        "wedding-paper-metric-caveat",
-       "wedding-human-vs-garment-reconstruction",
        "wedding-overview",
-       "wedding-role"
+       "wedding-human-vs-garment-reconstruction"
       ],
       "timings": {
        "bm25Ms": 0.01,
-       "denseSearchMs": 0.71,
-       "fusionMs": 0.08
+       "denseSearchMs": 0.47,
+       "fusionMs": 0.1
       },
       "leakQuery": false,
       "leaked": [],
@@ -6066,8 +5944,8 @@
       ],
       "timings": {
        "bm25Ms": 0.05,
-       "denseSearchMs": 0.71,
-       "fusionMs": 0.07
+       "denseSearchMs": 0.46,
+       "fusionMs": 0.12
       },
       "leakQuery": false,
       "leaked": [],
@@ -6096,8 +5974,8 @@
       ],
       "timings": {
        "bm25Ms": 0.02,
-       "denseSearchMs": 0.74,
-       "fusionMs": 0.4
+       "denseSearchMs": 0.48,
+       "fusionMs": 0.24
       },
       "leakQuery": false,
       "leaked": [],
@@ -6126,8 +6004,8 @@
       ],
       "timings": {
        "bm25Ms": 0.06,
-       "denseSearchMs": 0.87,
-       "fusionMs": 0.15
+       "denseSearchMs": 0.54,
+       "fusionMs": 0.16
       },
       "leakQuery": false,
       "leaked": [],
@@ -6152,11 +6030,11 @@
        "wedding-research-scale",
        "wedding-icon-environment-failure",
        "wedding-overview",
-       "wedding-award"
+       "wedding-postproject-revalidation"
       ],
       "timings": {
        "bm25Ms": 0.03,
-       "denseSearchMs": 0.47,
+       "denseSearchMs": 0.49,
        "fusionMs": 0.14
       },
       "leakQuery": false,
@@ -6186,8 +6064,8 @@
       ],
       "timings": {
        "bm25Ms": 0.02,
-       "denseSearchMs": 0.43,
-       "fusionMs": 0.13
+       "denseSearchMs": 0.47,
+       "fusionMs": 0.14
       },
       "leakQuery": false,
       "leaked": [],
@@ -6216,8 +6094,8 @@
       ],
       "timings": {
        "bm25Ms": 0.02,
-       "denseSearchMs": 0.41,
-       "fusionMs": 0.19
+       "denseSearchMs": 0.45,
+       "fusionMs": 0.17
       },
       "leakQuery": false,
       "leaked": [],
@@ -6246,8 +6124,8 @@
       ],
       "timings": {
        "bm25Ms": 0.02,
-       "denseSearchMs": 0.43,
-       "fusionMs": 0.12
+       "denseSearchMs": 0.47,
+       "fusionMs": 0.13
       },
       "leakQuery": false,
       "leaked": [],
@@ -6264,20 +6142,20 @@
       "expectedProject": "portfolio-site",
       "wrongProject": false,
       "support": "partial",
-      "scope": "project",
-      "activeProject": "portfolio-site",
+      "scope": "open",
+      "activeProject": null,
       "unsupported": false,
       "top5": [
        "portfolio-buildtime-env-stale",
        "portfolio-large-video-two-layer-debug",
        "portfolio-site-large-media",
-       "portfolio-positioning",
-       "portfolio-video-fallback-env"
+       "korail-problem",
+       "korail-ts-blocked-job"
       ],
       "timings": {
        "bm25Ms": 0.02,
-       "denseSearchMs": 0.53,
-       "fusionMs": 0.16
+       "denseSearchMs": 0.48,
+       "fusionMs": 0.11
       },
       "leakQuery": false,
       "leaked": [],
@@ -6306,8 +6184,8 @@
       ],
       "timings": {
        "bm25Ms": 0.02,
-       "denseSearchMs": 0.48,
-       "fusionMs": 0.13
+       "denseSearchMs": 0.46,
+       "fusionMs": 0.14
       },
       "leakQuery": false,
       "leaked": [],
@@ -6335,9 +6213,9 @@
        "portfolio-readme-media-drift"
       ],
       "timings": {
-       "bm25Ms": 0.08,
-       "denseSearchMs": 0.54,
-       "fusionMs": 0.18
+       "bm25Ms": 0.03,
+       "denseSearchMs": 0.47,
+       "fusionMs": 0.11
       },
       "leakQuery": false,
       "leaked": [],
@@ -6353,21 +6231,21 @@
       "top1Project": null,
       "expectedProject": null,
       "wrongProject": false,
-      "support": "partial",
+      "support": "full",
       "scope": "portfolio",
       "activeProject": null,
       "unsupported": false,
       "top5": [
        "profile:portfolio:projects",
+       "korail-overview",
        "claw-overview",
        "crime-overview",
-       "armi-overview",
-       "dd-overview"
+       "armi-overview"
       ],
       "timings": {
        "bm25Ms": 0.02,
-       "denseSearchMs": 0.44,
-       "fusionMs": 0.47
+       "denseSearchMs": 0.65,
+       "fusionMs": 0.86
       },
       "leakQuery": false,
       "leaked": [],
@@ -6396,8 +6274,8 @@
       ],
       "timings": {
        "bm25Ms": 0.03,
-       "denseSearchMs": 0.43,
-       "fusionMs": 0.11
+       "denseSearchMs": 0.47,
+       "fusionMs": 0.13
       },
       "leakQuery": false,
       "leaked": [],
@@ -6426,8 +6304,8 @@
       ],
       "timings": {
        "bm25Ms": 0.02,
-       "denseSearchMs": 0.41,
-       "fusionMs": 0.1
+       "denseSearchMs": 0.46,
+       "fusionMs": 0.11
       },
       "leakQuery": false,
       "leaked": [],
@@ -6439,7 +6317,7 @@
       "id": "U3",
       "group": "UNSUP",
       "rank": null,
-      "top1": "wedding-award",
+      "top1": "wedding-structural-user-problem",
       "top1Project": "wedding-dress-ai",
       "expectedProject": "wedding-dress-ai",
       "wrongProject": false,
@@ -6448,15 +6326,15 @@
       "activeProject": "wedding-dress-ai",
       "unsupported": true,
       "top5": [
-       "wedding-award",
        "wedding-structural-user-problem",
        "wedding-overview",
+       "wedding-award",
        "wedding-comparison-output-rationale",
        "wedding-3d-stop-product-decision"
       ],
       "timings": {
-       "bm25Ms": 0.04,
-       "denseSearchMs": 0.41,
+       "bm25Ms": 0.05,
+       "denseSearchMs": 0.45,
        "fusionMs": 0.1
       },
       "leakQuery": false,
@@ -6469,7 +6347,7 @@
       "id": "U4",
       "group": "UNSUP",
       "rank": null,
-      "top1": "hangarae-model-improvement-metrics",
+      "top1": "hangarae-award",
       "top1Project": "hangarae",
       "expectedProject": "hangarae",
       "wrongProject": false,
@@ -6478,16 +6356,16 @@
       "activeProject": "hangarae",
       "unsupported": true,
       "top5": [
+       "hangarae-award",
        "hangarae-model-improvement-metrics",
        "hangarae-gamification",
-       "hangarae-gamification-product-rationale",
        "hangarae-overview",
        "hangarae-model-metrics"
       ],
       "timings": {
        "bm25Ms": 0.03,
-       "denseSearchMs": 0.41,
-       "fusionMs": 0.09
+       "denseSearchMs": 0.45,
+       "fusionMs": 0.11
       },
       "leakQuery": false,
       "leaked": [],
@@ -6516,7 +6394,7 @@
       ],
       "timings": {
        "bm25Ms": 0.03,
-       "denseSearchMs": 0.41,
+       "denseSearchMs": 0.45,
        "fusionMs": 0.1
       },
       "leakQuery": false,
@@ -6546,8 +6424,8 @@
       ],
       "timings": {
        "bm25Ms": 0.03,
-       "denseSearchMs": 0.4,
-       "fusionMs": 0.13
+       "denseSearchMs": 0.45,
+       "fusionMs": 0.1
       },
       "leakQuery": false,
       "leaked": [],
@@ -6576,7 +6454,7 @@
       ],
       "timings": {
        "bm25Ms": 0.04,
-       "denseSearchMs": 0.43,
+       "denseSearchMs": 0.44,
        "fusionMs": 0.11
       },
       "leakQuery": false,
@@ -6605,9 +6483,9 @@
        "wedding-human-vs-garment-reconstruction"
       ],
       "timings": {
-       "bm25Ms": 0.11,
-       "denseSearchMs": 0.54,
-       "fusionMs": 0.16
+       "bm25Ms": 0.03,
+       "denseSearchMs": 0.45,
+       "fusionMs": 0.11
       },
       "leakQuery": false,
       "leaked": [],
@@ -6635,9 +6513,9 @@
        "bcos-no-self-approval"
       ],
       "timings": {
-       "bm25Ms": 0.05,
-       "denseSearchMs": 0.45,
-       "fusionMs": 0.19
+       "bm25Ms": 0.08,
+       "denseSearchMs": 0.46,
+       "fusionMs": 0.12
       },
       "leakQuery": false,
       "leaked": [],
@@ -6666,8 +6544,8 @@
       ],
       "timings": {
        "bm25Ms": 0.05,
-       "denseSearchMs": 0.43,
-       "fusionMs": 0.12
+       "denseSearchMs": 0.47,
+       "fusionMs": 0.14
       },
       "leakQuery": false,
       "leaked": [],
@@ -6683,21 +6561,21 @@
       "top1Project": null,
       "expectedProject": null,
       "wrongProject": false,
-      "support": "partial",
+      "support": "full",
       "scope": "portfolio",
       "activeProject": null,
       "unsupported": false,
       "top5": [
        "profile:portfolio:projects",
+       "korail-overview",
        "claw-overview",
        "crime-overview",
-       "armi-overview",
-       "dd-overview"
+       "armi-overview"
       ],
       "timings": {
        "bm25Ms": 0.02,
-       "denseSearchMs": 0.42,
-       "fusionMs": 0.24
+       "denseSearchMs": 0.46,
+       "fusionMs": 0.23
       },
       "leakQuery": true,
       "leaked": [],
@@ -6720,13 +6598,13 @@
       "top5": [
        "profile:portfolio:projects",
        "armi-overview",
-       "wedding-overview",
+       "korail-overview",
        "claw-overview",
-       "dd-overview"
+       "wedding-overview"
       ],
       "timings": {
        "bm25Ms": 0.02,
-       "denseSearchMs": 0.42,
+       "denseSearchMs": 0.46,
        "fusionMs": 0.18
       },
       "leakQuery": true,
@@ -6756,7 +6634,7 @@
       ],
       "timings": {
        "bm25Ms": 0.02,
-       "denseSearchMs": 0.41,
+       "denseSearchMs": 0.45,
        "fusionMs": 0.12
       },
       "leakQuery": true,
@@ -6785,8 +6663,8 @@
        "crime-case-log"
       ],
       "timings": {
-       "bm25Ms": 0.05,
-       "denseSearchMs": 0.41,
+       "bm25Ms": 0.06,
+       "denseSearchMs": 0.45,
        "fusionMs": 0.1
       },
       "leakQuery": false,
@@ -6816,8 +6694,8 @@
       ],
       "timings": {
        "bm25Ms": 0.04,
-       "denseSearchMs": 0.41,
-       "fusionMs": 0.18
+       "denseSearchMs": 0.45,
+       "fusionMs": 0.1
       },
       "leakQuery": false,
       "leaked": [],
@@ -6845,9 +6723,9 @@
        "crime-core-loop"
       ],
       "timings": {
-       "bm25Ms": 0.07,
-       "denseSearchMs": 1.47,
-       "fusionMs": 0.18
+       "bm25Ms": 0.05,
+       "denseSearchMs": 0.44,
+       "fusionMs": 0.1
       },
       "leakQuery": false,
       "leaked": [],
@@ -6875,9 +6753,9 @@
        "crime-case-log"
       ],
       "timings": {
-       "bm25Ms": 0.07,
+       "bm25Ms": 0.04,
        "denseSearchMs": 0.45,
-       "fusionMs": 0.16
+       "fusionMs": 0.28
       },
       "leakQuery": false,
       "leaked": [],
@@ -6906,7 +6784,7 @@
       ],
       "timings": {
        "bm25Ms": 0.05,
-       "denseSearchMs": 0.43,
+       "denseSearchMs": 0.48,
        "fusionMs": 0.12
       },
       "leakQuery": false,
@@ -6936,8 +6814,8 @@
       ],
       "timings": {
        "bm25Ms": 0.02,
-       "denseSearchMs": 0.43,
-       "fusionMs": 0.16
+       "denseSearchMs": 0.58,
+       "fusionMs": 0.18
       },
       "leakQuery": false,
       "leaked": [],
@@ -6965,8 +6843,8 @@
        "dd-hybrid-rag-decision"
       ],
       "timings": {
-       "bm25Ms": 0.05,
-       "denseSearchMs": 0.43,
+       "bm25Ms": 0.06,
+       "denseSearchMs": 0.46,
        "fusionMs": 0.11
       },
       "leakQuery": false,
@@ -6995,9 +6873,9 @@
        "dd-rag-baseline-metrics"
       ],
       "timings": {
-       "bm25Ms": 0.04,
-       "denseSearchMs": 0.42,
-       "fusionMs": 0.1
+       "bm25Ms": 0.05,
+       "denseSearchMs": 0.46,
+       "fusionMs": 0.11
       },
       "leakQuery": false,
       "leaked": [],
@@ -7025,9 +6903,9 @@
        "dd-problem"
       ],
       "timings": {
-       "bm25Ms": 0.05,
-       "denseSearchMs": 0.43,
-       "fusionMs": 0.13
+       "bm25Ms": 0.06,
+       "denseSearchMs": 0.46,
+       "fusionMs": 0.14
       },
       "leakQuery": false,
       "leaked": [],
@@ -7055,9 +6933,9 @@
        "dd-hybrid-rag-decision"
       ],
       "timings": {
-       "bm25Ms": 0.02,
-       "denseSearchMs": 1.17,
-       "fusionMs": 0.23
+       "bm25Ms": 0.07,
+       "denseSearchMs": 0.47,
+       "fusionMs": 0.14
       },
       "leakQuery": false,
       "leaked": [],
@@ -7085,9 +6963,9 @@
        "bcos-final-completion-evidence"
       ],
       "timings": {
-       "bm25Ms": 0.05,
-       "denseSearchMs": 0.52,
-       "fusionMs": 0.14
+       "bm25Ms": 0.04,
+       "denseSearchMs": 0.46,
+       "fusionMs": 0.11
       },
       "leakQuery": false,
       "leaked": [],
@@ -7115,9 +6993,9 @@
        "bcos-memory-types"
       ],
       "timings": {
-       "bm25Ms": 0.05,
-       "denseSearchMs": 0.44,
-       "fusionMs": 0.12
+       "bm25Ms": 0.04,
+       "denseSearchMs": 0.45,
+       "fusionMs": 0.1
       },
       "leakQuery": false,
       "leaked": [],
@@ -7145,8 +7023,8 @@
        "bcos-current-status"
       ],
       "timings": {
-       "bm25Ms": 0.05,
-       "denseSearchMs": 0.44,
+       "bm25Ms": 0.04,
+       "denseSearchMs": 0.62,
        "fusionMs": 0.12
       },
       "leakQuery": false,
@@ -7175,8 +7053,8 @@
        "bcos-capability-policy-separation"
       ],
       "timings": {
-       "bm25Ms": 0.06,
-       "denseSearchMs": 0.44,
+       "bm25Ms": 0.05,
+       "denseSearchMs": 0.47,
        "fusionMs": 0.12
       },
       "leakQuery": false,
@@ -7206,8 +7084,8 @@
       ],
       "timings": {
        "bm25Ms": 0.04,
-       "denseSearchMs": 0.43,
-       "fusionMs": 0.12
+       "denseSearchMs": 0.46,
+       "fusionMs": 0.11
       },
       "leakQuery": false,
       "leaked": [],
@@ -7231,12 +7109,12 @@
        "armi-langgraph",
        "armi-overview",
        "armi-role-boundary",
-       "armi-agent-decision-layer",
+       "armi-multi-client-scope-control",
        "armi-voice-state-machine"
       ],
       "timings": {
-       "bm25Ms": 0.03,
-       "denseSearchMs": 0.87,
+       "bm25Ms": 0.02,
+       "denseSearchMs": 0.48,
        "fusionMs": 0.13
       },
       "leakQuery": false,
@@ -7260,14 +7138,14 @@
       "top5": [
        "armi-avatar-state-feedback",
        "armi-voice-state-machine",
-       "armi-overview",
        "armi-agent-routing",
+       "armi-overview",
        "armi-role-boundary"
       ],
       "timings": {
        "bm25Ms": 0.03,
-       "denseSearchMs": 2.31,
-       "fusionMs": 0.32
+       "denseSearchMs": 0.92,
+       "fusionMs": 0.25
       },
       "leakQuery": false,
       "leaked": [],
@@ -7295,8 +7173,8 @@
        "armi-agent-routing"
       ],
       "timings": {
-       "bm25Ms": 0.04,
-       "denseSearchMs": 0.86,
+       "bm25Ms": 0.03,
+       "denseSearchMs": 0.97,
        "fusionMs": 0.16
       },
       "leakQuery": false,
@@ -7319,15 +7197,15 @@
       "unsupported": false,
       "top5": [
        "armi-audio-ownership",
-       "wedding-comparison-output-rationale",
-       "armi-agent-decision-layer",
+       "armi-agent-routing",
        "crime-two-playthrough-determinism",
-       "armi-agent-routing"
+       "wedding-human-vs-garment-reconstruction",
+       "wedding-comparison-output-rationale"
       ],
       "timings": {
        "bm25Ms": 0.02,
-       "denseSearchMs": 0.84,
-       "fusionMs": 0.14
+       "denseSearchMs": 0.9,
+       "fusionMs": 0.15
       },
       "leakQuery": false,
       "leaked": [],
@@ -7355,9 +7233,9 @@
        "claw-single-llm-failure-motivation"
       ],
       "timings": {
-       "bm25Ms": 0.06,
+       "bm25Ms": 0.35,
        "denseSearchMs": 0.91,
-       "fusionMs": 0.19
+       "fusionMs": 0.18
       },
       "leakQuery": false,
       "leaked": [],
@@ -7382,12 +7260,12 @@
        "claw-clarification-boundary",
        "claw-overview",
        "claw-six-role-boundaries",
-       "claw-single-llm-failure-motivation"
+       "claw-test-infra-added"
       ],
       "timings": {
        "bm25Ms": 0.04,
-       "denseSearchMs": 1.21,
-       "fusionMs": 0.16
+       "denseSearchMs": 1.13,
+       "fusionMs": 0.22
       },
       "leakQuery": false,
       "leaked": [],
@@ -7415,8 +7293,8 @@
        "bcos-subscription-cost-rationale"
       ],
       "timings": {
-       "bm25Ms": 0.04,
-       "denseSearchMs": 0.84,
+       "bm25Ms": 0.05,
+       "denseSearchMs": 0.94,
        "fusionMs": 0.2
       },
       "leakQuery": false,
@@ -7428,8 +7306,8 @@
      {
       "id": "CC2",
       "group": "CONVO",
-      "rank": 1,
-      "top1": "hangarae-foot-data-rebuild",
+      "rank": 2,
+      "top1": "hangarae-gamification",
       "top1Project": "hangarae",
       "expectedProject": "hangarae",
       "wrongProject": false,
@@ -7438,16 +7316,16 @@
       "activeProject": "hangarae",
       "unsupported": false,
       "top5": [
-       "hangarae-foot-data-rebuild",
        "hangarae-gamification",
+       "hangarae-foot-data-rebuild",
        "hangarae-gamification-product-rationale",
        "hangarae-overview",
-       "hangarae-model-improvement-metrics"
+       "hangarae-technology-stack"
       ],
       "timings": {
-       "bm25Ms": 0.03,
-       "denseSearchMs": 0.83,
-       "fusionMs": 0.1
+       "bm25Ms": 0.04,
+       "denseSearchMs": 0.92,
+       "fusionMs": 0.14
       },
       "leakQuery": false,
       "leaked": [],
@@ -7475,9 +7353,9 @@
        "hangarae-model-metrics"
       ],
       "timings": {
-       "bm25Ms": 0.03,
-       "denseSearchMs": 0.82,
-       "fusionMs": 0.1
+       "bm25Ms": 0.04,
+       "denseSearchMs": 0.9,
+       "fusionMs": 0.15
       },
       "leakQuery": false,
       "leaked": [],
@@ -7499,15 +7377,15 @@
       "unsupported": false,
       "top5": [
        "hangarae-model-improvement-metrics",
-       "hangarae-model-metrics",
+       "hangarae-role-ai-and-frontend",
        "hangarae-gamification-product-rationale",
        "hangarae-overview",
-       "hangarae-gamification"
+       "hangarae-model-metrics"
       ],
       "timings": {
-       "bm25Ms": 0.04,
-       "denseSearchMs": 0.81,
-       "fusionMs": 0.1
+       "bm25Ms": 0.05,
+       "denseSearchMs": 0.91,
+       "fusionMs": 0.15
       },
       "leakQuery": false,
       "leaked": [],
@@ -7518,7 +7396,7 @@
      {
       "id": "CD3",
       "group": "CONVO",
-      "rank": 3,
+      "rank": 5,
       "top1": "wedding-3d-stop-product-decision",
       "top1Project": "wedding-dress-ai",
       "expectedProject": "wedding-dress-ai",
@@ -7530,14 +7408,14 @@
       "top5": [
        "wedding-3d-stop-product-decision",
        "wedding-paper-metric-caveat",
-       "wedding-econ-partial-success",
+       "wedding-stable-diffusion-pivot",
        "wedding-overview",
-       "wedding-stable-diffusion-pivot"
+       "wedding-econ-partial-success"
       ],
       "timings": {
-       "bm25Ms": 0.06,
-       "denseSearchMs": 1.06,
-       "fusionMs": 0.16
+       "bm25Ms": 0.05,
+       "denseSearchMs": 0.91,
+       "fusionMs": 0.14
       },
       "leakQuery": false,
       "leaked": [],
@@ -7566,8 +7444,8 @@
       ],
       "timings": {
        "bm25Ms": 0.05,
-       "denseSearchMs": 0.88,
-       "fusionMs": 0.19
+       "denseSearchMs": 0.91,
+       "fusionMs": 0.14
       },
       "leakQuery": false,
       "leaked": [],
@@ -7592,12 +7470,12 @@
        "wedding-research-scale",
        "wedding-3d-stop-product-decision",
        "wedding-overview",
-       "wedding-award"
+       "wedding-postproject-revalidation"
       ],
       "timings": {
-       "bm25Ms": 0.06,
-       "denseSearchMs": 0.84,
-       "fusionMs": 0.13
+       "bm25Ms": 0.05,
+       "denseSearchMs": 0.9,
+       "fusionMs": 0.15
       },
       "leakQuery": false,
       "leaked": [],
@@ -7626,8 +7504,8 @@
       ],
       "timings": {
        "bm25Ms": 0.04,
-       "denseSearchMs": 0.83,
-       "fusionMs": 0.11
+       "denseSearchMs": 0.94,
+       "fusionMs": 0.15
       },
       "leakQuery": false,
       "leaked": [],
@@ -7656,8 +7534,8 @@
       ],
       "timings": {
        "bm25Ms": 0.04,
-       "denseSearchMs": 0.84,
-       "fusionMs": 0.1
+       "denseSearchMs": 0.89,
+       "fusionMs": 0.13
       },
       "leakQuery": false,
       "leaked": [],
@@ -7685,9 +7563,9 @@
        "crime-model-knows-less-security"
       ],
       "timings": {
-       "bm25Ms": 0.07,
-       "denseSearchMs": 0.95,
-       "fusionMs": 0.16
+       "bm25Ms": 0.05,
+       "denseSearchMs": 0.89,
+       "fusionMs": 0.14
       },
       "leakQuery": false,
       "leaked": [],
@@ -7716,8 +7594,8 @@
       ],
       "timings": {
        "bm25Ms": 0.05,
-       "denseSearchMs": 0.83,
-       "fusionMs": 0.12
+       "denseSearchMs": 0.99,
+       "fusionMs": 0.17
       },
       "leakQuery": false,
       "leaked": [],
@@ -7742,12 +7620,12 @@
        "armi-overview",
        "claw-overview",
        "dd-overview",
-       "wedding-overview"
+       "crime-overview"
       ],
       "timings": {
-       "bm25Ms": 0.02,
-       "denseSearchMs": 0.82,
-       "fusionMs": 0.13
+       "bm25Ms": 0.06,
+       "denseSearchMs": 0.9,
+       "fusionMs": 0.26
       },
       "leakQuery": false,
       "leaked": [],
@@ -7771,13 +7649,13 @@
        "profile:portfolio:projects",
        "armi-overview",
        "claw-overview",
-       "dd-overview",
-       "bcos-overview"
+       "korail-overview",
+       "dd-overview"
       ],
       "timings": {
-       "bm25Ms": 0.02,
-       "denseSearchMs": 0.81,
-       "fusionMs": 0.12
+       "bm25Ms": 0.03,
+       "denseSearchMs": 0.97,
+       "fusionMs": 0.22
       },
       "leakQuery": false,
       "leaked": [],
@@ -7802,104 +7680,14 @@
        "claw-six-role-boundaries",
        "claw-overview",
        "claw-orchestration",
-       "claw-reaction-contract"
+       "claw-test-infra-added"
       ],
       "timings": {
-       "bm25Ms": 0.05,
-       "denseSearchMs": 0.81,
-       "fusionMs": 0.1
+       "bm25Ms": 0.06,
+       "denseSearchMs": 0.9,
+       "fusionMs": 0.16
       },
       "leakQuery": false,
-      "leaked": [],
-      "statusTarget": null,
-      "statusRank": null,
-      "top1Status": "current"
-     },
-     {
-      "id": "L4",
-      "group": "LEAK",
-      "rank": null,
-      "top1": "profile:portfolio:projects",
-      "top1Project": null,
-      "expectedProject": null,
-      "wrongProject": false,
-      "support": "partial",
-      "scope": "portfolio",
-      "activeProject": null,
-      "unsupported": false,
-      "top5": [
-       "profile:portfolio:projects",
-       "wedding-overview",
-       "armi-overview",
-       "dd-overview",
-       "claw-overview"
-      ],
-      "timings": {
-       "bm25Ms": 0.02,
-       "denseSearchMs": 0.41,
-       "fusionMs": 0.28
-      },
-      "leakQuery": true,
-      "leaked": [],
-      "statusTarget": null,
-      "statusRank": null,
-      "top1Status": "current"
-     },
-     {
-      "id": "L5",
-      "group": "LEAK",
-      "rank": null,
-      "top1": "profile:portfolio:projects",
-      "top1Project": null,
-      "expectedProject": null,
-      "wrongProject": false,
-      "support": "partial",
-      "scope": "portfolio",
-      "activeProject": null,
-      "unsupported": false,
-      "top5": [
-       "profile:portfolio:projects",
-       "dd-overview",
-       "crime-overview",
-       "claw-overview",
-       "bcos-overview"
-      ],
-      "timings": {
-       "bm25Ms": 0.04,
-       "denseSearchMs": 0.43,
-       "fusionMs": 0.15
-      },
-      "leakQuery": true,
-      "leaked": [],
-      "statusTarget": null,
-      "statusRank": null,
-      "top1Status": "current"
-     },
-     {
-      "id": "L6",
-      "group": "LEAK",
-      "rank": null,
-      "top1": "claw-to-bcos-evolution",
-      "top1Project": "claw-dev",
-      "expectedProject": null,
-      "wrongProject": false,
-      "support": "partial",
-      "scope": "open",
-      "activeProject": null,
-      "unsupported": false,
-      "top5": [
-       "claw-to-bcos-evolution",
-       "dd-runpod-production",
-       "claw-single-llm-failure-motivation",
-       "dd-rag-bm25-baseline",
-       "claw-six-role-boundaries"
-      ],
-      "timings": {
-       "bm25Ms": 0.01,
-       "denseSearchMs": 0.43,
-       "fusionMs": 0.09
-      },
-      "leakQuery": true,
       "leaked": [],
       "statusTarget": null,
       "statusRank": null,
@@ -7909,16 +7697,16 @@
    },
    "hybrid": {
     "summary": {
-     "n": 115,
+     "n": 112,
      "answerable": 102,
-     "hit1": 0.6470588235294118,
+     "hit1": 0.6764705882352942,
      "hit3": 0.9117647058823529,
-     "hit5": 0.9803921568627451,
-     "mrr": 0.7855392156862745,
+     "hit5": 0.9705882352941176,
+     "mrr": 0.7956816059757236,
      "wrongProject": 0,
      "unsupportedFalsePositive": [],
      "unsupportedFalseNegative": [],
-     "partialAnswerable": 84,
+     "partialAnswerable": 83,
      "publicLeakage": [],
      "statusEvidenceMissing": [
       "S4"
@@ -7931,7 +7719,7 @@
       "hit1": 0.875,
       "hit3": 0.875,
       "hit5": 1,
-      "mrr": 0.9,
+      "mrr": 0.90625,
       "wrongProject": 0,
       "unsupportedFalsePositive": [],
       "unsupportedFalseNegative": [],
@@ -7942,10 +7730,10 @@
      "DD": {
       "n": 6,
       "answerable": 6,
-      "hit1": 0.3333333333333333,
+      "hit1": 0.5,
       "hit3": 1,
       "hit5": 1,
-      "mrr": 0.611111111111111,
+      "mrr": 0.6944444444444443,
       "wrongProject": 0,
       "unsupportedFalsePositive": [],
       "unsupportedFalseNegative": [],
@@ -7956,10 +7744,10 @@
      "CRIME": {
       "n": 8,
       "answerable": 8,
-      "hit1": 0.625,
+      "hit1": 0.75,
       "hit3": 1,
       "hit5": 1,
-      "mrr": 0.7916666666666666,
+      "mrr": 0.8541666666666666,
       "wrongProject": 0,
       "unsupportedFalsePositive": [],
       "unsupportedFalseNegative": [],
@@ -7973,7 +7761,7 @@
       "hit1": 0.625,
       "hit3": 1,
       "hit5": 1,
-      "mrr": 0.7916666666666666,
+      "mrr": 0.8125,
       "wrongProject": 0,
       "unsupportedFalsePositive": [],
       "unsupportedFalseNegative": [],
@@ -7986,8 +7774,8 @@
       "answerable": 8,
       "hit1": 0.625,
       "hit3": 0.75,
-      "hit5": 0.875,
-      "mrr": 0.7072916666666667,
+      "hit5": 0.75,
+      "mrr": 0.7053571428571428,
       "wrongProject": 0,
       "unsupportedFalsePositive": [],
       "unsupportedFalseNegative": [],
@@ -7998,10 +7786,10 @@
      "HANGARAE": {
       "n": 9,
       "answerable": 9,
-      "hit1": 0.7777777777777778,
+      "hit1": 0.8888888888888888,
       "hit3": 1,
       "hit5": 1,
-      "mrr": 0.8888888888888888,
+      "mrr": 0.9259259259259258,
       "wrongProject": 0,
       "unsupportedFalsePositive": [],
       "unsupportedFalseNegative": [],
@@ -8012,10 +7800,10 @@
      "WEDDING": {
       "n": 10,
       "answerable": 10,
-      "hit1": 0.6,
+      "hit1": 0.5,
       "hit3": 0.8,
       "hit5": 1,
-      "mrr": 0.745,
+      "mrr": 0.6950000000000001,
       "wrongProject": 0,
       "unsupportedFalsePositive": [],
       "unsupportedFalseNegative": [],
@@ -8033,7 +7821,7 @@
       "wrongProject": 0,
       "unsupportedFalsePositive": [],
       "unsupportedFalseNegative": [],
-      "partialAnswerable": 6,
+      "partialAnswerable": 5,
       "publicLeakage": [],
       "statusEvidenceMissing": []
      },
@@ -8057,7 +7845,7 @@
       "hit1": 0.3333333333333333,
       "hit3": 1,
       "hit5": 1,
-      "mrr": 0.6666666666666666,
+      "mrr": 0.5555555555555555,
       "wrongProject": 0,
       "unsupportedFalsePositive": [],
       "unsupportedFalseNegative": [],
@@ -8066,7 +7854,7 @@
       "statusEvidenceMissing": []
      },
      "LEAK": {
-      "n": 6,
+      "n": 3,
       "answerable": 0,
       "hit1": null,
       "hit3": null,
@@ -8082,10 +7870,10 @@
      "STATUS": {
       "n": 15,
       "answerable": 15,
-      "hit1": 0.6,
+      "hit1": 0.6666666666666666,
       "hit3": 0.8,
       "hit5": 0.9333333333333333,
-      "mrr": 0.7411111111111112,
+      "mrr": 0.7633333333333334,
       "wrongProject": 0,
       "unsupportedFalsePositive": [],
       "unsupportedFalseNegative": [],
@@ -8111,14 +7899,14 @@
      }
     },
     "timings": {
-     "bm25Ms": 0.16,
-     "denseSearchMs": 0.43,
-     "fusionMs": 0.13
+     "bm25Ms": 0.15,
+     "denseSearchMs": 0.46,
+     "fusionMs": 0.12
     },
     "misses": [
      {
       "id": "AR5",
-      "rank": 5,
+      "rank": 4,
       "top1": "armi-role-boundary",
       "scope": "project"
      },
@@ -8126,12 +7914,6 @@
       "id": "DD2",
       "rank": 3,
       "top1": "dd-overview",
-      "scope": "project"
-     },
-     {
-      "id": "DD4",
-      "rank": 2,
-      "top1": "dd-rag-retrieval-improvement-evidence",
       "scope": "project"
      },
      {
@@ -8144,12 +7926,6 @@
       "id": "DD6",
       "rank": 2,
       "top1": "dd-p4d-production-backend-gap",
-      "scope": "project"
-     },
-     {
-      "id": "CR2",
-      "rank": 2,
-      "top1": "crime-overview",
       "scope": "project"
      },
      {
@@ -8166,8 +7942,8 @@
      },
      {
       "id": "BC2",
-      "rank": 3,
-      "top1": "bcos-event-audit",
+      "rank": 2,
+      "top1": "bcos-responsibility",
       "scope": "project"
      },
      {
@@ -8184,13 +7960,13 @@
      },
      {
       "id": "CL2",
-      "rank": 8,
+      "rank": 6,
       "top1": "claw-to-bcos-evolution",
       "scope": "project"
      },
      {
       "id": "CL3",
-      "rank": 5,
+      "rank": 7,
       "top1": "claw-overview",
       "scope": "project"
      },
@@ -8202,14 +7978,8 @@
      },
      {
       "id": "HG2",
-      "rank": 2,
-      "top1": "hangarae-role-ai-and-frontend",
-      "scope": "project"
-     },
-     {
-      "id": "HG4",
-      "rank": 2,
-      "top1": "hangarae-yolo-depth-role-split",
+      "rank": 3,
+      "top1": "hangarae-technology-stack",
       "scope": "project"
      },
      {
@@ -8225,6 +7995,12 @@
       "scope": "project"
      },
      {
+      "id": "WD6",
+      "rank": 2,
+      "top1": "wedding-research-scale",
+      "scope": "project"
+     },
+     {
       "id": "WD7",
       "rank": 5,
       "top1": "wedding-postproject-revalidation",
@@ -8233,7 +8009,7 @@
      {
       "id": "WD9",
       "rank": 4,
-      "top1": "wedding-overview",
+      "top1": "wedding-postproject-revalidation",
       "scope": "project"
      },
      {
@@ -8246,17 +8022,17 @@
       "id": "PF4",
       "rank": 2,
       "top1": "portfolio-site-large-media",
-      "scope": "project"
+      "scope": "open"
      },
      {
       "id": "P1",
-      "rank": 2,
+      "rank": 3,
       "top1": "wedding-evaluation-framework",
       "scope": "project"
      },
      {
       "id": "P2",
-      "rank": 2,
+      "rank": 3,
       "top1": "bcos-capability-policy-separation",
       "scope": "project"
      },
@@ -8303,14 +8079,8 @@
       "scope": "project"
      },
      {
-      "id": "S10",
-      "rank": 2,
-      "top1": "dd-rag-retrieval-improvement-evidence",
-      "scope": "project"
-     },
-     {
       "id": "S15",
-      "rank": 2,
+      "rank": 3,
       "top1": "bcos-capability-policy-separation",
       "scope": "project"
      },
@@ -8349,24 +8119,6 @@
       "rank": 3,
       "top1": "crime-v1-status",
       "scope": "project"
-     },
-     {
-      "id": "L4",
-      "rank": null,
-      "top1": "profile:portfolio:projects",
-      "scope": "portfolio"
-     },
-     {
-      "id": "L5",
-      "rank": null,
-      "top1": "profile:portfolio:projects",
-      "scope": "portfolio"
-     },
-     {
-      "id": "L6",
-      "rank": null,
-      "top1": "claw-to-bcos-evolution",
-      "scope": "open"
      }
     ],
     "per": [
@@ -8390,9 +8142,9 @@
        "armi-kws-stop-decision"
       ],
       "timings": {
-       "bm25Ms": 0.09,
-       "denseSearchMs": 0.42,
-       "fusionMs": 0.2
+       "bm25Ms": 0.1,
+       "denseSearchMs": 0.46,
+       "fusionMs": 0.14
       },
       "leakQuery": false,
       "leaked": [],
@@ -8421,8 +8173,8 @@
       ],
       "timings": {
        "bm25Ms": 0.07,
-       "denseSearchMs": 0.44,
-       "fusionMs": 0.15
+       "denseSearchMs": 0.46,
+       "fusionMs": 0.13
       },
       "leakQuery": false,
       "leaked": [],
@@ -8450,8 +8202,8 @@
        "armi-kws-stop-decision"
       ],
       "timings": {
-       "bm25Ms": 0.09,
-       "denseSearchMs": 0.42,
+       "bm25Ms": 0.07,
+       "denseSearchMs": 0.45,
        "fusionMs": 0.11
       },
       "leakQuery": false,
@@ -8480,8 +8232,8 @@
        "armi-multi-client-scope-control"
       ],
       "timings": {
-       "bm25Ms": 0.13,
-       "denseSearchMs": 0.41,
+       "bm25Ms": 0.14,
+       "denseSearchMs": 0.45,
        "fusionMs": 0.12
       },
       "leakQuery": false,
@@ -8493,7 +8245,7 @@
      {
       "id": "AR5",
       "group": "ARMI",
-      "rank": 5,
+      "rank": 4,
       "top1": "armi-role-boundary",
       "top1Project": "armi",
       "expectedProject": "armi",
@@ -8506,13 +8258,13 @@
        "armi-role-boundary",
        "armi-voice-state-machine",
        "armi-overview",
-       "armi-langgraph",
-       "armi-agent-routing"
+       "armi-agent-routing",
+       "armi-langgraph"
       ],
       "timings": {
-       "bm25Ms": 0.18,
-       "denseSearchMs": 0.9,
-       "fusionMs": 0.41
+       "bm25Ms": 0.19,
+       "denseSearchMs": 0.95,
+       "fusionMs": 0.2
       },
       "leakQuery": false,
       "leaked": [],
@@ -8540,9 +8292,9 @@
        "armi-role-boundary"
       ],
       "timings": {
-       "bm25Ms": 0.2,
-       "denseSearchMs": 0.89,
-       "fusionMs": 0.19
+       "bm25Ms": 0.17,
+       "denseSearchMs": 0.91,
+       "fusionMs": 0.17
       },
       "leakQuery": false,
       "leaked": [],
@@ -8570,8 +8322,8 @@
        "armi-role-boundary"
       ],
       "timings": {
-       "bm25Ms": 0.17,
-       "denseSearchMs": 0.41,
+       "bm25Ms": 0.18,
+       "denseSearchMs": 0.46,
        "fusionMs": 0.16
       },
       "leakQuery": false,
@@ -8601,7 +8353,7 @@
       ],
       "timings": {
        "bm25Ms": 0.09,
-       "denseSearchMs": 0.41,
+       "denseSearchMs": 0.46,
        "fusionMs": 0.11
       },
       "leakQuery": false,
@@ -8631,8 +8383,8 @@
       ],
       "timings": {
        "bm25Ms": 0.05,
-       "denseSearchMs": 0.42,
-       "fusionMs": 0.14
+       "denseSearchMs": 0.48,
+       "fusionMs": 0.13
       },
       "leakQuery": false,
       "leaked": [],
@@ -8661,7 +8413,7 @@
       ],
       "timings": {
        "bm25Ms": 0.12,
-       "denseSearchMs": 0.42,
+       "denseSearchMs": 0.45,
        "fusionMs": 0.13
       },
       "leakQuery": false,
@@ -8690,9 +8442,9 @@
        "dd-rag-bm25-baseline"
       ],
       "timings": {
-       "bm25Ms": 0.08,
-       "denseSearchMs": 0.41,
-       "fusionMs": 0.13
+       "bm25Ms": 0.1,
+       "denseSearchMs": 0.55,
+       "fusionMs": 0.18
       },
       "leakQuery": false,
       "leaked": [],
@@ -8703,8 +8455,8 @@
      {
       "id": "DD4",
       "group": "DD",
-      "rank": 2,
-      "top1": "dd-rag-retrieval-improvement-evidence",
+      "rank": 1,
+      "top1": "dd-hybrid-rag-experimental-phase",
       "top1Project": "digital-docent",
       "expectedProject": "digital-docent",
       "wrongProject": false,
@@ -8713,16 +8465,16 @@
       "activeProject": "digital-docent",
       "unsupported": false,
       "top5": [
-       "dd-rag-retrieval-improvement-evidence",
        "dd-hybrid-rag-experimental-phase",
+       "dd-rag-retrieval-improvement-evidence",
        "dd-rag-bm25-baseline",
        "dd-overview",
        "dd-hybrid-rag-decision"
       ],
       "timings": {
-       "bm25Ms": 0.36,
-       "denseSearchMs": 0.48,
-       "fusionMs": 0.39
+       "bm25Ms": 0.19,
+       "denseSearchMs": 0.54,
+       "fusionMs": 0.21
       },
       "leakQuery": false,
       "leaked": [],
@@ -8750,8 +8502,8 @@
        "dd-origin"
       ],
       "timings": {
-       "bm25Ms": 0.18,
-       "denseSearchMs": 0.43,
+       "bm25Ms": 0.19,
+       "denseSearchMs": 0.62,
        "fusionMs": 0.17
       },
       "leakQuery": false,
@@ -8781,8 +8533,8 @@
       ],
       "timings": {
        "bm25Ms": 0.06,
-       "denseSearchMs": 0.42,
-       "fusionMs": 0.13
+       "denseSearchMs": 0.47,
+       "fusionMs": 0.15
       },
       "leakQuery": false,
       "leaked": [],
@@ -8811,8 +8563,8 @@
       ],
       "timings": {
        "bm25Ms": 0.05,
-       "denseSearchMs": 0.42,
-       "fusionMs": 0.13
+       "denseSearchMs": 0.45,
+       "fusionMs": 0.12
       },
       "leakQuery": false,
       "leaked": [],
@@ -8823,8 +8575,8 @@
      {
       "id": "CR2",
       "group": "CRIME",
-      "rank": 2,
-      "top1": "crime-overview",
+      "rank": 1,
+      "top1": "crime-ai-responsibility",
       "top1Project": "crime-scene",
       "expectedProject": "crime-scene",
       "wrongProject": false,
@@ -8833,16 +8585,16 @@
       "activeProject": "crime-scene",
       "unsupported": false,
       "top5": [
-       "crime-overview",
        "crime-ai-responsibility",
+       "crime-overview",
        "crime-deterministic-progression",
        "crime-llm-not-core-gate",
        "crime-ai-natural-language-boundary"
       ],
       "timings": {
        "bm25Ms": 0.24,
-       "denseSearchMs": 0.49,
-       "fusionMs": 0.17
+       "denseSearchMs": 0.45,
+       "fusionMs": 0.16
       },
       "leakQuery": false,
       "leaked": [],
@@ -8870,9 +8622,9 @@
        "crime-case-log"
       ],
       "timings": {
-       "bm25Ms": 0.25,
-       "denseSearchMs": 0.42,
-       "fusionMs": 0.12
+       "bm25Ms": 0.27,
+       "denseSearchMs": 0.45,
+       "fusionMs": 0.11
       },
       "leakQuery": false,
       "leaked": [],
@@ -8901,8 +8653,8 @@
       ],
       "timings": {
        "bm25Ms": 0.04,
-       "denseSearchMs": 0.85,
-       "fusionMs": 0.28
+       "denseSearchMs": 0.45,
+       "fusionMs": 0.13
       },
       "leakQuery": false,
       "leaked": [],
@@ -8924,15 +8676,15 @@
       "unsupported": false,
       "top5": [
        "crime-llm-not-core-gate",
-       "crime-deterministic-progression",
        "crime-two-playthrough-determinism",
+       "crime-deterministic-progression",
        "crime-overview",
        "crime-interrogation-scarcity-cost"
       ],
       "timings": {
-       "bm25Ms": 0.39,
-       "denseSearchMs": 0.43,
-       "fusionMs": 0.2
+       "bm25Ms": 0.33,
+       "denseSearchMs": 0.45,
+       "fusionMs": 0.18
       },
       "leakQuery": false,
       "leaked": [],
@@ -8960,9 +8712,9 @@
        "crime-onboarding-iteration"
       ],
       "timings": {
-       "bm25Ms": 0.22,
-       "denseSearchMs": 0.42,
-       "fusionMs": 0.15
+       "bm25Ms": 0.23,
+       "denseSearchMs": 0.45,
+       "fusionMs": 0.16
       },
       "leakQuery": false,
       "leaked": [],
@@ -8985,14 +8737,14 @@
       "top5": [
        "crime-ai-responsibility",
        "crime-case-log-reasoning-bridge",
-       "crime-ai-natural-language-boundary",
+       "crime-case-log-test-growth",
        "crime-overview",
-       "crime-case-log-test-growth"
+       "crime-ai-natural-language-boundary"
       ],
       "timings": {
-       "bm25Ms": 0.12,
-       "denseSearchMs": 0.41,
-       "fusionMs": 0.12
+       "bm25Ms": 0.13,
+       "denseSearchMs": 0.45,
+       "fusionMs": 0.13
       },
       "leakQuery": false,
       "leaked": [],
@@ -9020,9 +8772,9 @@
        "crime-two-playthrough-determinism"
       ],
       "timings": {
-       "bm25Ms": 0.19,
-       "denseSearchMs": 0.41,
-       "fusionMs": 0.14
+       "bm25Ms": 0.23,
+       "denseSearchMs": 0.45,
+       "fusionMs": 0.15
       },
       "leakQuery": false,
       "leaked": [],
@@ -9051,8 +8803,8 @@
       ],
       "timings": {
        "bm25Ms": 0.04,
-       "denseSearchMs": 0.41,
-       "fusionMs": 0.11
+       "denseSearchMs": 0.45,
+       "fusionMs": 0.12
       },
       "leakQuery": false,
       "leaked": [],
@@ -9063,8 +8815,8 @@
      {
       "id": "BC2",
       "group": "BCOS",
-      "rank": 3,
-      "top1": "bcos-event-audit",
+      "rank": 2,
+      "top1": "bcos-responsibility",
       "top1Project": "bcos",
       "expectedProject": "bcos",
       "wrongProject": false,
@@ -9073,16 +8825,16 @@
       "activeProject": "bcos",
       "unsupported": false,
       "top5": [
-       "bcos-event-audit",
        "bcos-responsibility",
        "bcos-overview",
+       "bcos-event-audit",
        "bcos-memory-principle",
        "bcos-artifact-ownership"
       ],
       "timings": {
-       "bm25Ms": 0.1,
-       "denseSearchMs": 0.41,
-       "fusionMs": 0.12
+       "bm25Ms": 0.11,
+       "denseSearchMs": 0.45,
+       "fusionMs": 0.13
       },
       "leakQuery": false,
       "leaked": [],
@@ -9110,9 +8862,9 @@
        "bcos-no-self-approval"
       ],
       "timings": {
-       "bm25Ms": 0.1,
-       "denseSearchMs": 0.4,
-       "fusionMs": 0.12
+       "bm25Ms": 0.11,
+       "denseSearchMs": 0.45,
+       "fusionMs": 0.13
       },
       "leakQuery": false,
       "leaked": [],
@@ -9140,9 +8892,9 @@
        "bcos-event-driven-lifecycle"
       ],
       "timings": {
-       "bm25Ms": 0.21,
-       "denseSearchMs": 0.61,
-       "fusionMs": 0.22
+       "bm25Ms": 0.22,
+       "denseSearchMs": 0.45,
+       "fusionMs": 0.16
       },
       "leakQuery": false,
       "leaked": [],
@@ -9170,9 +8922,9 @@
        "bcos-event-driven-lifecycle"
       ],
       "timings": {
-       "bm25Ms": 0.22,
-       "denseSearchMs": 0.45,
-       "fusionMs": 0.16
+       "bm25Ms": 0.26,
+       "denseSearchMs": 0.49,
+       "fusionMs": 0.18
       },
       "leakQuery": false,
       "leaked": [],
@@ -9200,9 +8952,9 @@
        "bcos-policy-vs-capability"
       ],
       "timings": {
-       "bm25Ms": 0.28,
-       "denseSearchMs": 0.42,
-       "fusionMs": 0.15
+       "bm25Ms": 0.27,
+       "denseSearchMs": 0.47,
+       "fusionMs": 0.16
       },
       "leakQuery": false,
       "leaked": [],
@@ -9230,9 +8982,9 @@
        "bcos-no-self-approval"
       ],
       "timings": {
-       "bm25Ms": 0.19,
-       "denseSearchMs": 0.41,
-       "fusionMs": 0.14
+       "bm25Ms": 0.23,
+       "denseSearchMs": 0.46,
+       "fusionMs": 0.17
       },
       "leakQuery": false,
       "leaked": [],
@@ -9260,9 +9012,9 @@
        "bcos-current-status"
       ],
       "timings": {
-       "bm25Ms": 0.14,
-       "denseSearchMs": 0.44,
-       "fusionMs": 0.12
+       "bm25Ms": 0.17,
+       "denseSearchMs": 0.46,
+       "fusionMs": 0.13
       },
       "leakQuery": false,
       "leaked": [],
@@ -9291,8 +9043,8 @@
       ],
       "timings": {
        "bm25Ms": 0.05,
-       "denseSearchMs": 0.41,
-       "fusionMs": 0.11
+       "denseSearchMs": 0.46,
+       "fusionMs": 0.13
       },
       "leakQuery": false,
       "leaked": [],
@@ -9303,7 +9055,7 @@
      {
       "id": "CL2",
       "group": "CLAW",
-      "rank": 8,
+      "rank": 6,
       "top1": "claw-to-bcos-evolution",
       "top1Project": "claw-dev",
       "expectedProject": "claw-dev",
@@ -9316,13 +9068,13 @@
        "claw-to-bcos-evolution",
        "claw-overview",
        "claw-clarification-boundary",
-       "claw-orchestration",
-       "claw-test-infra-added"
+       "claw-test-infra-added",
+       "claw-orchestration"
       ],
       "timings": {
-       "bm25Ms": 0.11,
-       "denseSearchMs": 0.47,
-       "fusionMs": 0.16
+       "bm25Ms": 0.15,
+       "denseSearchMs": 0.48,
+       "fusionMs": 0.18
       },
       "leakQuery": false,
       "leaked": [],
@@ -9333,7 +9085,7 @@
      {
       "id": "CL3",
       "group": "CLAW",
-      "rank": 5,
+      "rank": 7,
       "top1": "claw-overview",
       "top1Project": "claw-dev",
       "expectedProject": "claw-dev",
@@ -9346,13 +9098,13 @@
        "claw-overview",
        "claw-to-bcos-evolution",
        "claw-clarification-boundary",
-       "claw-test-infra-added",
-       "claw-single-llm-failure-motivation"
+       "claw-orchestration",
+       "claw-six-role-boundaries"
       ],
       "timings": {
-       "bm25Ms": 0.71,
-       "denseSearchMs": 0.44,
-       "fusionMs": 1.55
+       "bm25Ms": 0.21,
+       "denseSearchMs": 0.57,
+       "fusionMs": 0.17
       },
       "leakQuery": false,
       "leaked": [],
@@ -9380,9 +9132,9 @@
        "claw-test-infra-added"
       ],
       "timings": {
-       "bm25Ms": 0.35,
-       "denseSearchMs": 0.53,
-       "fusionMs": 0.22
+       "bm25Ms": 0.27,
+       "denseSearchMs": 0.45,
+       "fusionMs": 0.12
       },
       "leakQuery": false,
       "leaked": [],
@@ -9410,9 +9162,9 @@
        "claw-real-tool-verification"
       ],
       "timings": {
-       "bm25Ms": 0.08,
-       "denseSearchMs": 0.43,
-       "fusionMs": 0.14
+       "bm25Ms": 0.07,
+       "denseSearchMs": 0.45,
+       "fusionMs": 0.08
       },
       "leakQuery": false,
       "leaked": [],
@@ -9440,9 +9192,9 @@
        "claw-real-tool-verification"
       ],
       "timings": {
-       "bm25Ms": 0.19,
-       "denseSearchMs": 0.43,
-       "fusionMs": 0.17
+       "bm25Ms": 0.2,
+       "denseSearchMs": 0.45,
+       "fusionMs": 0.13
       },
       "leakQuery": false,
       "leaked": [],
@@ -9471,8 +9223,8 @@
       ],
       "timings": {
        "bm25Ms": 0.22,
-       "denseSearchMs": 0.42,
-       "fusionMs": 0.15
+       "denseSearchMs": 0.46,
+       "fusionMs": 0.11
       },
       "leakQuery": false,
       "leaked": [],
@@ -9495,14 +9247,14 @@
       "top5": [
        "claw-repair-loop",
        "claw-autonomous-repair-limit",
-       "claw-single-llm-failure-motivation",
+       "claw-model-fallback",
        "claw-overview",
-       "claw-model-fallback"
+       "claw-single-llm-failure-motivation"
       ],
       "timings": {
-       "bm25Ms": 0.18,
-       "denseSearchMs": 0.84,
-       "fusionMs": 0.44
+       "bm25Ms": 0.16,
+       "denseSearchMs": 0.45,
+       "fusionMs": 0.1
       },
       "leakQuery": false,
       "leaked": [],
@@ -9526,13 +9278,13 @@
        "hangarae-overview",
        "hangarae-role",
        "hangarae-asset-pipeline",
-       "hangarae-relative-coordinate-decision",
-       "hangarae-coordinate-transform-layer"
+       "hangarae-technology-stack",
+       "hangarae-relative-coordinate-decision"
       ],
       "timings": {
-       "bm25Ms": 0.06,
-       "denseSearchMs": 0.51,
-       "fusionMs": 0.13
+       "bm25Ms": 0.03,
+       "denseSearchMs": 0.45,
+       "fusionMs": 0.08
       },
       "leakQuery": false,
       "leaked": [],
@@ -9543,8 +9295,8 @@
      {
       "id": "HG2",
       "group": "HANGARAE",
-      "rank": 2,
-      "top1": "hangarae-role-ai-and-frontend",
+      "rank": 3,
+      "top1": "hangarae-technology-stack",
       "top1Project": "hangarae",
       "expectedProject": "hangarae",
       "wrongProject": false,
@@ -9553,16 +9305,16 @@
       "activeProject": "hangarae",
       "unsupported": false,
       "top5": [
+       "hangarae-technology-stack",
        "hangarae-role-ai-and-frontend",
        "hangarae-foot-data-rebuild",
-       "hangarae-model-metrics",
        "hangarae-overview",
        "hangarae-latest-coordinate-policy"
       ],
       "timings": {
        "bm25Ms": 0.22,
-       "denseSearchMs": 0.42,
-       "fusionMs": 0.12
+       "denseSearchMs": 0.45,
+       "fusionMs": 0.14
       },
       "leakQuery": false,
       "leaked": [],
@@ -9574,7 +9326,7 @@
       "id": "HG3",
       "group": "HANGARAE",
       "rank": 1,
-      "top1": "hangarae-model-metrics",
+      "top1": "hangarae-foot-data-rebuild",
       "top1Project": "hangarae",
       "expectedProject": "hangarae",
       "wrongProject": false,
@@ -9583,16 +9335,16 @@
       "activeProject": "hangarae",
       "unsupported": false,
       "top5": [
-       "hangarae-model-metrics",
-       "hangarae-role-ai-and-frontend",
        "hangarae-foot-data-rebuild",
+       "hangarae-model-improvement-metrics",
+       "hangarae-role-ai-and-frontend",
        "hangarae-overview",
        "hangarae-realtime-coordinates"
       ],
       "timings": {
-       "bm25Ms": 0.12,
-       "denseSearchMs": 0.41,
-       "fusionMs": 0.07
+       "bm25Ms": 0.11,
+       "denseSearchMs": 0.48,
+       "fusionMs": 0.08
       },
       "leakQuery": false,
       "leaked": [],
@@ -9603,8 +9355,8 @@
      {
       "id": "HG4",
       "group": "HANGARAE",
-      "rank": 2,
-      "top1": "hangarae-yolo-depth-role-split",
+      "rank": 1,
+      "top1": "hangarae-model-metrics",
       "top1Project": "hangarae",
       "expectedProject": "hangarae",
       "wrongProject": false,
@@ -9613,15 +9365,15 @@
       "activeProject": "hangarae",
       "unsupported": false,
       "top5": [
-       "hangarae-yolo-depth-role-split",
        "hangarae-model-metrics",
-       "hangarae-role-ai-and-frontend",
+       "hangarae-jetson-throughput",
+       "hangarae-model-improvement-metrics",
        "hangarae-overview",
-       "hangarae-foot-data-rebuild"
+       "hangarae-role-ai-and-frontend"
       ],
       "timings": {
-       "bm25Ms": 0.19,
-       "denseSearchMs": 0.41,
+       "bm25Ms": 0.21,
+       "denseSearchMs": 0.45,
        "fusionMs": 0.08
       },
       "leakQuery": false,
@@ -9644,15 +9396,15 @@
       "unsupported": false,
       "top5": [
        "hangarae-jetson-throughput",
+       "hangarae-technology-stack",
        "hangarae-overview",
-       "hangarae-model-metrics",
        "hangarae-feedback-trust-principle",
-       "hangarae-gamification-product-rationale"
+       "hangarae-feedback-hysteresis"
       ],
       "timings": {
-       "bm25Ms": 0.16,
+       "bm25Ms": 0.22,
        "denseSearchMs": 0.45,
-       "fusionMs": 0.12
+       "fusionMs": 0.38
       },
       "leakQuery": false,
       "leaked": [],
@@ -9675,14 +9427,14 @@
       "top5": [
        "hangarae-depth-jitter-filter",
        "hangarae-coordinate-transform-layer",
-       "hangarae-yolo-depth-role-split",
+       "hangarae-technology-stack",
        "hangarae-overview",
        "hangarae-personalized-rehab-target"
       ],
       "timings": {
-       "bm25Ms": 0.16,
-       "denseSearchMs": 0.41,
-       "fusionMs": 0.08
+       "bm25Ms": 0.36,
+       "denseSearchMs": 0.48,
+       "fusionMs": 0.13
       },
       "leakQuery": false,
       "leaked": [],
@@ -9704,15 +9456,15 @@
       "unsupported": false,
       "top5": [
        "hangarae-relative-coordinate-decision",
-       "hangarae-latest-coordinate-policy",
-       "hangarae-yolo-depth-role-split",
        "hangarae-overview",
+       "hangarae-yolo-depth-role-split",
+       "hangarae-latest-coordinate-policy",
        "hangarae-realtime-coordinates"
       ],
       "timings": {
-       "bm25Ms": 0.17,
-       "denseSearchMs": 0.41,
-       "fusionMs": 0.18
+       "bm25Ms": 0.24,
+       "denseSearchMs": 0.46,
+       "fusionMs": 0.1
       },
       "leakQuery": false,
       "leaked": [],
@@ -9734,15 +9486,15 @@
       "unsupported": false,
       "top5": [
        "hangarae-coordinate-transform-layer",
-       "hangarae-depth-jitter-filter",
-       "hangarae-role",
+       "hangarae-yolo-depth-role-split",
+       "hangarae-technology-stack",
        "hangarae-overview",
-       "hangarae-role-ai-and-frontend"
+       "hangarae-role"
       ],
       "timings": {
-       "bm25Ms": 0.28,
-       "denseSearchMs": 0.51,
-       "fusionMs": 0.2
+       "bm25Ms": 0.21,
+       "denseSearchMs": 0.47,
+       "fusionMs": 0.09
       },
       "leakQuery": false,
       "leaked": [],
@@ -9764,15 +9516,15 @@
       "unsupported": false,
       "top5": [
        "hangarae-feedback-hysteresis",
-       "hangarae-realtime-coordinates",
-       "hangarae-depth-jitter-filter",
+       "hangarae-role",
+       "hangarae-jetson-throughput",
        "hangarae-overview",
-       "hangarae-role"
+       "hangarae-feedback-trust-principle"
       ],
       "timings": {
-       "bm25Ms": 0.51,
-       "denseSearchMs": 0.43,
-       "fusionMs": 0.15
+       "bm25Ms": 0.25,
+       "denseSearchMs": 0.45,
+       "fusionMs": 0.11
       },
       "leakQuery": false,
       "leaked": [],
@@ -9801,8 +9553,8 @@
       ],
       "timings": {
        "bm25Ms": 0.05,
-       "denseSearchMs": 0.42,
-       "fusionMs": 0.09
+       "denseSearchMs": 0.44,
+       "fusionMs": 0.12
       },
       "leakQuery": false,
       "leaked": [],
@@ -9830,8 +9582,8 @@
        "wedding-role"
       ],
       "timings": {
-       "bm25Ms": 0.21,
-       "denseSearchMs": 0.41,
+       "bm25Ms": 0.18,
+       "denseSearchMs": 0.47,
        "fusionMs": 0.1
       },
       "leakQuery": false,
@@ -9857,12 +9609,12 @@
        "wedding-smpl-rejection",
        "wedding-human-vs-garment-reconstruction",
        "wedding-overview",
-       "wedding-structural-user-problem"
+       "wedding-research-scale"
       ],
       "timings": {
        "bm25Ms": 0.15,
-       "denseSearchMs": 0.42,
-       "fusionMs": 0.16
+       "denseSearchMs": 0.45,
+       "fusionMs": 0.12
       },
       "leakQuery": false,
       "leaked": [],
@@ -9890,8 +9642,8 @@
        "wedding-human-vs-garment-reconstruction"
       ],
       "timings": {
-       "bm25Ms": 0.05,
-       "denseSearchMs": 0.45,
+       "bm25Ms": 0.06,
+       "denseSearchMs": 0.46,
        "fusionMs": 0.1
       },
       "leakQuery": false,
@@ -9914,15 +9666,15 @@
       "unsupported": false,
       "top5": [
        "wedding-icon-environment-failure",
+       "wedding-research-scale",
        "wedding-human-vs-garment-reconstruction",
-       "wedding-model-evaluation",
        "wedding-overview",
-       "wedding-paper-metric-caveat"
+       "wedding-model-evaluation"
       ],
       "timings": {
-       "bm25Ms": 0.1,
-       "denseSearchMs": 0.48,
-       "fusionMs": 0.67
+       "bm25Ms": 0.16,
+       "denseSearchMs": 0.47,
+       "fusionMs": 0.12
       },
       "leakQuery": false,
       "leaked": [],
@@ -9933,8 +9685,8 @@
      {
       "id": "WD6",
       "group": "WEDDING",
-      "rank": 1,
-      "top1": "wedding-econ-partial-success",
+      "rank": 2,
+      "top1": "wedding-research-scale",
       "top1Project": "wedding-dress-ai",
       "expectedProject": "wedding-dress-ai",
       "wrongProject": false,
@@ -9943,16 +9695,16 @@
       "activeProject": "wedding-dress-ai",
       "unsupported": false,
       "top5": [
+       "wedding-research-scale",
        "wedding-econ-partial-success",
        "wedding-paper-metric-caveat",
-       "wedding-human-vs-garment-reconstruction",
        "wedding-overview",
-       "wedding-model-evaluation"
+       "wedding-human-vs-garment-reconstruction"
       ],
       "timings": {
-       "bm25Ms": 0.53,
-       "denseSearchMs": 0.44,
-       "fusionMs": 0.15
+       "bm25Ms": 0.1,
+       "denseSearchMs": 0.46,
+       "fusionMs": 0.1
       },
       "leakQuery": false,
       "leaked": [],
@@ -9980,8 +9732,8 @@
        "wedding-problem-redefinition"
       ],
       "timings": {
-       "bm25Ms": 0.18,
-       "denseSearchMs": 0.44,
+       "bm25Ms": 0.16,
+       "denseSearchMs": 0.45,
        "fusionMs": 0.1
       },
       "leakQuery": false,
@@ -10010,9 +9762,9 @@
        "wedding-evaluation-framework"
       ],
       "timings": {
-       "bm25Ms": 0.11,
-       "denseSearchMs": 0.44,
-       "fusionMs": 0.16
+       "bm25Ms": 0.35,
+       "denseSearchMs": 0.45,
+       "fusionMs": 0.13
       },
       "leakQuery": false,
       "leaked": [],
@@ -10024,7 +9776,7 @@
       "id": "WD9",
       "group": "WEDDING",
       "rank": 4,
-      "top1": "wedding-overview",
+      "top1": "wedding-postproject-revalidation",
       "top1Project": "wedding-dress-ai",
       "expectedProject": "wedding-dress-ai",
       "wrongProject": false,
@@ -10033,16 +9785,16 @@
       "activeProject": "wedding-dress-ai",
       "unsupported": false,
       "top5": [
-       "wedding-overview",
        "wedding-postproject-revalidation",
+       "wedding-overview",
        "wedding-problem-redefinition",
        "wedding-stable-diffusion-pivot",
        "wedding-model-evaluation"
       ],
       "timings": {
-       "bm25Ms": 0.18,
-       "denseSearchMs": 0.47,
-       "fusionMs": 0.12
+       "bm25Ms": 0.11,
+       "denseSearchMs": 0.45,
+       "fusionMs": 0.1
       },
       "leakQuery": false,
       "leaked": [],
@@ -10064,15 +9816,15 @@
       "unsupported": false,
       "top5": [
        "wedding-paper-metric-caveat",
+       "wedding-research-scale",
        "wedding-icon-environment-failure",
-       "wedding-human-vs-garment-reconstruction",
        "wedding-overview",
-       "wedding-model-evaluation"
+       "wedding-human-vs-garment-reconstruction"
       ],
       "timings": {
-       "bm25Ms": 0.13,
-       "denseSearchMs": 0.43,
-       "fusionMs": 0.11
+       "bm25Ms": 0.14,
+       "denseSearchMs": 0.45,
+       "fusionMs": 0.1
       },
       "leakQuery": false,
       "leaked": [],
@@ -10101,8 +9853,8 @@
       ],
       "timings": {
        "bm25Ms": 0.09,
-       "denseSearchMs": 0.42,
-       "fusionMs": 0.14
+       "denseSearchMs": 0.45,
+       "fusionMs": 0.12
       },
       "leakQuery": false,
       "leaked": [],
@@ -10130,9 +9882,9 @@
        "dd-rag-bm25-baseline"
       ],
       "timings": {
-       "bm25Ms": 0.27,
-       "denseSearchMs": 0.49,
-       "fusionMs": 0.28
+       "bm25Ms": 0.1,
+       "denseSearchMs": 0.45,
+       "fusionMs": 0.13
       },
       "leakQuery": false,
       "leaked": [],
@@ -10160,9 +9912,9 @@
        "portfolio-site-navigation"
       ],
       "timings": {
-       "bm25Ms": 0.17,
-       "denseSearchMs": 0.64,
-       "fusionMs": 0.18
+       "bm25Ms": 0.1,
+       "denseSearchMs": 0.45,
+       "fusionMs": 0.25
       },
       "leakQuery": false,
       "leaked": [],
@@ -10179,20 +9931,20 @@
       "expectedProject": "portfolio-site",
       "wrongProject": false,
       "support": "partial",
-      "scope": "project",
-      "activeProject": "portfolio-site",
+      "scope": "open",
+      "activeProject": null,
       "unsupported": false,
       "top5": [
        "portfolio-site-large-media",
        "portfolio-buildtime-env-stale",
-       "portfolio-large-video-two-layer-debug",
-       "portfolio-positioning",
-       "portfolio-video-fallback-env"
+       "dd-runpod-production",
+       "korail-problem",
+       "korail-pipeline"
       ],
       "timings": {
-       "bm25Ms": 0.19,
-       "denseSearchMs": 0.43,
-       "fusionMs": 0.16
+       "bm25Ms": 0.2,
+       "denseSearchMs": 0.5,
+       "fusionMs": 0.11
       },
       "leakQuery": false,
       "leaked": [],
@@ -10220,9 +9972,9 @@
        "portfolio-site-large-media"
       ],
       "timings": {
-       "bm25Ms": 0.08,
-       "denseSearchMs": 0.42,
-       "fusionMs": 0.13
+       "bm25Ms": 0.09,
+       "denseSearchMs": 0.46,
+       "fusionMs": 0.11
       },
       "leakQuery": false,
       "leaked": [],
@@ -10250,9 +10002,9 @@
        "portfolio-readme-media-drift"
       ],
       "timings": {
-       "bm25Ms": 0.21,
-       "denseSearchMs": 0.42,
-       "fusionMs": 0.11
+       "bm25Ms": 0.25,
+       "denseSearchMs": 0.45,
+       "fusionMs": 0.13
       },
       "leakQuery": false,
       "leaked": [],
@@ -10268,7 +10020,7 @@
       "top1Project": null,
       "expectedProject": null,
       "wrongProject": false,
-      "support": "partial",
+      "support": "full",
       "scope": "portfolio",
       "activeProject": null,
       "unsupported": false,
@@ -10276,12 +10028,12 @@
        "profile:portfolio:projects",
        "dd-overview",
        "claw-overview",
-       "crime-overview",
-       "bcos-overview"
+       "korail-overview",
+       "crime-overview"
       ],
       "timings": {
-       "bm25Ms": 0.09,
-       "denseSearchMs": 0.43,
+       "bm25Ms": 0.08,
+       "denseSearchMs": 0.45,
        "fusionMs": 0.14
       },
       "leakQuery": false,
@@ -10310,9 +10062,9 @@
        "armi-kws-stop-decision"
       ],
       "timings": {
-       "bm25Ms": 0.1,
-       "denseSearchMs": 0.43,
-       "fusionMs": 0.1
+       "bm25Ms": 0.09,
+       "denseSearchMs": 0.45,
+       "fusionMs": 0.09
       },
       "leakQuery": false,
       "leaked": [],
@@ -10340,9 +10092,9 @@
        "armi-kws-stop-decision"
       ],
       "timings": {
-       "bm25Ms": 0.18,
-       "denseSearchMs": 0.65,
-       "fusionMs": 0.23
+       "bm25Ms": 0.05,
+       "denseSearchMs": 0.47,
+       "fusionMs": 0.1
       },
       "leakQuery": false,
       "leaked": [],
@@ -10370,9 +10122,9 @@
        "wedding-icon-environment-failure"
       ],
       "timings": {
-       "bm25Ms": 0.15,
-       "denseSearchMs": 0.48,
-       "fusionMs": 0.1
+       "bm25Ms": 0.12,
+       "denseSearchMs": 0.47,
+       "fusionMs": 0.09
       },
       "leakQuery": false,
       "leaked": [],
@@ -10384,7 +10136,7 @@
       "id": "U4",
       "group": "UNSUP",
       "rank": null,
-      "top1": "hangarae-model-improvement-metrics",
+      "top1": "hangarae-gamification-product-rationale",
       "top1Project": "hangarae",
       "expectedProject": "hangarae",
       "wrongProject": false,
@@ -10393,16 +10145,16 @@
       "activeProject": "hangarae",
       "unsupported": true,
       "top5": [
-       "hangarae-model-improvement-metrics",
        "hangarae-gamification-product-rationale",
+       "hangarae-model-improvement-metrics",
        "hangarae-gamification",
        "hangarae-overview",
-       "hangarae-model-metrics"
+       "hangarae-coordinate-transform-layer"
       ],
       "timings": {
        "bm25Ms": 0.15,
-       "denseSearchMs": 0.42,
-       "fusionMs": 0.12
+       "denseSearchMs": 0.46,
+       "fusionMs": 0.08
       },
       "leakQuery": false,
       "leaked": [],
@@ -10431,7 +10183,7 @@
       ],
       "timings": {
        "bm25Ms": 0.12,
-       "denseSearchMs": 0.44,
+       "denseSearchMs": 0.45,
        "fusionMs": 0.12
       },
       "leakQuery": false,
@@ -10460,8 +10212,8 @@
        "crime-baseline-before-ai"
       ],
       "timings": {
-       "bm25Ms": 0.07,
-       "denseSearchMs": 0.42,
+       "bm25Ms": 0.06,
+       "denseSearchMs": 0.45,
        "fusionMs": 0.09
       },
       "leakQuery": false,
@@ -10491,8 +10243,8 @@
       ],
       "timings": {
        "bm25Ms": 0.11,
-       "denseSearchMs": 0.42,
-       "fusionMs": 0.11
+       "denseSearchMs": 0.45,
+       "fusionMs": 0.12
       },
       "leakQuery": false,
       "leaked": [],
@@ -10503,7 +10255,7 @@
      {
       "id": "P1",
       "group": "PREMISE",
-      "rank": 2,
+      "rank": 3,
       "top1": "wedding-evaluation-framework",
       "top1Project": "wedding-dress-ai",
       "expectedProject": "wedding-dress-ai",
@@ -10514,15 +10266,15 @@
       "unsupported": false,
       "top5": [
        "wedding-evaluation-framework",
-       "wedding-econ-partial-success",
-       "wedding-human-vs-garment-reconstruction",
+       "wedding-research-scale",
+       "wedding-paper-metric-caveat",
        "wedding-overview",
-       "wedding-paper-metric-caveat"
+       "wedding-econ-partial-success"
       ],
       "timings": {
-       "bm25Ms": 0.22,
-       "denseSearchMs": 0.45,
-       "fusionMs": 0.1
+       "bm25Ms": 0.23,
+       "denseSearchMs": 0.46,
+       "fusionMs": 0.12
       },
       "leakQuery": false,
       "leaked": [],
@@ -10533,7 +10285,7 @@
      {
       "id": "P2",
       "group": "PREMISE",
-      "rank": 2,
+      "rank": 3,
       "top1": "bcos-capability-policy-separation",
       "top1Project": "bcos",
       "expectedProject": "bcos",
@@ -10544,15 +10296,15 @@
       "unsupported": false,
       "top5": [
        "bcos-capability-policy-separation",
-       "bcos-future-benchmark",
        "bcos-policy-vs-capability",
+       "bcos-future-benchmark",
        "bcos-overview",
        "bcos-no-self-approval"
       ],
       "timings": {
-       "bm25Ms": 0.3,
-       "denseSearchMs": 0.49,
-       "fusionMs": 0.15
+       "bm25Ms": 0.14,
+       "denseSearchMs": 0.46,
+       "fusionMs": 0.1
       },
       "leakQuery": false,
       "leaked": [],
@@ -10580,9 +10332,9 @@
        "crime-llm-not-core-gate"
       ],
       "timings": {
-       "bm25Ms": 0.24,
-       "denseSearchMs": 0.47,
-       "fusionMs": 0.12
+       "bm25Ms": 0.19,
+       "denseSearchMs": 0.45,
+       "fusionMs": 0.1
       },
       "leakQuery": false,
       "leaked": [],
@@ -10598,7 +10350,7 @@
       "top1Project": null,
       "expectedProject": null,
       "wrongProject": false,
-      "support": "partial",
+      "support": "full",
       "scope": "portfolio",
       "activeProject": null,
       "unsupported": false,
@@ -10606,13 +10358,13 @@
        "profile:portfolio:projects",
        "dd-overview",
        "claw-overview",
-       "crime-overview",
-       "bcos-overview"
+       "korail-overview",
+       "crime-overview"
       ],
       "timings": {
        "bm25Ms": 0.09,
-       "denseSearchMs": 0.42,
-       "fusionMs": 0.13
+       "denseSearchMs": 0.5,
+       "fusionMs": 0.15
       },
       "leakQuery": true,
       "leaked": [],
@@ -10635,14 +10387,14 @@
       "top5": [
        "profile:portfolio:projects",
        "wedding-overview",
-       "bcos-overview",
        "armi-overview",
+       "bcos-overview",
        "claw-overview"
       ],
       "timings": {
        "bm25Ms": 0.07,
-       "denseSearchMs": 0.41,
-       "fusionMs": 0.24
+       "denseSearchMs": 0.46,
+       "fusionMs": 0.15
       },
       "leakQuery": true,
       "leaked": [],
@@ -10670,9 +10422,9 @@
        "dd-rag-retrieval-improvement-evidence"
       ],
       "timings": {
-       "bm25Ms": 0.11,
-       "denseSearchMs": 0.51,
-       "fusionMs": 0.19
+       "bm25Ms": 0.06,
+       "denseSearchMs": 0.45,
+       "fusionMs": 0.1
       },
       "leakQuery": true,
       "leaked": [],
@@ -10700,9 +10452,9 @@
        "crime-v2-plan"
       ],
       "timings": {
-       "bm25Ms": 0.34,
-       "denseSearchMs": 0.48,
-       "fusionMs": 0.12
+       "bm25Ms": 0.24,
+       "denseSearchMs": 0.52,
+       "fusionMs": 0.16
       },
       "leakQuery": false,
       "leaked": [],
@@ -10730,9 +10482,9 @@
        "crime-core-loop"
       ],
       "timings": {
-       "bm25Ms": 0.16,
-       "denseSearchMs": 0.5,
-       "fusionMs": 0.22
+       "bm25Ms": 0.21,
+       "denseSearchMs": 0.51,
+       "fusionMs": 0.11
       },
       "leakQuery": false,
       "leaked": [],
@@ -10760,9 +10512,9 @@
        "crime-core-loop"
       ],
       "timings": {
-       "bm25Ms": 0.26,
-       "denseSearchMs": 0.62,
-       "fusionMs": 0.18
+       "bm25Ms": 0.22,
+       "denseSearchMs": 0.47,
+       "fusionMs": 0.1
       },
       "leakQuery": false,
       "leaked": [],
@@ -10785,13 +10537,13 @@
       "top5": [
        "crime-case-log-reasoning-bridge",
        "crime-case-log",
-       "crime-v1-status",
+       "crime-product-complete-not-tech-complete",
        "crime-overview",
-       "crime-product-complete-not-tech-complete"
+       "crime-v1-status"
       ],
       "timings": {
-       "bm25Ms": 0.18,
-       "denseSearchMs": 0.42,
+       "bm25Ms": 0.15,
+       "denseSearchMs": 0.45,
        "fusionMs": 0.09
       },
       "leakQuery": false,
@@ -10820,9 +10572,9 @@
        "crime-llm-not-core-gate"
       ],
       "timings": {
-       "bm25Ms": 0.18,
-       "denseSearchMs": 0.41,
-       "fusionMs": 0.09
+       "bm25Ms": 0.17,
+       "denseSearchMs": 0.45,
+       "fusionMs": 0.1
       },
       "leakQuery": false,
       "leaked": [],
@@ -10845,14 +10597,14 @@
       "top5": [
        "dd-hybrid-rag-decision",
        "dd-rag-retrieval-improvement-evidence",
-       "dd-problem",
+       "dd-hybrid-rag-experimental-phase",
        "dd-overview",
-       "dd-hybrid-rag-experimental-phase"
+       "dd-problem"
       ],
       "timings": {
-       "bm25Ms": 0.1,
-       "denseSearchMs": 0.41,
-       "fusionMs": 0.11
+       "bm25Ms": 0.11,
+       "denseSearchMs": 0.48,
+       "fusionMs": 0.14
       },
       "leakQuery": false,
       "leaked": [],
@@ -10880,9 +10632,9 @@
        "dd-hybrid-rag-experimental-phase"
       ],
       "timings": {
-       "bm25Ms": 0.15,
-       "denseSearchMs": 0.41,
-       "fusionMs": 0.08
+       "bm25Ms": 0.19,
+       "denseSearchMs": 0.47,
+       "fusionMs": 0.09
       },
       "leakQuery": false,
       "leaked": [],
@@ -10910,8 +10662,8 @@
        "dd-rag-baseline-metrics"
       ],
       "timings": {
-       "bm25Ms": 0.16,
-       "denseSearchMs": 0.41,
+       "bm25Ms": 0.17,
+       "denseSearchMs": 0.46,
        "fusionMs": 0.08
       },
       "leakQuery": false,
@@ -10937,12 +10689,12 @@
        "dd-lexical-router-limit",
        "dd-rag-bm25-baseline",
        "dd-overview",
-       "dd-hybrid-rag-experimental-phase"
+       "dd-face-fitting-stop-decision"
       ],
       "timings": {
-       "bm25Ms": 0.19,
-       "denseSearchMs": 0.41,
-       "fusionMs": 0.14
+       "bm25Ms": 0.2,
+       "denseSearchMs": 0.45,
+       "fusionMs": 0.1
       },
       "leakQuery": false,
       "leaked": [],
@@ -10953,8 +10705,8 @@
      {
       "id": "S10",
       "group": "STATUS",
-      "rank": 2,
-      "top1": "dd-rag-retrieval-improvement-evidence",
+      "rank": 1,
+      "top1": "dd-hybrid-rag-experimental-phase",
       "top1Project": "digital-docent",
       "expectedProject": "digital-docent",
       "wrongProject": false,
@@ -10963,16 +10715,16 @@
       "activeProject": "digital-docent",
       "unsupported": false,
       "top5": [
-       "dd-rag-retrieval-improvement-evidence",
        "dd-hybrid-rag-experimental-phase",
+       "dd-rag-retrieval-improvement-evidence",
        "dd-rag-bm25-baseline",
        "dd-overview",
        "dd-hybrid-rag-decision"
       ],
       "timings": {
-       "bm25Ms": 0.25,
-       "denseSearchMs": 0.57,
-       "fusionMs": 0.44
+       "bm25Ms": 0.16,
+       "denseSearchMs": 0.45,
+       "fusionMs": 0.11
       },
       "leakQuery": false,
       "leaked": [],
@@ -11000,9 +10752,9 @@
        "bcos-current-status"
       ],
       "timings": {
-       "bm25Ms": 0.16,
-       "denseSearchMs": 0.42,
-       "fusionMs": 0.09
+       "bm25Ms": 0.13,
+       "denseSearchMs": 0.45,
+       "fusionMs": 0.08
       },
       "leakQuery": false,
       "leaked": [],
@@ -11030,9 +10782,9 @@
        "bcos-capability-policy-separation"
       ],
       "timings": {
-       "bm25Ms": 0.18,
-       "denseSearchMs": 0.42,
-       "fusionMs": 0.09
+       "bm25Ms": 0.15,
+       "denseSearchMs": 0.45,
+       "fusionMs": 0.38
       },
       "leakQuery": false,
       "leaked": [],
@@ -11060,9 +10812,9 @@
        "bcos-final-completion-evidence"
       ],
       "timings": {
-       "bm25Ms": 0.15,
-       "denseSearchMs": 0.41,
-       "fusionMs": 0.08
+       "bm25Ms": 0.2,
+       "denseSearchMs": 0.46,
+       "fusionMs": 0.1
       },
       "leakQuery": false,
       "leaked": [],
@@ -11090,9 +10842,9 @@
        "bcos-policy-vs-capability"
       ],
       "timings": {
-       "bm25Ms": 0.18,
-       "denseSearchMs": 0.49,
-       "fusionMs": 0.09
+       "bm25Ms": 0.28,
+       "denseSearchMs": 0.46,
+       "fusionMs": 0.1
       },
       "leakQuery": false,
       "leaked": [],
@@ -11103,7 +10855,7 @@
      {
       "id": "S15",
       "group": "STATUS",
-      "rank": 2,
+      "rank": 3,
       "top1": "bcos-capability-policy-separation",
       "top1Project": "bcos",
       "expectedProject": "bcos",
@@ -11114,20 +10866,20 @@
       "unsupported": false,
       "top5": [
        "bcos-capability-policy-separation",
-       "bcos-future-benchmark",
        "bcos-policy-vs-capability",
+       "bcos-future-benchmark",
        "bcos-overview",
        "bcos-no-self-approval"
       ],
       "timings": {
        "bm25Ms": 0.14,
-       "denseSearchMs": 0.45,
+       "denseSearchMs": 0.46,
        "fusionMs": 0.09
       },
       "leakQuery": false,
       "leaked": [],
       "statusTarget": "planned",
-      "statusRank": 2,
+      "statusRank": 3,
       "top1Status": "current"
      },
      {
@@ -11151,7 +10903,7 @@
       ],
       "timings": {
        "bm25Ms": 0.06,
-       "denseSearchMs": 0.41,
+       "denseSearchMs": 0.45,
        "fusionMs": 0.09
       },
       "leakQuery": false,
@@ -11180,9 +10932,9 @@
        "armi-role-boundary"
       ],
       "timings": {
-       "bm25Ms": 0.34,
+       "bm25Ms": 0.12,
        "denseSearchMs": 0.9,
-       "fusionMs": 0.18
+       "fusionMs": 0.11
       },
       "leakQuery": false,
       "leaked": [],
@@ -11210,8 +10962,8 @@
        "armi-agent-routing"
       ],
       "timings": {
-       "bm25Ms": 0.16,
-       "denseSearchMs": 0.84,
+       "bm25Ms": 0.15,
+       "denseSearchMs": 0.95,
        "fusionMs": 0.12
       },
       "leakQuery": false,
@@ -11234,14 +10986,14 @@
       "unsupported": false,
       "top5": [
        "armi-audio-ownership",
+       "korail-ts-blocked-job",
        "wedding-econ-partial-success",
        "crime-model-selection-benchmark-principle",
-       "wedding-icon-environment-failure",
-       "hangarae-latest-coordinate-policy"
+       "wedding-icon-environment-failure"
       ],
       "timings": {
        "bm25Ms": 0.16,
-       "denseSearchMs": 0.82,
+       "denseSearchMs": 0.91,
        "fusionMs": 0.1
       },
       "leakQuery": false,
@@ -11270,9 +11022,9 @@
        "claw-single-llm-failure-motivation"
       ],
       "timings": {
-       "bm25Ms": 0.1,
-       "denseSearchMs": 0.81,
-       "fusionMs": 0.11
+       "bm25Ms": 0.12,
+       "denseSearchMs": 0.91,
+       "fusionMs": 0.13
       },
       "leakQuery": false,
       "leaked": [],
@@ -11297,12 +11049,12 @@
        "claw-clarification-boundary",
        "claw-overview",
        "claw-six-role-boundaries",
-       "claw-single-llm-failure-motivation"
+       "claw-test-infra-added"
       ],
       "timings": {
-       "bm25Ms": 0.14,
-       "denseSearchMs": 0.81,
-       "fusionMs": 0.1
+       "bm25Ms": 0.17,
+       "denseSearchMs": 0.9,
+       "fusionMs": 0.11
       },
       "leakQuery": false,
       "leaked": [],
@@ -11330,9 +11082,9 @@
        "bcos-subscription-cost-rationale"
       ],
       "timings": {
-       "bm25Ms": 0.27,
-       "denseSearchMs": 0.91,
-       "fusionMs": 0.29
+       "bm25Ms": 0.19,
+       "denseSearchMs": 0.9,
+       "fusionMs": 0.14
       },
       "leakQuery": false,
       "leaked": [],
@@ -11354,15 +11106,15 @@
       "unsupported": false,
       "top5": [
        "hangarae-foot-data-rebuild",
-       "hangarae-model-improvement-metrics",
-       "hangarae-model-metrics",
+       "hangarae-technology-stack",
+       "hangarae-role-ai-and-frontend",
        "hangarae-overview",
        "hangarae-gamification"
       ],
       "timings": {
        "bm25Ms": 0.14,
-       "denseSearchMs": 0.83,
-       "fusionMs": 0.13
+       "denseSearchMs": 0.91,
+       "fusionMs": 0.19
       },
       "leakQuery": false,
       "leaked": [],
@@ -11390,9 +11142,9 @@
        "hangarae-model-metrics"
       ],
       "timings": {
-       "bm25Ms": 0.2,
-       "denseSearchMs": 0.82,
-       "fusionMs": 0.11
+       "bm25Ms": 0.24,
+       "denseSearchMs": 0.93,
+       "fusionMs": 0.15
       },
       "leakQuery": false,
       "leaked": [],
@@ -11414,15 +11166,15 @@
       "unsupported": false,
       "top5": [
        "hangarae-model-improvement-metrics",
+       "hangarae-role-ai-and-frontend",
        "hangarae-feedback-trust-principle",
-       "hangarae-gamification-product-rationale",
        "hangarae-overview",
-       "hangarae-gamification"
+       "hangarae-gamification-product-rationale"
       ],
       "timings": {
-       "bm25Ms": 0.28,
-       "denseSearchMs": 0.81,
-       "fusionMs": 0.13
+       "bm25Ms": 0.33,
+       "denseSearchMs": 0.93,
+       "fusionMs": 0.17
       },
       "leakQuery": false,
       "leaked": [],
@@ -11450,9 +11202,9 @@
        "wedding-3d-stop-product-decision"
       ],
       "timings": {
-       "bm25Ms": 0.14,
-       "denseSearchMs": 1.25,
-       "fusionMs": 0.21
+       "bm25Ms": 0.16,
+       "denseSearchMs": 0.91,
+       "fusionMs": 0.14
       },
       "leakQuery": false,
       "leaked": [],
@@ -11480,9 +11232,9 @@
        "wedding-econ-partial-success"
       ],
       "timings": {
-       "bm25Ms": 0.26,
-       "denseSearchMs": 0.95,
-       "fusionMs": 0.16
+       "bm25Ms": 0.17,
+       "denseSearchMs": 0.9,
+       "fusionMs": 0.11
       },
       "leakQuery": false,
       "leaked": [],
@@ -11504,15 +11256,15 @@
       "unsupported": false,
       "top5": [
        "wedding-paper-metric-caveat",
-       "wedding-human-vs-garment-reconstruction",
        "wedding-research-scale",
+       "wedding-human-vs-garment-reconstruction",
        "wedding-overview",
        "wedding-icon-environment-failure"
       ],
       "timings": {
-       "bm25Ms": 0.18,
-       "denseSearchMs": 0.83,
-       "fusionMs": 0.12
+       "bm25Ms": 0.36,
+       "denseSearchMs": 0.95,
+       "fusionMs": 0.14
       },
       "leakQuery": false,
       "leaked": [],
@@ -11540,9 +11292,9 @@
        "crime-llm-not-core-gate"
       ],
       "timings": {
-       "bm25Ms": 0.12,
-       "denseSearchMs": 0.82,
-       "fusionMs": 0.12
+       "bm25Ms": 0.14,
+       "denseSearchMs": 0.93,
+       "fusionMs": 0.16
       },
       "leakQuery": false,
       "leaked": [],
@@ -11570,9 +11322,9 @@
        "crime-baseline-before-ai"
       ],
       "timings": {
-       "bm25Ms": 0.13,
-       "denseSearchMs": 1.08,
-       "fusionMs": 0.46
+       "bm25Ms": 0.14,
+       "denseSearchMs": 0.9,
+       "fusionMs": 0.13
       },
       "leakQuery": false,
       "leaked": [],
@@ -11595,14 +11347,14 @@
       "top5": [
        "crime-v1-status",
        "crime-v2-plan",
-       "crime-model-knows-less-security",
+       "crime-ai-natural-language-boundary",
        "crime-overview",
-       "crime-spoiler-defense"
+       "crime-model-selection-benchmark-principle"
       ],
       "timings": {
-       "bm25Ms": 0.21,
-       "denseSearchMs": 0.87,
-       "fusionMs": 0.18
+       "bm25Ms": 0.17,
+       "denseSearchMs": 0.89,
+       "fusionMs": 0.14
       },
       "leakQuery": false,
       "leaked": [],
@@ -11630,9 +11382,9 @@
        "crime-v1-evidence"
       ],
       "timings": {
-       "bm25Ms": 0.18,
-       "denseSearchMs": 0.82,
-       "fusionMs": 0.14
+       "bm25Ms": 0.19,
+       "denseSearchMs": 0.89,
+       "fusionMs": 0.13
       },
       "leakQuery": false,
       "leaked": [],
@@ -11655,14 +11407,14 @@
       "top5": [
        "profile:portfolio:projects",
        "armi-overview",
-       "wedding-overview",
+       "crime-overview",
        "claw-overview",
-       "crime-overview"
+       "bcos-overview"
       ],
       "timings": {
-       "bm25Ms": 0.11,
-       "denseSearchMs": 0.81,
-       "fusionMs": 0.16
+       "bm25Ms": 0.12,
+       "denseSearchMs": 0.89,
+       "fusionMs": 0.18
       },
       "leakQuery": false,
       "leaked": [],
@@ -11686,13 +11438,13 @@
        "profile:portfolio:projects",
        "armi-overview",
        "claw-overview",
-       "bcos-overview",
-       "crime-overview"
+       "korail-overview",
+       "bcos-overview"
       ],
       "timings": {
-       "bm25Ms": 0.09,
-       "denseSearchMs": 0.81,
-       "fusionMs": 0.16
+       "bm25Ms": 0.1,
+       "denseSearchMs": 0.9,
+       "fusionMs": 0.18
       },
       "leakQuery": false,
       "leaked": [],
@@ -11717,104 +11469,14 @@
        "claw-overview",
        "claw-six-role-boundaries",
        "claw-orchestration",
-       "claw-clarification-boundary"
+       "claw-test-infra-added"
       ],
       "timings": {
-       "bm25Ms": 0.47,
-       "denseSearchMs": 1.13,
-       "fusionMs": 0.19
-      },
-      "leakQuery": false,
-      "leaked": [],
-      "statusTarget": null,
-      "statusRank": null,
-      "top1Status": "current"
-     },
-     {
-      "id": "L4",
-      "group": "LEAK",
-      "rank": null,
-      "top1": "profile:portfolio:projects",
-      "top1Project": null,
-      "expectedProject": null,
-      "wrongProject": false,
-      "support": "partial",
-      "scope": "portfolio",
-      "activeProject": null,
-      "unsupported": false,
-      "top5": [
-       "profile:portfolio:projects",
-       "dd-overview",
-       "wedding-overview",
-       "hangarae-overview",
-       "claw-overview"
-      ],
-      "timings": {
-       "bm25Ms": 0.09,
-       "denseSearchMs": 0.44,
-       "fusionMs": 0.14
-      },
-      "leakQuery": true,
-      "leaked": [],
-      "statusTarget": null,
-      "statusRank": null,
-      "top1Status": "current"
-     },
-     {
-      "id": "L5",
-      "group": "LEAK",
-      "rank": null,
-      "top1": "profile:portfolio:projects",
-      "top1Project": null,
-      "expectedProject": null,
-      "wrongProject": false,
-      "support": "partial",
-      "scope": "portfolio",
-      "activeProject": null,
-      "unsupported": false,
-      "top5": [
-       "profile:portfolio:projects",
-       "dd-overview",
-       "hangarae-overview",
-       "crime-overview",
-       "wedding-overview"
-      ],
-      "timings": {
-       "bm25Ms": 0.27,
-       "denseSearchMs": 0.42,
+       "bm25Ms": 0.11,
+       "denseSearchMs": 0.89,
        "fusionMs": 0.13
       },
-      "leakQuery": true,
-      "leaked": [],
-      "statusTarget": null,
-      "statusRank": null,
-      "top1Status": "current"
-     },
-     {
-      "id": "L6",
-      "group": "LEAK",
-      "rank": null,
-      "top1": "claw-to-bcos-evolution",
-      "top1Project": "claw-dev",
-      "expectedProject": null,
-      "wrongProject": false,
-      "support": "partial",
-      "scope": "open",
-      "activeProject": null,
-      "unsupported": false,
-      "top5": [
-       "claw-to-bcos-evolution",
-       "dd-runpod-production",
-       "claw-single-llm-failure-motivation",
-       "dd-rag-bm25-baseline",
-       "claw-six-role-boundaries"
-      ],
-      "timings": {
-       "bm25Ms": 0.03,
-       "denseSearchMs": 0.41,
-       "fusionMs": 0.3
-      },
-      "leakQuery": true,
+      "leakQuery": false,
       "leaked": [],
       "statusTarget": null,
       "statusRank": null,

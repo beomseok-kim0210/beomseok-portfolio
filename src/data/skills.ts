@@ -14,8 +14,8 @@ export const skills: SkillGroup[] = [
     items: [
       {
         technology: "LangGraph",
-        usedIn: "ARMI",
-        description: "StateGraph 기반 요청 라우팅",
+        usedIn: "KORAIL, ARMI",
+        description: "StateGraph 기반 요청 라우팅과 단계별 검사·재시도 그래프",
       },
       {
         technology: "Tool Calling",
@@ -149,15 +149,15 @@ export const skills: SkillGroup[] = [
       {
         technology: "Depth camera",
         usedIn: "행가래",
-        description: "18개 keypoint의 3차원 좌표 구성",
+        description: "21개 keypoint의 3차원 좌표 구성",
       },
       {
-        technology: "Jetson Nano on-device",
+        technology: "Jetson Orin Nano on-device",
         usedIn: "행가래",
         description: "온디바이스 실시간 추론 최적화",
       },
       {
-        technology: "3D human reconstruction — SMPL / PIFuHD / ICON / ECON / PaMIR",
+        technology: "3D human reconstruction — SMPL / PIFuHD / ICON / ECON",
         usedIn: "Wedding Dress AI",
         description: "3D 인체 복원 후보 비교와 실패 원인 분석",
       },
@@ -220,7 +220,7 @@ export const skills: SkillGroup[] = [
       },
       {
         technology: "Docker",
-        usedIn: "Digital Docent voice worker",
+        usedIn: "KORAIL, Digital Docent voice worker",
         description: "음성 worker 실행 이미지 구성",
       },
     ],

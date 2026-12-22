@@ -7,21 +7,65 @@ const BARS = [
   { label: "mAP50-95", before: 0.747, after: 0.925 },
 ];
 const BRANCHES = ["텍스트 답변", "로봇 행동", "웹 검색", "기억 검색", "간호사 호출"];
-const MODELS = ["SMPL", "PIFuHD", "ICON", "ECON", "PaMIR"];
+const MODELS = ["SMPL", "PIFuHD", "ICON", "ECON"];
+/** docs/rag/eval-results.json · v4 hybrid · 답이 있는 102문항 (hit1 0.676 · hit3 0.912 · hit5 0.971) */
+const HITS = [
+  { label: "1번째 근거", n: 69, rate: "67.6%" },
+  { label: "상위 3개", n: 93, rate: "91.2%" },
+  { label: "상위 5개", n: 99, rate: "97.1%" },
+];
+
+const RUNS = [
+  { label: "선로전환기", min: 48.1, cost: 3.61 },
+  { label: "운전용품", min: 29.2, cost: 2.82 },
+  { label: "승강문", min: 44.5, cost: 4.98 },
+  { label: "절연구간 1", min: 42.4, cost: 3.53 },
+  { label: "절연구간 2", min: 41.1, cost: 4.09 },
+  { label: "절연구간 3", min: 33.0, cost: 3.6 },
+];
 
 /** 레퍼런스의 지도 자리에 들어가는 작은 도표. 전부 정적 마크업 — 캔버스·차트 라이브러리 없음. */
 export function Viz({ kind }: { kind: VizKey }) {
+  if (kind === "runs") {
+    return (
+      <div className={s.viz}>
+        <ul className={s.bars} aria-label="서버에서 완성한 영상 6편의 제작 시간과 비용">
+          {RUNS.map((r) => (
+            <li key={r.label}>
+              <span className={s.barLabel}>{r.label}</span>
+              <span className={s.barTrack}>
+                <i className={s.barAfter} style={{ width: `${(r.min / 60) * 100}%` }} />
+              </span>
+              <span className={s.barValue}>
+                <b>{r.min.toFixed(1)}분</b> · ${r.cost.toFixed(2)}
+              </span>
+            </li>
+          ))}
+        </ul>
+        <p className={s.legend}>
+          <span className={s.swatch} /> 보고서 입력부터 완성까지 (막대 끝 = 60분)
+        </p>
+      </div>
+    );
+  }
   if (kind === "hit") {
     return (
-      <div className={s.viz} role="img" aria-label="50개 중 49개: Hit@5 0.980">
-        <div className={s.dots} style={{ gridTemplateColumns: "repeat(10, 1fr)" }}>
-          {Array.from({ length: 50 }, (_, i) => (
-            <i key={i} className={i === 49 ? s.dotOff : s.dot} />
+      <div className={s.viz}>
+        <ul className={s.bars} aria-label="평가 질문 102개에서 정답 근거가 나온 순위">
+          {HITS.map((h) => (
+            <li key={h.label}>
+              <span className={s.barLabel}>{h.label}</span>
+              <span className={s.barTrack}>
+                <i className={s.barAfter} style={{ width: `${(h.n / 102) * 100}%` }} />
+              </span>
+              <span className={s.barValue}>
+                <b>{h.n}개</b> / 102 · {h.rate}
+              </span>
+            </li>
           ))}
-        </div>
+        </ul>
         <p className={s.legend}>
-          <span className={s.swatch} /> 상위 5개 안에 근거 있음
-          <span className={`${s.swatch} ${s.swatchOff}`} /> 없음
+          <span className={s.swatch} /> 정답 근거가 그 순위 안에 나온 질문 수
         </p>
       </div>
     );

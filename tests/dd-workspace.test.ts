@@ -61,7 +61,7 @@ test("broad overview evidence spans every recorded project and excludes devlogs"
     assert.equal(result.scope, "portfolio");
     const entities = new Set(result.results.map((item) => item.chunk.entityId));
     assert.ok(entities.size >= 4);
-    assert.deepEqual([...entities].filter((e) => e !== "portfolio").sort(), ["armi", "claw-dev", "docent", "hangarae", "wedding"]);
+    assert.deepEqual([...entities].filter((e) => e !== "portfolio").sort(), ["armi", "claw-dev", "docent", "hangarae", "korail", "wedding"]);
     assert.equal(result.results[0].chunk.id, "profile:portfolio:projects");
     assert.ok(result.results.every((item) => item.chunk.section !== "devlog"));
   }

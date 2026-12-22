@@ -222,6 +222,7 @@ export function stripSourceScaffolding(text: string, title?: string): string {
 }
 
 const OVERVIEW_IDENTITIES: Record<string, string> = {
+  korail: "KORAIL 안전교육 영상 에이전트는 사고보고서 한 쪽을 1분 세로 안전교육 영상으로 바꾸는 AI 에이전트 서비스입니다.",
   armi: "ARMI는 환자의 음성 요청을 돌봄 흐름으로 잇는 병상 보조 AI 서비스입니다.",
   hangarae: "행가래는 재활 동작을 게임과 즉각적인 피드백으로 바꾼 AIoT 재활 시스템입니다.",
   wedding: "Wedding AI는 생성형 AI로 드레스 선택 전 비교를 돕는 가상 피팅 서비스입니다.",

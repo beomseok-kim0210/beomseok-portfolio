@@ -58,10 +58,10 @@ function HangaraeEvidence() {
       ].map(([label,detail])=><li key={label}><span>{label}</span><p>{detail}</p></li>)}</ol>
       <div className={styles.evidenceGrid}>
         <div className={styles.modelEvidence}><p className={styles.eyebrow}>MODEL EVALUATION / mAP50</p><p className={styles.metric}><span>0.872</span><span aria-hidden="true">→</span><strong>0.988</strong></p><p>YOLOv11-M 재학습 전 → 재학습 후</p><small>모델 평가 지표 · 실행 속도나 전체 시스템 정확도와 별개</small></div>
-        <div><p className={styles.eyebrow}>DEVICE & DATA PIPELINE</p><h3>Jetson Nano</h3><p>YOLO Pose + Depth → Redis → React·Three.js 피드백</p><p className={styles.evidenceDetail}>과거 프레임을 쌓지 않고 timestamp 기준 최신 좌표를 우선합니다.</p></div>
+        <div><p className={styles.eyebrow}>DEVICE & DATA PIPELINE</p><h3>Jetson Orin Nano</h3><p>YOLO Pose + Depth → Redis → React·Three.js 피드백</p><p className={styles.evidenceDetail}>과거 프레임을 쌓지 않고 timestamp 기준 최신 좌표를 우선합니다.</p></div>
         <div><p className={styles.eyebrow}>AUDITED SOURCE / 21 SLOTS</p><h3>COCO 17 + 발 관절 4</h3><p>관절별 XYZ · 유효하지 않은 값은 null</p><p className={styles.evidenceDetail}>원본 코드의 21개 슬롯을 확인했습니다. 위 관절 정렬과 깊이 시각화는 설명용이며, GIF와 동기화된 실측 기록은 아닙니다.</p></div>
       </div>
-      <p className={styles.evidenceNote}>개인 기여: YOLO Pose 발 키포인트 학습 데이터 20,507장 선별·라벨링과 모델 재학습, React·Three.js 기반 3D 재활 게임과 Pose·Depth 기반 실시간 인터랙션 구현, Blender 에셋 제작(Claude–Blender MCP 활용).</p>
+      <p className={styles.evidenceNote}>개인 기여: YOLO Pose 발 키포인트 학습 데이터 20,507장 선별·검수과 모델 재학습, React·Three.js 기반 3D 재활 게임과 Pose·Depth 기반 실시간 인터랙션 구현, Blender 에셋 제작(Claude–Blender MCP 활용).</p>
       <Link href="/projects/hangarae#trouble-01" className={styles.evidenceLink}>성과 근거: 데이터 구축과 재학습 과정 <span aria-hidden="true">↗</span></Link>
       <div className={styles.evidenceComplete}><JourneyComplete href="/projects/hangarae" cta="행가래 상세 기록 열기" sub="데이터 구축 · 재학습 · 트러블슈팅 · 기술 스택" recap={hangaraeRecap}/></div>
     </section>

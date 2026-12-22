@@ -186,7 +186,7 @@ function TroubleEvidence({ trouble }: { trouble: HangaraeTrouble }) {
       <div className="rounded-[28px] bg-[#F8FAFC] p-6 md:p-8">
         <p className="small-label text-[#15803D]">YOLOv11-M Re-training</p>
         <p className="project-caption mt-2">
-          발 이미지 66,950장 중 20,507장을 선별·라벨링 후 재학습 (전 → 후)
+          발 이미지 66,950장 중 20,507장을 선별·검수 후 재학습 (전 → 후)
         </p>
         <div className="mt-6 space-y-4">
           {(trouble.metrics ?? []).map((m) => (
@@ -281,11 +281,11 @@ function TroubleEvidence({ trouble }: { trouble: HangaraeTrouble }) {
           <div className="grid gap-4 [grid-template-columns:repeat(auto-fit,minmax(220px,1fr))]">
             <div className="rounded-[24px] border border-[#E2E8F0] bg-white p-6">
               <p className="small-label text-slate-500">Tracked Keypoints</p>
-              <p className="mt-3 text-3xl font-semibold tracking-[-0.03em] text-[#111827]">18</p>
+              <p className="mt-3 text-3xl font-semibold tracking-[-0.03em] text-[#111827]">21</p>
             </div>
             <div className="rounded-[24px] border border-[#E2E8F0] bg-white p-6">
               <p className="small-label text-slate-500">Per Frame</p>
-              <p className="mt-3 text-3xl font-semibold tracking-[-0.03em] text-[#111827]">54 Values</p>
+              <p className="mt-3 text-3xl font-semibold tracking-[-0.03em] text-[#111827]">63 Values</p>
             </div>
             <div className="rounded-[24px] border border-[#E2E8F0] bg-white p-6">
               <p className="small-label text-slate-500">State Goal</p>

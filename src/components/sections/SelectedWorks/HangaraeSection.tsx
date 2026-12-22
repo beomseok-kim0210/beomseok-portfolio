@@ -67,7 +67,7 @@ export function HangaraeSection() {
             </h3>
             <p className="body-copy mt-8 reading-width text-slate-600">
               기존 YOLOv11 모델은 주요 관절은 인식했지만 재활 동작에서 중요한
-              발가락과 발뒤꿈치 포인트를 인식하지 못했습니다. Jetson Nano에서
+              발가락과 발뒤꿈치 포인트를 인식하지 못했습니다. Jetson Orin Nano에서
               동작해야 했기 때문에 추론 속도와 경량화도 함께 고려했습니다.
             </p>
           </MotionBlock>
@@ -83,7 +83,7 @@ export function HangaraeSection() {
             </div>
             <p className="body-copy mt-10 reading-width text-slate-600">
               MMPOSE로 약 66,950장의 전신 이미지 중 20,507장의 발 데이터를
-              직접 선별하고 수동 라벨링했습니다. YOLOv11-M을 파인튜닝해
+              선별하고, 자동 라벨링 결과를 검수해 학습 데이터로 만들었습니다. YOLOv11-M을 파인튜닝해
               온디바이스 환경에서도 안정적인 동작이 가능하도록 구현했습니다.
             </p>
             <p className="mt-8 text-3xl font-semibold">{project.award}</p>

@@ -23,7 +23,7 @@ export const metadata: Metadata = {
 /** 한눈에 볼 숫자 4개. 나머지는 접힌 기록 안에 있다. */
 const GLANCE = [
   "Digital Docent Hit@5",
-  "BCOS Tests",
+  "KORAIL 무인 완성 영상",
   "행가래 mAP50 · Model Eval",
   "SSAFY Project Competition",
 ];
