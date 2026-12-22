@@ -8,9 +8,9 @@ const BARS = [
 ];
 const BRANCHES = ["텍스트 답변", "로봇 행동", "웹 검색", "기억 검색", "간호사 호출"];
 const MODELS = ["SMPL", "PIFuHD", "ICON", "ECON"];
-/** docs/rag/eval-results.json · v4 hybrid · 답이 있는 102문항 (hit1 0.676 · hit3 0.912 · hit5 0.971) */
+/** docs/rag/eval-results.json · v4 hybrid · 답이 있는 102문항 (hit1 0.667 · hit3 0.912 · hit5 0.971) */
 const HITS = [
-  { label: "1번째 근거", n: 69, rate: "67.6%" },
+  { label: "1번째 근거", n: 68, rate: "66.7%" },
   { label: "상위 3개", n: 93, rate: "91.2%" },
   { label: "상위 5개", n: 99, rate: "97.1%" },
 ];

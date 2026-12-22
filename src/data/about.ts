@@ -116,7 +116,7 @@ export const aboutJourney = [
   {
     step: "Step 08",
     year: "2026",
-    title: "KORAIL 안전교육 영상 에이전트",
+    title: "KORAIL 안전교육 영상 에이전트 · 최우수상",
     groups: [
       {
         label: "Core Skills",
@@ -252,6 +252,10 @@ export const aboutToolbox = aboutCapabilities.map((group) => ({
 }));
 
 export const aboutAwards = [
+  {
+    title: "KORAIL Work Experience Project · 최우수상",
+    description: "KORAIL 안전교육 영상 에이전트 · 한국철도공사 미래내일 일경험 최우수상",
+  },
   {
     title: "Generative AI Project · 최우수상",
     description: "Wedding Dress AI · 생성형 AI 활용 산업융합 프로젝트 최우수상",

@@ -1,8 +1,8 @@
 {
  "label": null,
- "generatedAt": "2026-12-21T12:49:15.078Z",
+ "generatedAt": "2026-12-22T11:01:18.987Z",
  "corpus": {
-  "chunks": 206
+  "chunks": 208
  },
  "dense": {
   "source": "real",
@@ -221,9 +221,9 @@
      }
     },
     "timings": {
-     "bm25Ms": 0.17,
+     "bm25Ms": 0.16,
      "denseSearchMs": 0,
-     "fusionMs": 0.12
+     "fusionMs": 0.11499999999999999
     },
     "misses": [
      {
@@ -536,9 +536,9 @@
        "armi-kws-stop-decision"
       ],
       "timings": {
-       "bm25Ms": 0.56,
+       "bm25Ms": 0.53,
        "denseSearchMs": 0,
-       "fusionMs": 1.21
+       "fusionMs": 0.97
       },
       "leakQuery": false,
       "leaked": [],
@@ -566,9 +566,9 @@
        "armi-kws-stop-decision"
       ],
       "timings": {
-       "bm25Ms": 0.3,
+       "bm25Ms": 0.31,
        "denseSearchMs": 0,
-       "fusionMs": 0.16
+       "fusionMs": 0.15
       },
       "leakQuery": false,
       "leaked": [],
@@ -596,9 +596,9 @@
        "armi-kws-stop-decision"
       ],
       "timings": {
-       "bm25Ms": 0.2,
+       "bm25Ms": 0.21,
        "denseSearchMs": 0,
-       "fusionMs": 0.49
+       "fusionMs": 0.23
       },
       "leakQuery": false,
       "leaked": [],
@@ -626,9 +626,9 @@
        "armi-kws-stop-decision"
       ],
       "timings": {
-       "bm25Ms": 0.26,
+       "bm25Ms": 0.99,
        "denseSearchMs": 0,
-       "fusionMs": 0.38
+       "fusionMs": 0.46
       },
       "leakQuery": false,
       "leaked": [],
@@ -656,9 +656,9 @@
        "armi-langgraph"
       ],
       "timings": {
-       "bm25Ms": 0.47,
+       "bm25Ms": 0.46,
        "denseSearchMs": 0,
-       "fusionMs": 0.48
+       "fusionMs": 0.5
       },
       "leakQuery": false,
       "leaked": [],
@@ -686,9 +686,9 @@
        "armi-langgraph"
       ],
       "timings": {
-       "bm25Ms": 0.3,
+       "bm25Ms": 0.27,
        "denseSearchMs": 0,
-       "fusionMs": 0.18
+       "fusionMs": 0.17
       },
       "leakQuery": false,
       "leaked": [],
@@ -718,7 +718,7 @@
       "timings": {
        "bm25Ms": 0.3,
        "denseSearchMs": 0,
-       "fusionMs": 0.21
+       "fusionMs": 0.22
       },
       "leakQuery": false,
       "leaked": [],
@@ -746,9 +746,9 @@
        "armi-kws-stop-decision"
       ],
       "timings": {
-       "bm25Ms": 0.12,
+       "bm25Ms": 0.15,
        "denseSearchMs": 0,
-       "fusionMs": 0.1
+       "fusionMs": 0.11
       },
       "leakQuery": false,
       "leaked": [],
@@ -776,7 +776,7 @@
        "dd-browser-tts-to-supertonic-lam"
       ],
       "timings": {
-       "bm25Ms": 0.06,
+       "bm25Ms": 0.07,
        "denseSearchMs": 0,
        "fusionMs": 0.15
       },
@@ -806,9 +806,9 @@
        "dd-browser-tts-to-supertonic-lam"
       ],
       "timings": {
-       "bm25Ms": 0.17,
+       "bm25Ms": 0.18,
        "denseSearchMs": 0,
-       "fusionMs": 0.13
+       "fusionMs": 0.15
       },
       "leakQuery": false,
       "leaked": [],
@@ -838,7 +838,7 @@
       "timings": {
        "bm25Ms": 0.16,
        "denseSearchMs": 0,
-       "fusionMs": 0.11
+       "fusionMs": 0.13
       },
       "leakQuery": false,
       "leaked": [],
@@ -866,9 +866,9 @@
        "dd-hybrid-rag-decision"
       ],
       "timings": {
-       "bm25Ms": 0.29,
+       "bm25Ms": 0.27,
        "denseSearchMs": 0,
-       "fusionMs": 0.24
+       "fusionMs": 0.25
       },
       "leakQuery": false,
       "leaked": [],
@@ -896,7 +896,7 @@
        "dd-single-synthesis-integrity"
       ],
       "timings": {
-       "bm25Ms": 0.25,
+       "bm25Ms": 0.23,
        "denseSearchMs": 0,
        "fusionMs": 0.16
       },
@@ -928,7 +928,7 @@
       "timings": {
        "bm25Ms": 0.11,
        "denseSearchMs": 0,
-       "fusionMs": 0.17
+       "fusionMs": 0.13
       },
       "leakQuery": false,
       "leaked": [],
@@ -956,9 +956,9 @@
        "crime-baseline-before-ai"
       ],
       "timings": {
-       "bm25Ms": 0.1,
+       "bm25Ms": 0.06,
        "denseSearchMs": 0,
-       "fusionMs": 0.11
+       "fusionMs": 0.08
       },
       "leakQuery": false,
       "leaked": [],
@@ -986,9 +986,9 @@
        "crime-ai-responsibility"
       ],
       "timings": {
-       "bm25Ms": 0.42,
+       "bm25Ms": 0.3,
        "denseSearchMs": 0,
-       "fusionMs": 0.27
+       "fusionMs": 0.22
       },
       "leakQuery": false,
       "leaked": [],
@@ -1016,9 +1016,9 @@
        "crime-llm-not-core-gate"
       ],
       "timings": {
-       "bm25Ms": 0.73,
+       "bm25Ms": 0.4,
        "denseSearchMs": 0,
-       "fusionMs": 0.21
+       "fusionMs": 0.11
       },
       "leakQuery": false,
       "leaked": [],
@@ -1048,7 +1048,7 @@
       "timings": {
        "bm25Ms": 0.05,
        "denseSearchMs": 0,
-       "fusionMs": 0.1
+       "fusionMs": 0.09
       },
       "leakQuery": false,
       "leaked": [],
@@ -1076,9 +1076,9 @@
        "crime-case-log-test-growth"
       ],
       "timings": {
-       "bm25Ms": 0.4,
+       "bm25Ms": 0.34,
        "denseSearchMs": 0,
-       "fusionMs": 0.24
+       "fusionMs": 0.23
       },
       "leakQuery": false,
       "leaked": [],
@@ -1106,9 +1106,9 @@
        "crime-onboarding-iteration"
       ],
       "timings": {
-       "bm25Ms": 0.25,
+       "bm25Ms": 0.21,
        "denseSearchMs": 0,
-       "fusionMs": 0.23
+       "fusionMs": 0.22
       },
       "leakQuery": false,
       "leaked": [],
@@ -1138,7 +1138,7 @@
       "timings": {
        "bm25Ms": 0.13,
        "denseSearchMs": 0,
-       "fusionMs": 0.14
+       "fusionMs": 0.13
       },
       "leakQuery": false,
       "leaked": [],
@@ -1166,7 +1166,7 @@
        "crime-case-log-test-growth"
       ],
       "timings": {
-       "bm25Ms": 0.24,
+       "bm25Ms": 0.79,
        "denseSearchMs": 0,
        "fusionMs": 0.16
       },
@@ -1196,9 +1196,9 @@
        "bcos-current-status"
       ],
       "timings": {
-       "bm25Ms": 0.48,
+       "bm25Ms": 0.04,
        "denseSearchMs": 0,
-       "fusionMs": 0.1
+       "fusionMs": 0.09
       },
       "leakQuery": false,
       "leaked": [],
@@ -1226,7 +1226,7 @@
        "bcos-current-status"
       ],
       "timings": {
-       "bm25Ms": 0.15,
+       "bm25Ms": 0.13,
        "denseSearchMs": 0,
        "fusionMs": 0.12
       },
@@ -1256,7 +1256,7 @@
        "bcos-current-status"
       ],
       "timings": {
-       "bm25Ms": 0.14,
+       "bm25Ms": 0.13,
        "denseSearchMs": 0,
        "fusionMs": 0.11
       },
@@ -1286,9 +1286,9 @@
        "bcos-memory-principle"
       ],
       "timings": {
-       "bm25Ms": 0.24,
+       "bm25Ms": 0.23,
        "denseSearchMs": 0,
-       "fusionMs": 0.18
+       "fusionMs": 0.17
       },
       "leakQuery": false,
       "leaked": [],
@@ -1316,7 +1316,7 @@
        "bcos-event-driven-lifecycle"
       ],
       "timings": {
-       "bm25Ms": 0.19,
+       "bm25Ms": 0.17,
        "denseSearchMs": 0,
        "fusionMs": 0.09
       },
@@ -1346,9 +1346,9 @@
        "bcos-task-centric-vs-agent-centric"
       ],
       "timings": {
-       "bm25Ms": 0.22,
+       "bm25Ms": 0.38,
        "denseSearchMs": 0,
-       "fusionMs": 0.2
+       "fusionMs": 0.29
       },
       "leakQuery": false,
       "leaked": [],
@@ -1376,9 +1376,9 @@
        "bcos-subscription-cost-rationale"
       ],
       "timings": {
-       "bm25Ms": 0.2,
+       "bm25Ms": 0.24,
        "denseSearchMs": 0,
-       "fusionMs": 0.16
+       "fusionMs": 0.18
       },
       "leakQuery": false,
       "leaked": [],
@@ -1406,9 +1406,9 @@
        "bcos-artifact-ownership"
       ],
       "timings": {
-       "bm25Ms": 0.16,
+       "bm25Ms": 0.19,
        "denseSearchMs": 0,
-       "fusionMs": 0.23
+       "fusionMs": 0.1
       },
       "leakQuery": false,
       "leaked": [],
@@ -1438,7 +1438,7 @@
       "timings": {
        "bm25Ms": 0.05,
        "denseSearchMs": 0,
-       "fusionMs": 0.07
+       "fusionMs": 0.06
       },
       "leakQuery": false,
       "leaked": [],
@@ -1466,9 +1466,9 @@
        "claw-orchestration"
       ],
       "timings": {
-       "bm25Ms": 0.15,
+       "bm25Ms": 0.12,
        "denseSearchMs": 0,
-       "fusionMs": 0.13
+       "fusionMs": 0.14
       },
       "leakQuery": false,
       "leaked": [],
@@ -1496,7 +1496,7 @@
        "claw-orchestration"
       ],
       "timings": {
-       "bm25Ms": 0.26,
+       "bm25Ms": 0.22,
        "denseSearchMs": 0,
        "fusionMs": 0.14
       },
@@ -1526,7 +1526,7 @@
        "claw-to-bcos-evolution"
       ],
       "timings": {
-       "bm25Ms": 0.24,
+       "bm25Ms": 0.22,
        "denseSearchMs": 0,
        "fusionMs": 0.16
       },
@@ -1588,7 +1588,7 @@
       "timings": {
        "bm25Ms": 0.17,
        "denseSearchMs": 0,
-       "fusionMs": 0.16
+       "fusionMs": 0.17
       },
       "leakQuery": false,
       "leaked": [],
@@ -1616,7 +1616,7 @@
        "claw-test-infra-added"
       ],
       "timings": {
-       "bm25Ms": 0.23,
+       "bm25Ms": 0.24,
        "denseSearchMs": 0,
        "fusionMs": 0.13
       },
@@ -1648,7 +1648,7 @@
       "timings": {
        "bm25Ms": 0.16,
        "denseSearchMs": 0,
-       "fusionMs": 0.1
+       "fusionMs": 0.11
       },
       "leakQuery": false,
       "leaked": [],
@@ -1678,7 +1678,7 @@
       "timings": {
        "bm25Ms": 0.04,
        "denseSearchMs": 0,
-       "fusionMs": 0.12
+       "fusionMs": 0.06
       },
       "leakQuery": false,
       "leaked": [],
@@ -1706,7 +1706,7 @@
        "hangarae-role"
       ],
       "timings": {
-       "bm25Ms": 0.23,
+       "bm25Ms": 0.24,
        "denseSearchMs": 0,
        "fusionMs": 0.1
       },
@@ -1768,7 +1768,7 @@
       "timings": {
        "bm25Ms": 0.19,
        "denseSearchMs": 0,
-       "fusionMs": 0.06
+       "fusionMs": 0.07
       },
       "leakQuery": false,
       "leaked": [],
@@ -1856,7 +1856,7 @@
        "hangarae-latest-coordinate-policy"
       ],
       "timings": {
-       "bm25Ms": 0.17,
+       "bm25Ms": 0.18,
        "denseSearchMs": 0,
        "fusionMs": 0.07
       },
@@ -1886,9 +1886,9 @@
        "hangarae-yolo-depth-role-split"
       ],
       "timings": {
-       "bm25Ms": 0.33,
+       "bm25Ms": 0.19,
        "denseSearchMs": 0,
-       "fusionMs": 0.09
+       "fusionMs": 0.07
       },
       "leakQuery": false,
       "leaked": [],
@@ -1916,9 +1916,9 @@
        "hangarae-feedback-trust-principle"
       ],
       "timings": {
-       "bm25Ms": 0.28,
+       "bm25Ms": 0.22,
        "denseSearchMs": 0,
-       "fusionMs": 0.11
+       "fusionMs": 0.1
       },
       "leakQuery": false,
       "leaked": [],
@@ -1946,9 +1946,9 @@
        "wedding-icon-environment-failure"
       ],
       "timings": {
-       "bm25Ms": 0.06,
+       "bm25Ms": 0.05,
        "denseSearchMs": 0,
-       "fusionMs": 0.06
+       "fusionMs": 0.05
       },
       "leakQuery": false,
       "leaked": [],
@@ -1976,9 +1976,9 @@
        "wedding-role"
       ],
       "timings": {
-       "bm25Ms": 0.2,
+       "bm25Ms": 0.16,
        "denseSearchMs": 0,
-       "fusionMs": 0.09
+       "fusionMs": 0.08
       },
       "leakQuery": false,
       "leaked": [],
@@ -2006,9 +2006,9 @@
        "wedding-research-scale"
       ],
       "timings": {
-       "bm25Ms": 0.16,
+       "bm25Ms": 0.12,
        "denseSearchMs": 0,
-       "fusionMs": 0.1
+       "fusionMs": 0.09
       },
       "leakQuery": false,
       "leaked": [],
@@ -2036,9 +2036,9 @@
        "wedding-pifuhd-rejection"
       ],
       "timings": {
-       "bm25Ms": 0.07,
+       "bm25Ms": 0.06,
        "denseSearchMs": 0,
-       "fusionMs": 0.07
+       "fusionMs": 0.05
       },
       "leakQuery": false,
       "leaked": [],
@@ -2066,9 +2066,9 @@
        "wedding-model-evaluation"
       ],
       "timings": {
-       "bm25Ms": 0.22,
+       "bm25Ms": 0.1,
        "denseSearchMs": 0,
-       "fusionMs": 0.27
+       "fusionMs": 0.08
       },
       "leakQuery": false,
       "leaked": [],
@@ -2096,9 +2096,9 @@
        "wedding-econ-partial-success"
       ],
       "timings": {
-       "bm25Ms": 0.15,
+       "bm25Ms": 0.08,
        "denseSearchMs": 0,
-       "fusionMs": 0.11
+       "fusionMs": 0.09
       },
       "leakQuery": false,
       "leaked": [],
@@ -2126,9 +2126,9 @@
        "wedding-role"
       ],
       "timings": {
-       "bm25Ms": 0.22,
+       "bm25Ms": 0.16,
        "denseSearchMs": 0,
-       "fusionMs": 0.12
+       "fusionMs": 0.08
       },
       "leakQuery": false,
       "leaked": [],
@@ -2158,7 +2158,7 @@
       "timings": {
        "bm25Ms": 0.1,
        "denseSearchMs": 0,
-       "fusionMs": 0.14
+       "fusionMs": 0.13
       },
       "leakQuery": false,
       "leaked": [],
@@ -2188,7 +2188,7 @@
       "timings": {
        "bm25Ms": 0.12,
        "denseSearchMs": 0,
-       "fusionMs": 0.13
+       "fusionMs": 0.11
       },
       "leakQuery": false,
       "leaked": [],
@@ -2216,7 +2216,7 @@
        "wedding-icon-environment-failure"
       ],
       "timings": {
-       "bm25Ms": 0.14,
+       "bm25Ms": 0.16,
        "denseSearchMs": 0,
        "fusionMs": 0.11
       },
@@ -2248,7 +2248,7 @@
       "timings": {
        "bm25Ms": 0.11,
        "denseSearchMs": 0,
-       "fusionMs": 0.15
+       "fusionMs": 0.17
       },
       "leakQuery": false,
       "leaked": [],
@@ -2278,7 +2278,7 @@
       "timings": {
        "bm25Ms": 0.11,
        "denseSearchMs": 0,
-       "fusionMs": 0.23
+       "fusionMs": 0.2
       },
       "leakQuery": false,
       "leaked": [],
@@ -2306,7 +2306,7 @@
        "portfolio-site-navigation"
       ],
       "timings": {
-       "bm25Ms": 0.12,
+       "bm25Ms": 0.1,
        "denseSearchMs": 0,
        "fusionMs": 0.11
       },
@@ -2338,7 +2338,7 @@
       "timings": {
        "bm25Ms": 0.18,
        "denseSearchMs": 0,
-       "fusionMs": 0.11
+       "fusionMs": 0.12
       },
       "leakQuery": false,
       "leaked": [],
@@ -2368,7 +2368,7 @@
       "timings": {
        "bm25Ms": 0.09,
        "denseSearchMs": 0,
-       "fusionMs": 0.08
+       "fusionMs": 0.1
       },
       "leakQuery": false,
       "leaked": [],
@@ -2396,9 +2396,9 @@
        "portfolio-readme-media-drift"
       ],
       "timings": {
-       "bm25Ms": 0.58,
+       "bm25Ms": 0.23,
        "denseSearchMs": 0,
-       "fusionMs": 0.15
+       "fusionMs": 0.12
       },
       "leakQuery": false,
       "leaked": [],
@@ -2426,7 +2426,7 @@
        "hangarae-technology-stack"
       ],
       "timings": {
-       "bm25Ms": 0.1,
+       "bm25Ms": 0.09,
        "denseSearchMs": 0,
        "fusionMs": 0.07
       },
@@ -2456,9 +2456,9 @@
        "armi-kws-stop-decision"
       ],
       "timings": {
-       "bm25Ms": 0.1,
+       "bm25Ms": 0.09,
        "denseSearchMs": 0,
-       "fusionMs": 0.07
+       "fusionMs": 0.06
       },
       "leakQuery": false,
       "leaked": [],
@@ -2486,9 +2486,9 @@
        "armi-kws-stop-decision"
       ],
       "timings": {
-       "bm25Ms": 0.05,
+       "bm25Ms": 0.07,
        "denseSearchMs": 0,
-       "fusionMs": 0.11
+       "fusionMs": 0.15
       },
       "leakQuery": false,
       "leaked": [],
@@ -2516,9 +2516,9 @@
        "wedding-icon-environment-failure"
       ],
       "timings": {
-       "bm25Ms": 0.12,
+       "bm25Ms": 0.14,
        "denseSearchMs": 0,
-       "fusionMs": 0.06
+       "fusionMs": 0.11
       },
       "leakQuery": false,
       "leaked": [],
@@ -2546,9 +2546,9 @@
        "hangarae-model-improvement-metrics"
       ],
       "timings": {
-       "bm25Ms": 0.13,
+       "bm25Ms": 0.14,
        "denseSearchMs": 0,
-       "fusionMs": 0.08
+       "fusionMs": 0.09
       },
       "leakQuery": false,
       "leaked": [],
@@ -2576,7 +2576,7 @@
        "bcos-current-status"
       ],
       "timings": {
-       "bm25Ms": 0.12,
+       "bm25Ms": 0.13,
        "denseSearchMs": 0,
        "fusionMs": 0.12
       },
@@ -2606,9 +2606,9 @@
        "crime-baseline-before-ai"
       ],
       "timings": {
-       "bm25Ms": 0.07,
+       "bm25Ms": 0.08,
        "denseSearchMs": 0,
-       "fusionMs": 0.06
+       "fusionMs": 0.07
       },
       "leakQuery": false,
       "leaked": [],
@@ -2636,7 +2636,7 @@
        "claw-real-tool-verification"
       ],
       "timings": {
-       "bm25Ms": 0.11,
+       "bm25Ms": 0.12,
        "denseSearchMs": 0,
        "fusionMs": 0.12
       },
@@ -2696,7 +2696,7 @@
        "bcos-future-benchmark"
       ],
       "timings": {
-       "bm25Ms": 0.13,
+       "bm25Ms": 0.14,
        "denseSearchMs": 0,
        "fusionMs": 0.1
       },
@@ -2728,7 +2728,7 @@
       "timings": {
        "bm25Ms": 0.18,
        "denseSearchMs": 0,
-       "fusionMs": 0.11
+       "fusionMs": 0.12
       },
       "leakQuery": false,
       "leaked": [],
@@ -2782,8 +2782,8 @@
        "profile-focus",
        "profile-public-summary",
        "profile:portfolio:projects",
-       "wedding-award",
-       "wedding-overview"
+       "profile-awards",
+       "wedding-award"
       ],
       "timings": {
        "bm25Ms": 0.08,
@@ -2876,7 +2876,7 @@
        "crime-v1-evidence"
       ],
       "timings": {
-       "bm25Ms": 0.15,
+       "bm25Ms": 0.16,
        "denseSearchMs": 0,
        "fusionMs": 0.1
       },
@@ -2936,7 +2936,7 @@
        "crime-ai-natural-language-boundary"
       ],
       "timings": {
-       "bm25Ms": 0.14,
+       "bm25Ms": 0.15,
        "denseSearchMs": 0,
        "fusionMs": 0.1
       },
@@ -2968,7 +2968,7 @@
       "timings": {
        "bm25Ms": 0.18,
        "denseSearchMs": 0,
-       "fusionMs": 0.13
+       "fusionMs": 0.11
       },
       "leakQuery": false,
       "leaked": [],
@@ -2996,9 +2996,9 @@
        "dd-grounding-contract"
       ],
       "timings": {
-       "bm25Ms": 0.29,
+       "bm25Ms": 0.13,
        "denseSearchMs": 0,
-       "fusionMs": 0.22
+       "fusionMs": 0.14
       },
       "leakQuery": false,
       "leaked": [],
@@ -3026,9 +3026,9 @@
        "dd-production-deployment-checkpoint"
       ],
       "timings": {
-       "bm25Ms": 0.23,
+       "bm25Ms": 0.17,
        "denseSearchMs": 0,
-       "fusionMs": 0.13
+       "fusionMs": 0.11
       },
       "leakQuery": false,
       "leaked": [],
@@ -3056,7 +3056,7 @@
        "dd-rag-bm25-baseline"
       ],
       "timings": {
-       "bm25Ms": 0.19,
+       "bm25Ms": 0.17,
        "denseSearchMs": 0,
        "fusionMs": 0.09
       },
@@ -3086,7 +3086,7 @@
        "dd-hybrid-rag-experimental-phase"
       ],
       "timings": {
-       "bm25Ms": 0.22,
+       "bm25Ms": 0.2,
        "denseSearchMs": 0,
        "fusionMs": 0.11
       },
@@ -3178,7 +3178,7 @@
       "timings": {
        "bm25Ms": 0.16,
        "denseSearchMs": 0,
-       "fusionMs": 0.17
+       "fusionMs": 0.2
       },
       "leakQuery": false,
       "leaked": [],
@@ -3206,9 +3206,9 @@
        "bcos-frozen-task-amendment"
       ],
       "timings": {
-       "bm25Ms": 0.19,
+       "bm25Ms": 0.17,
        "denseSearchMs": 0,
-       "fusionMs": 0.13
+       "fusionMs": 0.1
       },
       "leakQuery": false,
       "leaked": [],
@@ -3236,9 +3236,9 @@
        "bcos-artifact-ownership"
       ],
       "timings": {
-       "bm25Ms": 0.3,
+       "bm25Ms": 0.24,
        "denseSearchMs": 0,
-       "fusionMs": 0.16
+       "fusionMs": 0.13
       },
       "leakQuery": false,
       "leaked": [],
@@ -3266,7 +3266,7 @@
        "bcos-future-benchmark"
       ],
       "timings": {
-       "bm25Ms": 0.2,
+       "bm25Ms": 0.14,
        "denseSearchMs": 0,
        "fusionMs": 0.12
       },
@@ -3296,7 +3296,7 @@
        "armi-kws-stop-decision"
       ],
       "timings": {
-       "bm25Ms": 0.08,
+       "bm25Ms": 0.06,
        "denseSearchMs": 0,
        "fusionMs": 0.07
       },
@@ -3326,9 +3326,9 @@
        "armi-kws-stop-decision"
       ],
       "timings": {
-       "bm25Ms": 0.13,
+       "bm25Ms": 0.12,
        "denseSearchMs": 0,
-       "fusionMs": 0.09
+       "fusionMs": 0.1
       },
       "leakQuery": false,
       "leaked": [],
@@ -3416,9 +3416,9 @@
        "claw-real-tool-verification"
       ],
       "timings": {
-       "bm25Ms": 0.15,
+       "bm25Ms": 0.12,
        "denseSearchMs": 0,
-       "fusionMs": 0.18
+       "fusionMs": 0.16
       },
       "leakQuery": false,
       "leaked": [],
@@ -3448,7 +3448,7 @@
       "timings": {
        "bm25Ms": 0.17,
        "denseSearchMs": 0,
-       "fusionMs": 0.09
+       "fusionMs": 0.08
       },
       "leakQuery": false,
       "leaked": [],
@@ -3476,9 +3476,9 @@
        "bcos-current-status"
       ],
       "timings": {
-       "bm25Ms": 0.2,
+       "bm25Ms": 0.19,
        "denseSearchMs": 0,
-       "fusionMs": 0.15
+       "fusionMs": 0.14
       },
       "leakQuery": false,
       "leaked": [],
@@ -3506,9 +3506,9 @@
        "hangarae-model-metrics"
       ],
       "timings": {
-       "bm25Ms": 0.15,
+       "bm25Ms": 0.14,
        "denseSearchMs": 0,
-       "fusionMs": 0.18
+       "fusionMs": 0.48
       },
       "leakQuery": false,
       "leaked": [],
@@ -3538,7 +3538,7 @@
       "timings": {
        "bm25Ms": 0.23,
        "denseSearchMs": 0,
-       "fusionMs": 0.11
+       "fusionMs": 0.12
       },
       "leakQuery": false,
       "leaked": [],
@@ -3566,9 +3566,9 @@
        "hangarae-personalized-rehab-target"
       ],
       "timings": {
-       "bm25Ms": 0.34,
+       "bm25Ms": 0.37,
        "denseSearchMs": 0,
-       "fusionMs": 0.15
+       "fusionMs": 0.16
       },
       "leakQuery": false,
       "leaked": [],
@@ -3598,7 +3598,7 @@
       "timings": {
        "bm25Ms": 0.15,
        "denseSearchMs": 0,
-       "fusionMs": 0.1
+       "fusionMs": 0.11
       },
       "leakQuery": false,
       "leaked": [],
@@ -3626,9 +3626,9 @@
        "wedding-human-vs-garment-reconstruction"
       ],
       "timings": {
-       "bm25Ms": 0.22,
+       "bm25Ms": 0.19,
        "denseSearchMs": 0,
-       "fusionMs": 0.14
+       "fusionMs": 0.17
       },
       "leakQuery": false,
       "leaked": [],
@@ -3658,7 +3658,7 @@
       "timings": {
        "bm25Ms": 0.21,
        "denseSearchMs": 0,
-       "fusionMs": 0.08
+       "fusionMs": 0.11
       },
       "leakQuery": false,
       "leaked": [],
@@ -3716,9 +3716,9 @@
        "crime-ai-natural-language-boundary"
       ],
       "timings": {
-       "bm25Ms": 0.19,
+       "bm25Ms": 0.14,
        "denseSearchMs": 0,
-       "fusionMs": 0.21
+       "fusionMs": 0.19
       },
       "leakQuery": false,
       "leaked": [],
@@ -3746,9 +3746,9 @@
        "crime-luna-runtime-smoke"
       ],
       "timings": {
-       "bm25Ms": 0.24,
+       "bm25Ms": 0.21,
        "denseSearchMs": 0,
-       "fusionMs": 0.19
+       "fusionMs": 0.18
       },
       "leakQuery": false,
       "leaked": [],
@@ -3776,9 +3776,9 @@
        "crime-v2-plan"
       ],
       "timings": {
-       "bm25Ms": 0.25,
+       "bm25Ms": 0.19,
        "denseSearchMs": 0,
-       "fusionMs": 0.3
+       "fusionMs": 0.16
       },
       "leakQuery": false,
       "leaked": [],
@@ -3803,12 +3803,12 @@
        "profile-focus",
        "profile-public-summary",
        "claw-fixed-discussion-failure",
-       "crime-interrogation-scarcity-cost"
+       "profile-awards"
       ],
       "timings": {
-       "bm25Ms": 0.18,
+       "bm25Ms": 0.13,
        "denseSearchMs": 0,
-       "fusionMs": 0.15
+       "fusionMs": 0.11
       },
       "leakQuery": false,
       "leaked": [],
@@ -3836,9 +3836,9 @@
        "profile-focus"
       ],
       "timings": {
-       "bm25Ms": 0.13,
+       "bm25Ms": 0.11,
        "denseSearchMs": 0,
-       "fusionMs": 0.14
+       "fusionMs": 0.12
       },
       "leakQuery": false,
       "leaked": [],
@@ -3866,9 +3866,9 @@
        "claw-fixed-discussion-failure"
       ],
       "timings": {
-       "bm25Ms": 0.17,
+       "bm25Ms": 0.13,
        "denseSearchMs": 0,
-       "fusionMs": 0.16
+       "fusionMs": 0.14
       },
       "leakQuery": false,
       "leaked": [],
@@ -4087,8 +4087,8 @@
     },
     "timings": {
      "bm25Ms": 0.04,
-     "denseSearchMs": 0.79,
-     "fusionMs": 0.13
+     "denseSearchMs": 0.785,
+     "fusionMs": 0.11
     },
     "misses": [
      {
@@ -4354,8 +4354,8 @@
       ],
       "timings": {
        "bm25Ms": 0.03,
-       "denseSearchMs": 1.5,
-       "fusionMs": 0.27
+       "denseSearchMs": 1.31,
+       "fusionMs": 0.23
       },
       "leakQuery": false,
       "leaked": [],
@@ -4384,8 +4384,8 @@
       ],
       "timings": {
        "bm25Ms": 0.03,
-       "denseSearchMs": 0.73,
-       "fusionMs": 0.17
+       "denseSearchMs": 0.9,
+       "fusionMs": 0.16
       },
       "leakQuery": false,
       "leaked": [],
@@ -4414,7 +4414,7 @@
       ],
       "timings": {
        "bm25Ms": 0.03,
-       "denseSearchMs": 0.53,
+       "denseSearchMs": 0.51,
        "fusionMs": 0.18
       },
       "leakQuery": false,
@@ -4474,8 +4474,8 @@
       ],
       "timings": {
        "bm25Ms": 0.04,
-       "denseSearchMs": 1.59,
-       "fusionMs": 0.24
+       "denseSearchMs": 1.57,
+       "fusionMs": 0.22
       },
       "leakQuery": false,
       "leaked": [],
@@ -4504,7 +4504,7 @@
       ],
       "timings": {
        "bm25Ms": 0.04,
-       "denseSearchMs": 1.59,
+       "denseSearchMs": 1.58,
        "fusionMs": 0.17
       },
       "leakQuery": false,
@@ -4563,9 +4563,9 @@
        "armi-agent-routing"
       ],
       "timings": {
-       "bm25Ms": 0.05,
-       "denseSearchMs": 0.99,
-       "fusionMs": 0.2
+       "bm25Ms": 0.06,
+       "denseSearchMs": 0.82,
+       "fusionMs": 0.11
       },
       "leakQuery": false,
       "leaked": [],
@@ -4593,9 +4593,9 @@
        "dd-origin"
       ],
       "timings": {
-       "bm25Ms": 0.05,
-       "denseSearchMs": 0.82,
-       "fusionMs": 0.13
+       "bm25Ms": 0.04,
+       "denseSearchMs": 0.81,
+       "fusionMs": 0.11
       },
       "leakQuery": false,
       "leaked": [],
@@ -4625,7 +4625,7 @@
       "timings": {
        "bm25Ms": 0.02,
        "denseSearchMs": 0.79,
-       "fusionMs": 0.16
+       "fusionMs": 0.15
       },
       "leakQuery": false,
       "leaked": [],
@@ -4654,7 +4654,7 @@
       ],
       "timings": {
        "bm25Ms": 0.02,
-       "denseSearchMs": 0.8,
+       "denseSearchMs": 0.79,
        "fusionMs": 0.12
       },
       "leakQuery": false,
@@ -4684,8 +4684,8 @@
       ],
       "timings": {
        "bm25Ms": 0.03,
-       "denseSearchMs": 0.8,
-       "fusionMs": 0.15
+       "denseSearchMs": 0.79,
+       "fusionMs": 0.12
       },
       "leakQuery": false,
       "leaked": [],
@@ -4744,8 +4744,8 @@
       ],
       "timings": {
        "bm25Ms": 0.02,
-       "denseSearchMs": 0.83,
-       "fusionMs": 0.17
+       "denseSearchMs": 0.79,
+       "fusionMs": 0.14
       },
       "leakQuery": false,
       "leaked": [],
@@ -4774,8 +4774,8 @@
       ],
       "timings": {
        "bm25Ms": 0.04,
-       "denseSearchMs": 0.79,
-       "fusionMs": 0.12
+       "denseSearchMs": 0.78,
+       "fusionMs": 0.1
       },
       "leakQuery": false,
       "leaked": [],
@@ -4834,8 +4834,8 @@
       ],
       "timings": {
        "bm25Ms": 0.05,
-       "denseSearchMs": 0.77,
-       "fusionMs": 0.11
+       "denseSearchMs": 0.78,
+       "fusionMs": 0.1
       },
       "leakQuery": false,
       "leaked": [],
@@ -4864,8 +4864,8 @@
       ],
       "timings": {
        "bm25Ms": 0.01,
-       "denseSearchMs": 0.86,
-       "fusionMs": 0.15
+       "denseSearchMs": 0.78,
+       "fusionMs": 0.22
       },
       "leakQuery": false,
       "leaked": [],
@@ -4893,8 +4893,8 @@
        "crime-deterministic-progression"
       ],
       "timings": {
-       "bm25Ms": 0.06,
-       "denseSearchMs": 0.79,
+       "bm25Ms": 0.07,
+       "denseSearchMs": 0.8,
        "fusionMs": 0.11
       },
       "leakQuery": false,
@@ -4924,7 +4924,7 @@
       ],
       "timings": {
        "bm25Ms": 0.05,
-       "denseSearchMs": 0.78,
+       "denseSearchMs": 0.79,
        "fusionMs": 0.14
       },
       "leakQuery": false,
@@ -4954,8 +4954,8 @@
       ],
       "timings": {
        "bm25Ms": 0.02,
-       "denseSearchMs": 0.87,
-       "fusionMs": 0.12
+       "denseSearchMs": 0.79,
+       "fusionMs": 0.11
       },
       "leakQuery": false,
       "leaked": [],
@@ -4985,7 +4985,7 @@
       "timings": {
        "bm25Ms": 0.05,
        "denseSearchMs": 0.79,
-       "fusionMs": 0.11
+       "fusionMs": 0.1
       },
       "leakQuery": false,
       "leaked": [],
@@ -5014,8 +5014,8 @@
       ],
       "timings": {
        "bm25Ms": 0.03,
-       "denseSearchMs": 0.79,
-       "fusionMs": 0.11
+       "denseSearchMs": 0.78,
+       "fusionMs": 0.1
       },
       "leakQuery": false,
       "leaked": [],
@@ -5044,8 +5044,8 @@
       ],
       "timings": {
        "bm25Ms": 0.03,
-       "denseSearchMs": 0.85,
-       "fusionMs": 0.13
+       "denseSearchMs": 0.78,
+       "fusionMs": 0.1
       },
       "leakQuery": false,
       "leaked": [],
@@ -5073,9 +5073,9 @@
        "bcos-no-self-approval"
       ],
       "timings": {
-       "bm25Ms": 0.06,
-       "denseSearchMs": 0.79,
-       "fusionMs": 0.13
+       "bm25Ms": 0.05,
+       "denseSearchMs": 0.78,
+       "fusionMs": 0.12
       },
       "leakQuery": false,
       "leaked": [],
@@ -5103,9 +5103,9 @@
        "bcos-task-centric-vs-agent-centric"
       ],
       "timings": {
-       "bm25Ms": 0.05,
+       "bm25Ms": 0.04,
        "denseSearchMs": 0.78,
-       "fusionMs": 0.11
+       "fusionMs": 0.1
       },
       "leakQuery": false,
       "leaked": [],
@@ -5134,8 +5134,8 @@
       ],
       "timings": {
        "bm25Ms": 0.04,
-       "denseSearchMs": 0.78,
-       "fusionMs": 0.11
+       "denseSearchMs": 0.79,
+       "fusionMs": 0.1
       },
       "leakQuery": false,
       "leaked": [],
@@ -5163,9 +5163,9 @@
        "bcos-no-self-approval"
       ],
       "timings": {
-       "bm25Ms": 0.04,
-       "denseSearchMs": 0.78,
-       "fusionMs": 0.11
+       "bm25Ms": 0.05,
+       "denseSearchMs": 0.79,
+       "fusionMs": 0.1
       },
       "leakQuery": false,
       "leaked": [],
@@ -5194,8 +5194,8 @@
       ],
       "timings": {
        "bm25Ms": 0.04,
-       "denseSearchMs": 0.78,
-       "fusionMs": 0.11
+       "denseSearchMs": 0.79,
+       "fusionMs": 0.1
       },
       "leakQuery": false,
       "leaked": [],
@@ -5224,8 +5224,8 @@
       ],
       "timings": {
        "bm25Ms": 0.03,
-       "denseSearchMs": 0.78,
-       "fusionMs": 0.17
+       "denseSearchMs": 0.79,
+       "fusionMs": 0.1
       },
       "leakQuery": false,
       "leaked": [],
@@ -5253,9 +5253,9 @@
        "claw-single-llm-failure-motivation"
       ],
       "timings": {
-       "bm25Ms": 0.04,
-       "denseSearchMs": 0.83,
-       "fusionMs": 0.13
+       "bm25Ms": 0.03,
+       "denseSearchMs": 0.78,
+       "fusionMs": 0.1
       },
       "leakQuery": false,
       "leaked": [],
@@ -5283,9 +5283,9 @@
        "claw-clarification-boundary"
       ],
       "timings": {
-       "bm25Ms": 0.04,
-       "denseSearchMs": 0.79,
-       "fusionMs": 0.15
+       "bm25Ms": 0.03,
+       "denseSearchMs": 0.78,
+       "fusionMs": 0.45
       },
       "leakQuery": false,
       "leaked": [],
@@ -5314,8 +5314,8 @@
       ],
       "timings": {
        "bm25Ms": 0.05,
-       "denseSearchMs": 0.79,
-       "fusionMs": 0.11
+       "denseSearchMs": 0.84,
+       "fusionMs": 0.14
       },
       "leakQuery": false,
       "leaked": [],
@@ -5344,8 +5344,8 @@
       ],
       "timings": {
        "bm25Ms": 0.05,
-       "denseSearchMs": 0.92,
-       "fusionMs": 0.11
+       "denseSearchMs": 0.88,
+       "fusionMs": 0.12
       },
       "leakQuery": false,
       "leaked": [],
@@ -5374,8 +5374,8 @@
       ],
       "timings": {
        "bm25Ms": 0.02,
-       "denseSearchMs": 1.12,
-       "fusionMs": 0.15
+       "denseSearchMs": 0.8,
+       "fusionMs": 0.11
       },
       "leakQuery": false,
       "leaked": [],
@@ -5403,9 +5403,9 @@
        "claw-six-role-boundaries"
       ],
       "timings": {
-       "bm25Ms": 0.05,
-       "denseSearchMs": 0.8,
-       "fusionMs": 0.66
+       "bm25Ms": 0.04,
+       "denseSearchMs": 0.79,
+       "fusionMs": 0.1
       },
       "leakQuery": false,
       "leaked": [],
@@ -5433,9 +5433,9 @@
        "claw-zod-regeneration"
       ],
       "timings": {
-       "bm25Ms": 0.05,
-       "denseSearchMs": 0.81,
-       "fusionMs": 0.13
+       "bm25Ms": 0.04,
+       "denseSearchMs": 0.79,
+       "fusionMs": 0.1
       },
       "leakQuery": false,
       "leaked": [],
@@ -5464,8 +5464,8 @@
       ],
       "timings": {
        "bm25Ms": 0.04,
-       "denseSearchMs": 0.81,
-       "fusionMs": 0.18
+       "denseSearchMs": 0.78,
+       "fusionMs": 0.1
       },
       "leakQuery": false,
       "leaked": [],
@@ -5493,9 +5493,9 @@
        "hangarae-latest-coordinate-policy"
       ],
       "timings": {
-       "bm25Ms": 0.03,
-       "denseSearchMs": 0.85,
-       "fusionMs": 0.14
+       "bm25Ms": 0.02,
+       "denseSearchMs": 0.79,
+       "fusionMs": 0.1
       },
       "leakQuery": false,
       "leaked": [],
@@ -5523,9 +5523,9 @@
        "hangarae-technology-stack"
       ],
       "timings": {
-       "bm25Ms": 0.05,
-       "denseSearchMs": 0.8,
-       "fusionMs": 0.13
+       "bm25Ms": 0.04,
+       "denseSearchMs": 0.79,
+       "fusionMs": 0.1
       },
       "leakQuery": false,
       "leaked": [],
@@ -5554,8 +5554,8 @@
       ],
       "timings": {
        "bm25Ms": 0.03,
-       "denseSearchMs": 0.8,
-       "fusionMs": 0.14
+       "denseSearchMs": 0.79,
+       "fusionMs": 0.1
       },
       "leakQuery": false,
       "leaked": [],
@@ -5584,8 +5584,8 @@
       ],
       "timings": {
        "bm25Ms": 0.04,
-       "denseSearchMs": 0.82,
-       "fusionMs": 0.14
+       "denseSearchMs": 0.78,
+       "fusionMs": 0.1
       },
       "leakQuery": false,
       "leaked": [],
@@ -5614,8 +5614,8 @@
       ],
       "timings": {
        "bm25Ms": 0.04,
-       "denseSearchMs": 0.8,
-       "fusionMs": 0.13
+       "denseSearchMs": 0.85,
+       "fusionMs": 0.1
       },
       "leakQuery": false,
       "leaked": [],
@@ -5644,8 +5644,8 @@
       ],
       "timings": {
        "bm25Ms": 0.04,
-       "denseSearchMs": 0.8,
-       "fusionMs": 0.13
+       "denseSearchMs": 0.78,
+       "fusionMs": 0.1
       },
       "leakQuery": false,
       "leaked": [],
@@ -5674,8 +5674,8 @@
       ],
       "timings": {
        "bm25Ms": 0.04,
-       "denseSearchMs": 0.91,
-       "fusionMs": 0.14
+       "denseSearchMs": 0.79,
+       "fusionMs": 0.1
       },
       "leakQuery": false,
       "leaked": [],
@@ -5705,7 +5705,7 @@
       "timings": {
        "bm25Ms": 0.04,
        "denseSearchMs": 0.79,
-       "fusionMs": 0.09
+       "fusionMs": 0.1
       },
       "leakQuery": false,
       "leaked": [],
@@ -5733,9 +5733,9 @@
        "hangarae-gamification"
       ],
       "timings": {
-       "bm25Ms": 0.04,
-       "denseSearchMs": 0.82,
-       "fusionMs": 0.1
+       "bm25Ms": 0.05,
+       "denseSearchMs": 0.94,
+       "fusionMs": 0.14
       },
       "leakQuery": false,
       "leaked": [],
@@ -5763,9 +5763,9 @@
        "wedding-stable-diffusion-pivot"
       ],
       "timings": {
-       "bm25Ms": 0.04,
-       "denseSearchMs": 0.8,
-       "fusionMs": 0.16
+       "bm25Ms": 0.05,
+       "denseSearchMs": 0.79,
+       "fusionMs": 0.11
       },
       "leakQuery": false,
       "leaked": [],
@@ -5793,9 +5793,9 @@
        "wedding-3d-stop-product-decision"
       ],
       "timings": {
-       "bm25Ms": 0.07,
-       "denseSearchMs": 0.8,
-       "fusionMs": 0.1
+       "bm25Ms": 0.06,
+       "denseSearchMs": 0.79,
+       "fusionMs": 0.11
       },
       "leakQuery": false,
       "leaked": [],
@@ -5824,8 +5824,8 @@
       ],
       "timings": {
        "bm25Ms": 0.05,
-       "denseSearchMs": 0.83,
-       "fusionMs": 0.09
+       "denseSearchMs": 0.82,
+       "fusionMs": 0.11
       },
       "leakQuery": false,
       "leaked": [],
@@ -5855,7 +5855,7 @@
       "timings": {
        "bm25Ms": 0.02,
        "denseSearchMs": 0.79,
-       "fusionMs": 0.11
+       "fusionMs": 0.13
       },
       "leakQuery": false,
       "leaked": [],
@@ -5884,8 +5884,8 @@
       ],
       "timings": {
        "bm25Ms": 0.02,
-       "denseSearchMs": 0.61,
-       "fusionMs": 0.1
+       "denseSearchMs": 0.46,
+       "fusionMs": 0.11
       },
       "leakQuery": false,
       "leaked": [],
@@ -5914,8 +5914,8 @@
       ],
       "timings": {
        "bm25Ms": 0.01,
-       "denseSearchMs": 0.47,
-       "fusionMs": 0.1
+       "denseSearchMs": 0.45,
+       "fusionMs": 0.14
       },
       "leakQuery": false,
       "leaked": [],
@@ -5944,8 +5944,8 @@
       ],
       "timings": {
        "bm25Ms": 0.05,
-       "denseSearchMs": 0.46,
-       "fusionMs": 0.12
+       "denseSearchMs": 0.47,
+       "fusionMs": 0.1
       },
       "leakQuery": false,
       "leaked": [],
@@ -5973,9 +5973,9 @@
        "wedding-model-evaluation"
       ],
       "timings": {
-       "bm25Ms": 0.02,
-       "denseSearchMs": 0.48,
-       "fusionMs": 0.24
+       "bm25Ms": 0.03,
+       "denseSearchMs": 0.45,
+       "fusionMs": 0.17
       },
       "leakQuery": false,
       "leaked": [],
@@ -6003,9 +6003,9 @@
        "wedding-model-evaluation"
       ],
       "timings": {
-       "bm25Ms": 0.06,
-       "denseSearchMs": 0.54,
-       "fusionMs": 0.16
+       "bm25Ms": 0.05,
+       "denseSearchMs": 0.47,
+       "fusionMs": 0.1
       },
       "leakQuery": false,
       "leaked": [],
@@ -6034,8 +6034,8 @@
       ],
       "timings": {
        "bm25Ms": 0.03,
-       "denseSearchMs": 0.49,
-       "fusionMs": 0.14
+       "denseSearchMs": 0.45,
+       "fusionMs": 0.12
       },
       "leakQuery": false,
       "leaked": [],
@@ -6064,8 +6064,8 @@
       ],
       "timings": {
        "bm25Ms": 0.02,
-       "denseSearchMs": 0.47,
-       "fusionMs": 0.14
+       "denseSearchMs": 0.45,
+       "fusionMs": 0.13
       },
       "leakQuery": false,
       "leaked": [],
@@ -6094,8 +6094,8 @@
       ],
       "timings": {
        "bm25Ms": 0.02,
-       "denseSearchMs": 0.45,
-       "fusionMs": 0.17
+       "denseSearchMs": 0.47,
+       "fusionMs": 0.16
       },
       "leakQuery": false,
       "leaked": [],
@@ -6125,7 +6125,7 @@
       "timings": {
        "bm25Ms": 0.02,
        "denseSearchMs": 0.47,
-       "fusionMs": 0.13
+       "fusionMs": 0.12
       },
       "leakQuery": false,
       "leaked": [],
@@ -6154,8 +6154,8 @@
       ],
       "timings": {
        "bm25Ms": 0.02,
-       "denseSearchMs": 0.48,
-       "fusionMs": 0.11
+       "denseSearchMs": 0.45,
+       "fusionMs": 0.08
       },
       "leakQuery": false,
       "leaked": [],
@@ -6184,8 +6184,8 @@
       ],
       "timings": {
        "bm25Ms": 0.02,
-       "denseSearchMs": 0.46,
-       "fusionMs": 0.14
+       "denseSearchMs": 0.45,
+       "fusionMs": 0.13
       },
       "leakQuery": false,
       "leaked": [],
@@ -6214,7 +6214,7 @@
       ],
       "timings": {
        "bm25Ms": 0.03,
-       "denseSearchMs": 0.47,
+       "denseSearchMs": 0.45,
        "fusionMs": 0.11
       },
       "leakQuery": false,
@@ -6244,8 +6244,8 @@
       ],
       "timings": {
        "bm25Ms": 0.02,
-       "denseSearchMs": 0.65,
-       "fusionMs": 0.86
+       "denseSearchMs": 0.51,
+       "fusionMs": 0.67
       },
       "leakQuery": false,
       "leaked": [],
@@ -6273,7 +6273,7 @@
        "armi-agent-decision-layer"
       ],
       "timings": {
-       "bm25Ms": 0.03,
+       "bm25Ms": 0.04,
        "denseSearchMs": 0.47,
        "fusionMs": 0.13
       },
@@ -6304,7 +6304,7 @@
       ],
       "timings": {
        "bm25Ms": 0.02,
-       "denseSearchMs": 0.46,
+       "denseSearchMs": 0.47,
        "fusionMs": 0.11
       },
       "leakQuery": false,
@@ -6333,7 +6333,7 @@
        "wedding-3d-stop-product-decision"
       ],
       "timings": {
-       "bm25Ms": 0.05,
+       "bm25Ms": 0.04,
        "denseSearchMs": 0.45,
        "fusionMs": 0.1
       },
@@ -6365,7 +6365,7 @@
       "timings": {
        "bm25Ms": 0.03,
        "denseSearchMs": 0.45,
-       "fusionMs": 0.11
+       "fusionMs": 0.1
       },
       "leakQuery": false,
       "leaked": [],
@@ -6454,8 +6454,8 @@
       ],
       "timings": {
        "bm25Ms": 0.04,
-       "denseSearchMs": 0.44,
-       "fusionMs": 0.11
+       "denseSearchMs": 0.45,
+       "fusionMs": 0.1
       },
       "leakQuery": false,
       "leaked": [],
@@ -6485,7 +6485,7 @@
       "timings": {
        "bm25Ms": 0.03,
        "denseSearchMs": 0.45,
-       "fusionMs": 0.11
+       "fusionMs": 0.1
       },
       "leakQuery": false,
       "leaked": [],
@@ -6513,9 +6513,9 @@
        "bcos-no-self-approval"
       ],
       "timings": {
-       "bm25Ms": 0.08,
-       "denseSearchMs": 0.46,
-       "fusionMs": 0.12
+       "bm25Ms": 0.04,
+       "denseSearchMs": 0.45,
+       "fusionMs": 0.1
       },
       "leakQuery": false,
       "leaked": [],
@@ -6543,9 +6543,9 @@
        "crime-spoiler-security-evidence"
       ],
       "timings": {
-       "bm25Ms": 0.05,
-       "denseSearchMs": 0.47,
-       "fusionMs": 0.14
+       "bm25Ms": 0.04,
+       "denseSearchMs": 0.45,
+       "fusionMs": 0.1
       },
       "leakQuery": false,
       "leaked": [],
@@ -6574,8 +6574,8 @@
       ],
       "timings": {
        "bm25Ms": 0.02,
-       "denseSearchMs": 0.46,
-       "fusionMs": 0.23
+       "denseSearchMs": 0.45,
+       "fusionMs": 0.21
       },
       "leakQuery": true,
       "leaked": [],
@@ -6605,7 +6605,7 @@
       "timings": {
        "bm25Ms": 0.02,
        "denseSearchMs": 0.46,
-       "fusionMs": 0.18
+       "fusionMs": 0.17
       },
       "leakQuery": true,
       "leaked": [],
@@ -6633,7 +6633,7 @@
        "dd-rag-retrieval-improvement-evidence"
       ],
       "timings": {
-       "bm25Ms": 0.02,
+       "bm25Ms": 0.01,
        "denseSearchMs": 0.45,
        "fusionMs": 0.12
       },
@@ -6663,7 +6663,7 @@
        "crime-case-log"
       ],
       "timings": {
-       "bm25Ms": 0.06,
+       "bm25Ms": 0.05,
        "denseSearchMs": 0.45,
        "fusionMs": 0.1
       },
@@ -6724,7 +6724,7 @@
       ],
       "timings": {
        "bm25Ms": 0.05,
-       "denseSearchMs": 0.44,
+       "denseSearchMs": 0.45,
        "fusionMs": 0.1
       },
       "leakQuery": false,
@@ -6753,9 +6753,9 @@
        "crime-case-log"
       ],
       "timings": {
-       "bm25Ms": 0.04,
+       "bm25Ms": 0.05,
        "denseSearchMs": 0.45,
-       "fusionMs": 0.28
+       "fusionMs": 0.1
       },
       "leakQuery": false,
       "leaked": [],
@@ -6783,9 +6783,9 @@
        "crime-spoiler-security-evidence"
       ],
       "timings": {
-       "bm25Ms": 0.05,
-       "denseSearchMs": 0.48,
-       "fusionMs": 0.12
+       "bm25Ms": 0.04,
+       "denseSearchMs": 0.45,
+       "fusionMs": 0.1
       },
       "leakQuery": false,
       "leaked": [],
@@ -6814,8 +6814,8 @@
       ],
       "timings": {
        "bm25Ms": 0.02,
-       "denseSearchMs": 0.58,
-       "fusionMs": 0.18
+       "denseSearchMs": 0.45,
+       "fusionMs": 0.14
       },
       "leakQuery": false,
       "leaked": [],
@@ -6843,9 +6843,9 @@
        "dd-hybrid-rag-decision"
       ],
       "timings": {
-       "bm25Ms": 0.06,
-       "denseSearchMs": 0.46,
-       "fusionMs": 0.11
+       "bm25Ms": 0.05,
+       "denseSearchMs": 0.45,
+       "fusionMs": 0.17
       },
       "leakQuery": false,
       "leaked": [],
@@ -6874,8 +6874,8 @@
       ],
       "timings": {
        "bm25Ms": 0.05,
-       "denseSearchMs": 0.46,
-       "fusionMs": 0.11
+       "denseSearchMs": 0.49,
+       "fusionMs": 0.14
       },
       "leakQuery": false,
       "leaked": [],
@@ -6903,9 +6903,9 @@
        "dd-problem"
       ],
       "timings": {
-       "bm25Ms": 0.06,
-       "denseSearchMs": 0.46,
-       "fusionMs": 0.14
+       "bm25Ms": 0.05,
+       "denseSearchMs": 0.58,
+       "fusionMs": 0.17
       },
       "leakQuery": false,
       "leaked": [],
@@ -6933,9 +6933,9 @@
        "dd-hybrid-rag-decision"
       ],
       "timings": {
-       "bm25Ms": 0.07,
-       "denseSearchMs": 0.47,
-       "fusionMs": 0.14
+       "bm25Ms": 0.02,
+       "denseSearchMs": 0.46,
+       "fusionMs": 0.09
       },
       "leakQuery": false,
       "leaked": [],
@@ -6963,9 +6963,9 @@
        "bcos-final-completion-evidence"
       ],
       "timings": {
-       "bm25Ms": 0.04,
-       "denseSearchMs": 0.46,
-       "fusionMs": 0.11
+       "bm25Ms": 0.03,
+       "denseSearchMs": 0.45,
+       "fusionMs": 0.07
       },
       "leakQuery": false,
       "leaked": [],
@@ -6995,7 +6995,7 @@
       "timings": {
        "bm25Ms": 0.04,
        "denseSearchMs": 0.45,
-       "fusionMs": 0.1
+       "fusionMs": 0.07
       },
       "leakQuery": false,
       "leaked": [],
@@ -7024,8 +7024,8 @@
       ],
       "timings": {
        "bm25Ms": 0.04,
-       "denseSearchMs": 0.62,
-       "fusionMs": 0.12
+       "denseSearchMs": 0.45,
+       "fusionMs": 0.07
       },
       "leakQuery": false,
       "leaked": [],
@@ -7053,9 +7053,9 @@
        "bcos-capability-policy-separation"
       ],
       "timings": {
-       "bm25Ms": 0.05,
-       "denseSearchMs": 0.47,
-       "fusionMs": 0.12
+       "bm25Ms": 0.04,
+       "denseSearchMs": 0.45,
+       "fusionMs": 0.07
       },
       "leakQuery": false,
       "leaked": [],
@@ -7083,9 +7083,9 @@
        "bcos-no-self-approval"
       ],
       "timings": {
-       "bm25Ms": 0.04,
-       "denseSearchMs": 0.46,
-       "fusionMs": 0.11
+       "bm25Ms": 0.03,
+       "denseSearchMs": 0.45,
+       "fusionMs": 0.07
       },
       "leakQuery": false,
       "leaked": [],
@@ -7114,8 +7114,8 @@
       ],
       "timings": {
        "bm25Ms": 0.02,
-       "denseSearchMs": 0.48,
-       "fusionMs": 0.13
+       "denseSearchMs": 0.45,
+       "fusionMs": 0.07
       },
       "leakQuery": false,
       "leaked": [],
@@ -7144,8 +7144,8 @@
       ],
       "timings": {
        "bm25Ms": 0.03,
-       "denseSearchMs": 0.92,
-       "fusionMs": 0.25
+       "denseSearchMs": 0.9,
+       "fusionMs": 0.17
       },
       "leakQuery": false,
       "leaked": [],
@@ -7174,8 +7174,8 @@
       ],
       "timings": {
        "bm25Ms": 0.03,
-       "denseSearchMs": 0.97,
-       "fusionMs": 0.16
+       "denseSearchMs": 0.91,
+       "fusionMs": 0.1
       },
       "leakQuery": false,
       "leaked": [],
@@ -7204,7 +7204,7 @@
       ],
       "timings": {
        "bm25Ms": 0.02,
-       "denseSearchMs": 0.9,
+       "denseSearchMs": 0.91,
        "fusionMs": 0.15
       },
       "leakQuery": false,
@@ -7233,9 +7233,9 @@
        "claw-single-llm-failure-motivation"
       ],
       "timings": {
-       "bm25Ms": 0.35,
-       "denseSearchMs": 0.91,
-       "fusionMs": 0.18
+       "bm25Ms": 0.06,
+       "denseSearchMs": 0.92,
+       "fusionMs": 0.16
       },
       "leakQuery": false,
       "leaked": [],
@@ -7264,8 +7264,8 @@
       ],
       "timings": {
        "bm25Ms": 0.04,
-       "denseSearchMs": 1.13,
-       "fusionMs": 0.22
+       "denseSearchMs": 0.9,
+       "fusionMs": 0.14
       },
       "leakQuery": false,
       "leaked": [],
@@ -7293,9 +7293,9 @@
        "bcos-subscription-cost-rationale"
       ],
       "timings": {
-       "bm25Ms": 0.05,
-       "denseSearchMs": 0.94,
-       "fusionMs": 0.2
+       "bm25Ms": 0.04,
+       "denseSearchMs": 0.9,
+       "fusionMs": 0.15
       },
       "leakQuery": false,
       "leaked": [],
@@ -7323,8 +7323,8 @@
        "hangarae-technology-stack"
       ],
       "timings": {
-       "bm25Ms": 0.04,
-       "denseSearchMs": 0.92,
+       "bm25Ms": 0.03,
+       "denseSearchMs": 0.9,
        "fusionMs": 0.14
       },
       "leakQuery": false,
@@ -7348,14 +7348,14 @@
       "top5": [
        "hangarae-model-improvement-metrics",
        "hangarae-foot-data-rebuild",
-       "hangarae-role-ai-and-frontend",
+       "hangarae-model-metrics",
        "hangarae-overview",
-       "hangarae-model-metrics"
+       "hangarae-role-ai-and-frontend"
       ],
       "timings": {
        "bm25Ms": 0.04,
-       "denseSearchMs": 0.9,
-       "fusionMs": 0.15
+       "denseSearchMs": 0.92,
+       "fusionMs": 0.17
       },
       "leakQuery": false,
       "leaked": [],
@@ -7383,9 +7383,9 @@
        "hangarae-model-metrics"
       ],
       "timings": {
-       "bm25Ms": 0.05,
-       "denseSearchMs": 0.91,
-       "fusionMs": 0.15
+       "bm25Ms": 0.06,
+       "denseSearchMs": 0.9,
+       "fusionMs": 0.16
       },
       "leakQuery": false,
       "leaked": [],
@@ -7414,7 +7414,7 @@
       ],
       "timings": {
        "bm25Ms": 0.05,
-       "denseSearchMs": 0.91,
+       "denseSearchMs": 0.9,
        "fusionMs": 0.14
       },
       "leakQuery": false,
@@ -7444,7 +7444,7 @@
       ],
       "timings": {
        "bm25Ms": 0.05,
-       "denseSearchMs": 0.91,
+       "denseSearchMs": 0.9,
        "fusionMs": 0.14
       },
       "leakQuery": false,
@@ -7504,8 +7504,8 @@
       ],
       "timings": {
        "bm25Ms": 0.04,
-       "denseSearchMs": 0.94,
-       "fusionMs": 0.15
+       "denseSearchMs": 0.9,
+       "fusionMs": 0.14
       },
       "leakQuery": false,
       "leaked": [],
@@ -7534,7 +7534,7 @@
       ],
       "timings": {
        "bm25Ms": 0.04,
-       "denseSearchMs": 0.89,
+       "denseSearchMs": 0.9,
        "fusionMs": 0.13
       },
       "leakQuery": false,
@@ -7565,7 +7565,7 @@
       "timings": {
        "bm25Ms": 0.05,
        "denseSearchMs": 0.89,
-       "fusionMs": 0.14
+       "fusionMs": 0.15
       },
       "leakQuery": false,
       "leaked": [],
@@ -7593,9 +7593,9 @@
        "crime-core-loop"
       ],
       "timings": {
-       "bm25Ms": 0.05,
-       "denseSearchMs": 0.99,
-       "fusionMs": 0.17
+       "bm25Ms": 0.09,
+       "denseSearchMs": 0.9,
+       "fusionMs": 0.15
       },
       "leakQuery": false,
       "leaked": [],
@@ -7623,9 +7623,9 @@
        "crime-overview"
       ],
       "timings": {
-       "bm25Ms": 0.06,
+       "bm25Ms": 0.03,
        "denseSearchMs": 0.9,
-       "fusionMs": 0.26
+       "fusionMs": 0.18
       },
       "leakQuery": false,
       "leaked": [],
@@ -7653,9 +7653,9 @@
        "dd-overview"
       ],
       "timings": {
-       "bm25Ms": 0.03,
-       "denseSearchMs": 0.97,
-       "fusionMs": 0.22
+       "bm25Ms": 0.02,
+       "denseSearchMs": 0.9,
+       "fusionMs": 0.18
       },
       "leakQuery": false,
       "leaked": [],
@@ -7684,8 +7684,8 @@
       ],
       "timings": {
        "bm25Ms": 0.06,
-       "denseSearchMs": 0.9,
-       "fusionMs": 0.16
+       "denseSearchMs": 0.92,
+       "fusionMs": 0.17
       },
       "leakQuery": false,
       "leaked": [],
@@ -7699,10 +7699,10 @@
     "summary": {
      "n": 112,
      "answerable": 102,
-     "hit1": 0.6764705882352942,
+     "hit1": 0.6666666666666666,
      "hit3": 0.9117647058823529,
      "hit5": 0.9705882352941176,
-     "mrr": 0.7956816059757236,
+     "mrr": 0.7910130718954249,
      "wrongProject": 0,
      "unsupportedFalsePositive": [],
      "unsupportedFalseNegative": [],
@@ -7744,10 +7744,10 @@
      "CRIME": {
       "n": 8,
       "answerable": 8,
-      "hit1": 0.75,
+      "hit1": 0.625,
       "hit3": 1,
       "hit5": 1,
-      "mrr": 0.8541666666666666,
+      "mrr": 0.7916666666666666,
       "wrongProject": 0,
       "unsupportedFalsePositive": [],
       "unsupportedFalseNegative": [],
@@ -7775,7 +7775,7 @@
       "hit1": 0.625,
       "hit3": 0.75,
       "hit5": 0.75,
-      "mrr": 0.7053571428571428,
+      "mrr": 0.7083333333333334,
       "wrongProject": 0,
       "unsupportedFalsePositive": [],
       "unsupportedFalseNegative": [],
@@ -7899,9 +7899,9 @@
      }
     },
     "timings": {
-     "bm25Ms": 0.15,
-     "denseSearchMs": 0.46,
-     "fusionMs": 0.12
+     "bm25Ms": 0.16,
+     "denseSearchMs": 0.47,
+     "fusionMs": 0.13
     },
     "misses": [
      {
@@ -7926,6 +7926,12 @@
       "id": "DD6",
       "rank": 2,
       "top1": "dd-p4d-production-backend-gap",
+      "scope": "project"
+     },
+     {
+      "id": "CR2",
+      "rank": 2,
+      "top1": "crime-overview",
       "scope": "project"
      },
      {
@@ -7966,7 +7972,7 @@
      },
      {
       "id": "CL3",
-      "rank": 7,
+      "rank": 6,
       "top1": "claw-overview",
       "scope": "project"
      },
@@ -8143,7 +8149,7 @@
       ],
       "timings": {
        "bm25Ms": 0.1,
-       "denseSearchMs": 0.46,
+       "denseSearchMs": 0.47,
        "fusionMs": 0.14
       },
       "leakQuery": false,
@@ -8173,7 +8179,7 @@
       ],
       "timings": {
        "bm25Ms": 0.07,
-       "denseSearchMs": 0.46,
+       "denseSearchMs": 0.47,
        "fusionMs": 0.13
       },
       "leakQuery": false,
@@ -8203,7 +8209,7 @@
       ],
       "timings": {
        "bm25Ms": 0.07,
-       "denseSearchMs": 0.45,
+       "denseSearchMs": 0.46,
        "fusionMs": 0.11
       },
       "leakQuery": false,
@@ -8234,7 +8240,7 @@
       "timings": {
        "bm25Ms": 0.14,
        "denseSearchMs": 0.45,
-       "fusionMs": 0.12
+       "fusionMs": 0.13
       },
       "leakQuery": false,
       "leaked": [],
@@ -8262,9 +8268,9 @@
        "armi-langgraph"
       ],
       "timings": {
-       "bm25Ms": 0.19,
-       "denseSearchMs": 0.95,
-       "fusionMs": 0.2
+       "bm25Ms": 0.21,
+       "denseSearchMs": 0.91,
+       "fusionMs": 0.18
       },
       "leakQuery": false,
       "leaked": [],
@@ -8292,9 +8298,9 @@
        "armi-role-boundary"
       ],
       "timings": {
-       "bm25Ms": 0.17,
-       "denseSearchMs": 0.91,
-       "fusionMs": 0.17
+       "bm25Ms": 0.15,
+       "denseSearchMs": 0.9,
+       "fusionMs": 0.16
       },
       "leakQuery": false,
       "leaked": [],
@@ -8322,8 +8328,8 @@
        "armi-role-boundary"
       ],
       "timings": {
-       "bm25Ms": 0.18,
-       "denseSearchMs": 0.46,
+       "bm25Ms": 0.17,
+       "denseSearchMs": 0.45,
        "fusionMs": 0.16
       },
       "leakQuery": false,
@@ -8353,7 +8359,7 @@
       ],
       "timings": {
        "bm25Ms": 0.09,
-       "denseSearchMs": 0.46,
+       "denseSearchMs": 0.5,
        "fusionMs": 0.11
       },
       "leakQuery": false,
@@ -8383,7 +8389,7 @@
       ],
       "timings": {
        "bm25Ms": 0.05,
-       "denseSearchMs": 0.48,
+       "denseSearchMs": 0.47,
        "fusionMs": 0.13
       },
       "leakQuery": false,
@@ -8442,8 +8448,8 @@
        "dd-rag-bm25-baseline"
       ],
       "timings": {
-       "bm25Ms": 0.1,
-       "denseSearchMs": 0.55,
+       "bm25Ms": 0.08,
+       "denseSearchMs": 0.45,
        "fusionMs": 0.18
       },
       "leakQuery": false,
@@ -8472,9 +8478,9 @@
        "dd-hybrid-rag-decision"
       ],
       "timings": {
-       "bm25Ms": 0.19,
-       "denseSearchMs": 0.54,
-       "fusionMs": 0.21
+       "bm25Ms": 0.17,
+       "denseSearchMs": 0.56,
+       "fusionMs": 0.16
       },
       "leakQuery": false,
       "leaked": [],
@@ -8502,9 +8508,9 @@
        "dd-origin"
       ],
       "timings": {
-       "bm25Ms": 0.19,
-       "denseSearchMs": 0.62,
-       "fusionMs": 0.17
+       "bm25Ms": 0.16,
+       "denseSearchMs": 0.45,
+       "fusionMs": 0.16
       },
       "leakQuery": false,
       "leaked": [],
@@ -8533,8 +8539,8 @@
       ],
       "timings": {
        "bm25Ms": 0.06,
-       "denseSearchMs": 0.47,
-       "fusionMs": 0.15
+       "denseSearchMs": 0.45,
+       "fusionMs": 0.14
       },
       "leakQuery": false,
       "leaked": [],
@@ -8563,8 +8569,8 @@
       ],
       "timings": {
        "bm25Ms": 0.05,
-       "denseSearchMs": 0.45,
-       "fusionMs": 0.12
+       "denseSearchMs": 0.55,
+       "fusionMs": 0.14
       },
       "leakQuery": false,
       "leaked": [],
@@ -8575,8 +8581,8 @@
      {
       "id": "CR2",
       "group": "CRIME",
-      "rank": 1,
-      "top1": "crime-ai-responsibility",
+      "rank": 2,
+      "top1": "crime-overview",
       "top1Project": "crime-scene",
       "expectedProject": "crime-scene",
       "wrongProject": false,
@@ -8585,16 +8591,16 @@
       "activeProject": "crime-scene",
       "unsupported": false,
       "top5": [
-       "crime-ai-responsibility",
        "crime-overview",
+       "crime-ai-responsibility",
        "crime-deterministic-progression",
        "crime-llm-not-core-gate",
        "crime-ai-natural-language-boundary"
       ],
       "timings": {
-       "bm25Ms": 0.24,
-       "denseSearchMs": 0.45,
-       "fusionMs": 0.16
+       "bm25Ms": 0.25,
+       "denseSearchMs": 0.46,
+       "fusionMs": 0.17
       },
       "leakQuery": false,
       "leaked": [],
@@ -8682,9 +8688,9 @@
        "crime-interrogation-scarcity-cost"
       ],
       "timings": {
-       "bm25Ms": 0.33,
+       "bm25Ms": 0.31,
        "denseSearchMs": 0.45,
-       "fusionMs": 0.18
+       "fusionMs": 0.52
       },
       "leakQuery": false,
       "leaked": [],
@@ -8712,7 +8718,7 @@
        "crime-onboarding-iteration"
       ],
       "timings": {
-       "bm25Ms": 0.23,
+       "bm25Ms": 0.21,
        "denseSearchMs": 0.45,
        "fusionMs": 0.16
       },
@@ -8742,7 +8748,7 @@
        "crime-ai-natural-language-boundary"
       ],
       "timings": {
-       "bm25Ms": 0.13,
+       "bm25Ms": 0.14,
        "denseSearchMs": 0.45,
        "fusionMs": 0.13
       },
@@ -8772,8 +8778,8 @@
        "crime-two-playthrough-determinism"
       ],
       "timings": {
-       "bm25Ms": 0.23,
-       "denseSearchMs": 0.45,
+       "bm25Ms": 0.2,
+       "denseSearchMs": 0.46,
        "fusionMs": 0.15
       },
       "leakQuery": false,
@@ -8892,7 +8898,7 @@
        "bcos-event-driven-lifecycle"
       ],
       "timings": {
-       "bm25Ms": 0.22,
+       "bm25Ms": 0.23,
        "denseSearchMs": 0.45,
        "fusionMs": 0.16
       },
@@ -8922,9 +8928,9 @@
        "bcos-event-driven-lifecycle"
       ],
       "timings": {
-       "bm25Ms": 0.26,
-       "denseSearchMs": 0.49,
-       "fusionMs": 0.18
+       "bm25Ms": 0.17,
+       "denseSearchMs": 0.46,
+       "fusionMs": 0.12
       },
       "leakQuery": false,
       "leaked": [],
@@ -8952,9 +8958,9 @@
        "bcos-policy-vs-capability"
       ],
       "timings": {
-       "bm25Ms": 0.27,
-       "denseSearchMs": 0.47,
-       "fusionMs": 0.16
+       "bm25Ms": 0.22,
+       "denseSearchMs": 0.46,
+       "fusionMs": 0.14
       },
       "leakQuery": false,
       "leaked": [],
@@ -8982,9 +8988,9 @@
        "bcos-no-self-approval"
       ],
       "timings": {
-       "bm25Ms": 0.23,
+       "bm25Ms": 0.19,
        "denseSearchMs": 0.46,
-       "fusionMs": 0.17
+       "fusionMs": 0.15
       },
       "leakQuery": false,
       "leaked": [],
@@ -9012,9 +9018,9 @@
        "bcos-current-status"
       ],
       "timings": {
-       "bm25Ms": 0.17,
+       "bm25Ms": 0.15,
        "denseSearchMs": 0.46,
-       "fusionMs": 0.13
+       "fusionMs": 0.12
       },
       "leakQuery": false,
       "leaked": [],
@@ -9042,9 +9048,9 @@
        "claw-real-tool-verification"
       ],
       "timings": {
-       "bm25Ms": 0.05,
-       "denseSearchMs": 0.46,
-       "fusionMs": 0.13
+       "bm25Ms": 0.04,
+       "denseSearchMs": 0.45,
+       "fusionMs": 0.12
       },
       "leakQuery": false,
       "leaked": [],
@@ -9072,8 +9078,8 @@
        "claw-orchestration"
       ],
       "timings": {
-       "bm25Ms": 0.15,
-       "denseSearchMs": 0.48,
+       "bm25Ms": 0.23,
+       "denseSearchMs": 0.49,
        "fusionMs": 0.18
       },
       "leakQuery": false,
@@ -9085,7 +9091,7 @@
      {
       "id": "CL3",
       "group": "CLAW",
-      "rank": 7,
+      "rank": 6,
       "top1": "claw-overview",
       "top1Project": "claw-dev",
       "expectedProject": "claw-dev",
@@ -9098,13 +9104,13 @@
        "claw-overview",
        "claw-to-bcos-evolution",
        "claw-clarification-boundary",
-       "claw-orchestration",
-       "claw-six-role-boundaries"
+       "claw-six-role-boundaries",
+       "claw-orchestration"
       ],
       "timings": {
        "bm25Ms": 0.21,
-       "denseSearchMs": 0.57,
-       "fusionMs": 0.17
+       "denseSearchMs": 0.54,
+       "fusionMs": 0.19
       },
       "leakQuery": false,
       "leaked": [],
@@ -9132,9 +9138,9 @@
        "claw-test-infra-added"
       ],
       "timings": {
-       "bm25Ms": 0.27,
-       "denseSearchMs": 0.45,
-       "fusionMs": 0.12
+       "bm25Ms": 0.31,
+       "denseSearchMs": 0.46,
+       "fusionMs": 0.13
       },
       "leakQuery": false,
       "leaked": [],
@@ -9163,8 +9169,8 @@
       ],
       "timings": {
        "bm25Ms": 0.07,
-       "denseSearchMs": 0.45,
-       "fusionMs": 0.08
+       "denseSearchMs": 0.46,
+       "fusionMs": 0.09
       },
       "leakQuery": false,
       "leaked": [],
@@ -9192,7 +9198,7 @@
        "claw-real-tool-verification"
       ],
       "timings": {
-       "bm25Ms": 0.2,
+       "bm25Ms": 0.17,
        "denseSearchMs": 0.45,
        "fusionMs": 0.13
       },
@@ -9222,9 +9228,9 @@
        "claw-single-llm-failure-motivation"
       ],
       "timings": {
-       "bm25Ms": 0.22,
-       "denseSearchMs": 0.46,
-       "fusionMs": 0.11
+       "bm25Ms": 0.21,
+       "denseSearchMs": 0.45,
+       "fusionMs": 0.1
       },
       "leakQuery": false,
       "leaked": [],
@@ -9252,8 +9258,8 @@
        "claw-single-llm-failure-motivation"
       ],
       "timings": {
-       "bm25Ms": 0.16,
-       "denseSearchMs": 0.45,
+       "bm25Ms": 0.15,
+       "denseSearchMs": 0.55,
        "fusionMs": 0.1
       },
       "leakQuery": false,
@@ -9284,7 +9290,7 @@
       "timings": {
        "bm25Ms": 0.03,
        "denseSearchMs": 0.45,
-       "fusionMs": 0.08
+       "fusionMs": 0.09
       },
       "leakQuery": false,
       "leaked": [],
@@ -9312,9 +9318,9 @@
        "hangarae-latest-coordinate-policy"
       ],
       "timings": {
-       "bm25Ms": 0.22,
+       "bm25Ms": 0.19,
        "denseSearchMs": 0.45,
-       "fusionMs": 0.14
+       "fusionMs": 0.13
       },
       "leakQuery": false,
       "leaked": [],
@@ -9342,7 +9348,7 @@
        "hangarae-realtime-coordinates"
       ],
       "timings": {
-       "bm25Ms": 0.11,
+       "bm25Ms": 0.1,
        "denseSearchMs": 0.48,
        "fusionMs": 0.08
       },
@@ -9372,8 +9378,8 @@
        "hangarae-role-ai-and-frontend"
       ],
       "timings": {
-       "bm25Ms": 0.21,
-       "denseSearchMs": 0.45,
+       "bm25Ms": 0.19,
+       "denseSearchMs": 0.46,
        "fusionMs": 0.08
       },
       "leakQuery": false,
@@ -9402,9 +9408,9 @@
        "hangarae-feedback-hysteresis"
       ],
       "timings": {
-       "bm25Ms": 0.22,
-       "denseSearchMs": 0.45,
-       "fusionMs": 0.38
+       "bm25Ms": 0.18,
+       "denseSearchMs": 0.47,
+       "fusionMs": 0.14
       },
       "leakQuery": false,
       "leaked": [],
@@ -9432,9 +9438,9 @@
        "hangarae-personalized-rehab-target"
       ],
       "timings": {
-       "bm25Ms": 0.36,
-       "denseSearchMs": 0.48,
-       "fusionMs": 0.13
+       "bm25Ms": 0.17,
+       "denseSearchMs": 0.47,
+       "fusionMs": 0.09
       },
       "leakQuery": false,
       "leaked": [],
@@ -9462,9 +9468,9 @@
        "hangarae-realtime-coordinates"
       ],
       "timings": {
-       "bm25Ms": 0.24,
-       "denseSearchMs": 0.46,
-       "fusionMs": 0.1
+       "bm25Ms": 0.18,
+       "denseSearchMs": 0.45,
+       "fusionMs": 0.09
       },
       "leakQuery": false,
       "leaked": [],
@@ -9492,9 +9498,9 @@
        "hangarae-role"
       ],
       "timings": {
-       "bm25Ms": 0.21,
-       "denseSearchMs": 0.47,
-       "fusionMs": 0.09
+       "bm25Ms": 0.19,
+       "denseSearchMs": 0.45,
+       "fusionMs": 0.08
       },
       "leakQuery": false,
       "leaked": [],
@@ -9522,7 +9528,7 @@
        "hangarae-feedback-trust-principle"
       ],
       "timings": {
-       "bm25Ms": 0.25,
+       "bm25Ms": 0.22,
        "denseSearchMs": 0.45,
        "fusionMs": 0.11
       },
@@ -9553,8 +9559,8 @@
       ],
       "timings": {
        "bm25Ms": 0.05,
-       "denseSearchMs": 0.44,
-       "fusionMs": 0.12
+       "denseSearchMs": 0.45,
+       "fusionMs": 0.11
       },
       "leakQuery": false,
       "leaked": [],
@@ -9582,9 +9588,9 @@
        "wedding-role"
       ],
       "timings": {
-       "bm25Ms": 0.18,
-       "denseSearchMs": 0.47,
-       "fusionMs": 0.1
+       "bm25Ms": 0.17,
+       "denseSearchMs": 0.64,
+       "fusionMs": 0.12
       },
       "leakQuery": false,
       "leaked": [],
@@ -9612,9 +9618,9 @@
        "wedding-research-scale"
       ],
       "timings": {
-       "bm25Ms": 0.15,
-       "denseSearchMs": 0.45,
-       "fusionMs": 0.12
+       "bm25Ms": 0.16,
+       "denseSearchMs": 0.47,
+       "fusionMs": 0.13
       },
       "leakQuery": false,
       "leaked": [],
@@ -9643,8 +9649,8 @@
       ],
       "timings": {
        "bm25Ms": 0.06,
-       "denseSearchMs": 0.46,
-       "fusionMs": 0.1
+       "denseSearchMs": 0.47,
+       "fusionMs": 0.11
       },
       "leakQuery": false,
       "leaked": [],
@@ -9672,7 +9678,7 @@
        "wedding-model-evaluation"
       ],
       "timings": {
-       "bm25Ms": 0.16,
+       "bm25Ms": 0.38,
        "denseSearchMs": 0.47,
        "fusionMs": 0.12
       },
@@ -9702,8 +9708,8 @@
        "wedding-human-vs-garment-reconstruction"
       ],
       "timings": {
-       "bm25Ms": 0.1,
-       "denseSearchMs": 0.46,
+       "bm25Ms": 0.09,
+       "denseSearchMs": 0.47,
        "fusionMs": 0.1
       },
       "leakQuery": false,
@@ -9733,7 +9739,7 @@
       ],
       "timings": {
        "bm25Ms": 0.16,
-       "denseSearchMs": 0.45,
+       "denseSearchMs": 0.46,
        "fusionMs": 0.1
       },
       "leakQuery": false,
@@ -9762,8 +9768,8 @@
        "wedding-evaluation-framework"
       ],
       "timings": {
-       "bm25Ms": 0.35,
-       "denseSearchMs": 0.45,
+       "bm25Ms": 0.1,
+       "denseSearchMs": 0.46,
        "fusionMs": 0.13
       },
       "leakQuery": false,
@@ -9792,8 +9798,8 @@
        "wedding-model-evaluation"
       ],
       "timings": {
-       "bm25Ms": 0.11,
-       "denseSearchMs": 0.45,
+       "bm25Ms": 0.13,
+       "denseSearchMs": 0.46,
        "fusionMs": 0.1
       },
       "leakQuery": false,
@@ -9823,8 +9829,8 @@
       ],
       "timings": {
        "bm25Ms": 0.14,
-       "denseSearchMs": 0.45,
-       "fusionMs": 0.1
+       "denseSearchMs": 0.47,
+       "fusionMs": 0.11
       },
       "leakQuery": false,
       "leaked": [],
@@ -9852,9 +9858,9 @@
        "portfolio-site-navigation"
       ],
       "timings": {
-       "bm25Ms": 0.09,
-       "denseSearchMs": 0.45,
-       "fusionMs": 0.12
+       "bm25Ms": 0.1,
+       "denseSearchMs": 0.47,
+       "fusionMs": 0.13
       },
       "leakQuery": false,
       "leaked": [],
@@ -9883,7 +9889,7 @@
       ],
       "timings": {
        "bm25Ms": 0.1,
-       "denseSearchMs": 0.45,
+       "denseSearchMs": 0.47,
        "fusionMs": 0.13
       },
       "leakQuery": false,
@@ -9913,8 +9919,8 @@
       ],
       "timings": {
        "bm25Ms": 0.1,
-       "denseSearchMs": 0.45,
-       "fusionMs": 0.25
+       "denseSearchMs": 0.46,
+       "fusionMs": 0.13
       },
       "leakQuery": false,
       "leaked": [],
@@ -9942,9 +9948,9 @@
        "korail-pipeline"
       ],
       "timings": {
-       "bm25Ms": 0.2,
-       "denseSearchMs": 0.5,
-       "fusionMs": 0.11
+       "bm25Ms": 0.17,
+       "denseSearchMs": 0.46,
+       "fusionMs": 0.1
       },
       "leakQuery": false,
       "leaked": [],
@@ -9972,8 +9978,8 @@
        "portfolio-site-large-media"
       ],
       "timings": {
-       "bm25Ms": 0.09,
-       "denseSearchMs": 0.46,
+       "bm25Ms": 0.08,
+       "denseSearchMs": 0.45,
        "fusionMs": 0.11
       },
       "leakQuery": false,
@@ -10002,9 +10008,9 @@
        "portfolio-readme-media-drift"
       ],
       "timings": {
-       "bm25Ms": 0.25,
-       "denseSearchMs": 0.45,
-       "fusionMs": 0.13
+       "bm25Ms": 0.23,
+       "denseSearchMs": 0.46,
+       "fusionMs": 0.15
       },
       "leakQuery": false,
       "leaked": [],
@@ -10032,9 +10038,9 @@
        "crime-overview"
       ],
       "timings": {
-       "bm25Ms": 0.08,
-       "denseSearchMs": 0.45,
-       "fusionMs": 0.14
+       "bm25Ms": 0.1,
+       "denseSearchMs": 0.46,
+       "fusionMs": 0.15
       },
       "leakQuery": false,
       "leaked": [],
@@ -10062,8 +10068,8 @@
        "armi-kws-stop-decision"
       ],
       "timings": {
-       "bm25Ms": 0.09,
-       "denseSearchMs": 0.45,
+       "bm25Ms": 0.1,
+       "denseSearchMs": 0.47,
        "fusionMs": 0.09
       },
       "leakQuery": false,
@@ -10093,8 +10099,8 @@
       ],
       "timings": {
        "bm25Ms": 0.05,
-       "denseSearchMs": 0.47,
-       "fusionMs": 0.1
+       "denseSearchMs": 0.67,
+       "fusionMs": 0.19
       },
       "leakQuery": false,
       "leaked": [],
@@ -10122,9 +10128,9 @@
        "wedding-icon-environment-failure"
       ],
       "timings": {
-       "bm25Ms": 0.12,
-       "denseSearchMs": 0.47,
-       "fusionMs": 0.09
+       "bm25Ms": 0.22,
+       "denseSearchMs": 0.5,
+       "fusionMs": 0.12
       },
       "leakQuery": false,
       "leaked": [],
@@ -10152,9 +10158,9 @@
        "hangarae-coordinate-transform-layer"
       ],
       "timings": {
-       "bm25Ms": 0.15,
-       "denseSearchMs": 0.46,
-       "fusionMs": 0.08
+       "bm25Ms": 0.16,
+       "denseSearchMs": 0.47,
+       "fusionMs": 0.1
       },
       "leakQuery": false,
       "leaked": [],
@@ -10182,9 +10188,9 @@
        "bcos-current-status"
       ],
       "timings": {
-       "bm25Ms": 0.12,
-       "denseSearchMs": 0.45,
-       "fusionMs": 0.12
+       "bm25Ms": 0.14,
+       "denseSearchMs": 0.47,
+       "fusionMs": 0.13
       },
       "leakQuery": false,
       "leaked": [],
@@ -10212,9 +10218,9 @@
        "crime-baseline-before-ai"
       ],
       "timings": {
-       "bm25Ms": 0.06,
-       "denseSearchMs": 0.45,
-       "fusionMs": 0.09
+       "bm25Ms": 0.09,
+       "denseSearchMs": 0.57,
+       "fusionMs": 0.1
       },
       "leakQuery": false,
       "leaked": [],
@@ -10242,9 +10248,9 @@
        "claw-real-tool-verification"
       ],
       "timings": {
-       "bm25Ms": 0.11,
-       "denseSearchMs": 0.45,
-       "fusionMs": 0.12
+       "bm25Ms": 0.15,
+       "denseSearchMs": 0.47,
+       "fusionMs": 0.13
       },
       "leakQuery": false,
       "leaked": [],
@@ -10273,8 +10279,8 @@
       ],
       "timings": {
        "bm25Ms": 0.23,
-       "denseSearchMs": 0.46,
-       "fusionMs": 0.12
+       "denseSearchMs": 0.47,
+       "fusionMs": 0.13
       },
       "leakQuery": false,
       "leaked": [],
@@ -10302,7 +10308,7 @@
        "bcos-no-self-approval"
       ],
       "timings": {
-       "bm25Ms": 0.14,
+       "bm25Ms": 0.16,
        "denseSearchMs": 0.46,
        "fusionMs": 0.1
       },
@@ -10332,9 +10338,9 @@
        "crime-llm-not-core-gate"
       ],
       "timings": {
-       "bm25Ms": 0.19,
-       "denseSearchMs": 0.45,
-       "fusionMs": 0.1
+       "bm25Ms": 0.2,
+       "denseSearchMs": 0.46,
+       "fusionMs": 0.11
       },
       "leakQuery": false,
       "leaked": [],
@@ -10363,8 +10369,8 @@
       ],
       "timings": {
        "bm25Ms": 0.09,
-       "denseSearchMs": 0.5,
-       "fusionMs": 0.15
+       "denseSearchMs": 0.46,
+       "fusionMs": 0.14
       },
       "leakQuery": true,
       "leaked": [],
@@ -10387,8 +10393,8 @@
       "top5": [
        "profile:portfolio:projects",
        "wedding-overview",
-       "armi-overview",
        "bcos-overview",
+       "armi-overview",
        "claw-overview"
       ],
       "timings": {
@@ -10423,8 +10429,8 @@
       ],
       "timings": {
        "bm25Ms": 0.06,
-       "denseSearchMs": 0.45,
-       "fusionMs": 0.1
+       "denseSearchMs": 0.47,
+       "fusionMs": 0.14
       },
       "leakQuery": true,
       "leaked": [],
@@ -10452,9 +10458,9 @@
        "crime-v2-plan"
       ],
       "timings": {
-       "bm25Ms": 0.24,
-       "denseSearchMs": 0.52,
-       "fusionMs": 0.16
+       "bm25Ms": 0.27,
+       "denseSearchMs": 0.6,
+       "fusionMs": 0.13
       },
       "leakQuery": false,
       "leaked": [],
@@ -10482,9 +10488,9 @@
        "crime-core-loop"
       ],
       "timings": {
-       "bm25Ms": 0.21,
-       "denseSearchMs": 0.51,
-       "fusionMs": 0.11
+       "bm25Ms": 0.18,
+       "denseSearchMs": 0.47,
+       "fusionMs": 0.1
       },
       "leakQuery": false,
       "leaked": [],
@@ -10513,7 +10519,7 @@
       ],
       "timings": {
        "bm25Ms": 0.22,
-       "denseSearchMs": 0.47,
+       "denseSearchMs": 0.46,
        "fusionMs": 0.1
       },
       "leakQuery": false,
@@ -10542,8 +10548,8 @@
        "crime-v1-status"
       ],
       "timings": {
-       "bm25Ms": 0.15,
-       "denseSearchMs": 0.45,
+       "bm25Ms": 0.16,
+       "denseSearchMs": 0.46,
        "fusionMs": 0.09
       },
       "leakQuery": false,
@@ -10572,8 +10578,8 @@
        "crime-llm-not-core-gate"
       ],
       "timings": {
-       "bm25Ms": 0.17,
-       "denseSearchMs": 0.45,
+       "bm25Ms": 0.19,
+       "denseSearchMs": 0.46,
        "fusionMs": 0.1
       },
       "leakQuery": false,
@@ -10602,9 +10608,9 @@
        "dd-problem"
       ],
       "timings": {
-       "bm25Ms": 0.11,
-       "denseSearchMs": 0.48,
-       "fusionMs": 0.14
+       "bm25Ms": 0.1,
+       "denseSearchMs": 0.75,
+       "fusionMs": 0.15
       },
       "leakQuery": false,
       "leaked": [],
@@ -10632,9 +10638,9 @@
        "dd-hybrid-rag-experimental-phase"
       ],
       "timings": {
-       "bm25Ms": 0.19,
-       "denseSearchMs": 0.47,
-       "fusionMs": 0.09
+       "bm25Ms": 0.2,
+       "denseSearchMs": 0.46,
+       "fusionMs": 0.1
       },
       "leakQuery": false,
       "leaked": [],
@@ -10662,9 +10668,9 @@
        "dd-rag-baseline-metrics"
       ],
       "timings": {
-       "bm25Ms": 0.17,
-       "denseSearchMs": 0.46,
-       "fusionMs": 0.08
+       "bm25Ms": 0.22,
+       "denseSearchMs": 0.47,
+       "fusionMs": 0.1
       },
       "leakQuery": false,
       "leaked": [],
@@ -10692,9 +10698,9 @@
        "dd-face-fitting-stop-decision"
       ],
       "timings": {
-       "bm25Ms": 0.2,
-       "denseSearchMs": 0.45,
-       "fusionMs": 0.1
+       "bm25Ms": 0.25,
+       "denseSearchMs": 0.47,
+       "fusionMs": 0.41
       },
       "leakQuery": false,
       "leaked": [],
@@ -10722,9 +10728,9 @@
        "dd-hybrid-rag-decision"
       ],
       "timings": {
-       "bm25Ms": 0.16,
-       "denseSearchMs": 0.45,
-       "fusionMs": 0.11
+       "bm25Ms": 0.18,
+       "denseSearchMs": 0.47,
+       "fusionMs": 0.13
       },
       "leakQuery": false,
       "leaked": [],
@@ -10752,9 +10758,9 @@
        "bcos-current-status"
       ],
       "timings": {
-       "bm25Ms": 0.13,
-       "denseSearchMs": 0.45,
-       "fusionMs": 0.08
+       "bm25Ms": 0.17,
+       "denseSearchMs": 0.47,
+       "fusionMs": 0.1
       },
       "leakQuery": false,
       "leaked": [],
@@ -10782,9 +10788,9 @@
        "bcos-capability-policy-separation"
       ],
       "timings": {
-       "bm25Ms": 0.15,
-       "denseSearchMs": 0.45,
-       "fusionMs": 0.38
+       "bm25Ms": 0.19,
+       "denseSearchMs": 0.46,
+       "fusionMs": 0.11
       },
       "leakQuery": false,
       "leaked": [],
@@ -10812,9 +10818,9 @@
        "bcos-final-completion-evidence"
       ],
       "timings": {
-       "bm25Ms": 0.2,
-       "denseSearchMs": 0.46,
-       "fusionMs": 0.1
+       "bm25Ms": 0.17,
+       "denseSearchMs": 0.47,
+       "fusionMs": 0.09
       },
       "leakQuery": false,
       "leaked": [],
@@ -10842,9 +10848,9 @@
        "bcos-policy-vs-capability"
       ],
       "timings": {
-       "bm25Ms": 0.28,
+       "bm25Ms": 0.21,
        "denseSearchMs": 0.46,
-       "fusionMs": 0.1
+       "fusionMs": 0.09
       },
       "leakQuery": false,
       "leaked": [],
@@ -10874,7 +10880,7 @@
       "timings": {
        "bm25Ms": 0.14,
        "denseSearchMs": 0.46,
-       "fusionMs": 0.09
+       "fusionMs": 0.1
       },
       "leakQuery": false,
       "leaked": [],
@@ -10932,9 +10938,9 @@
        "armi-role-boundary"
       ],
       "timings": {
-       "bm25Ms": 0.12,
-       "denseSearchMs": 0.9,
-       "fusionMs": 0.11
+       "bm25Ms": 0.13,
+       "denseSearchMs": 0.91,
+       "fusionMs": 0.13
       },
       "leakQuery": false,
       "leaked": [],
@@ -10962,9 +10968,9 @@
        "armi-agent-routing"
       ],
       "timings": {
-       "bm25Ms": 0.15,
-       "denseSearchMs": 0.95,
-       "fusionMs": 0.12
+       "bm25Ms": 0.17,
+       "denseSearchMs": 0.92,
+       "fusionMs": 0.11
       },
       "leakQuery": false,
       "leaked": [],
@@ -10993,8 +10999,8 @@
       ],
       "timings": {
        "bm25Ms": 0.16,
-       "denseSearchMs": 0.91,
-       "fusionMs": 0.1
+       "denseSearchMs": 0.92,
+       "fusionMs": 0.11
       },
       "leakQuery": false,
       "leaked": [],
@@ -11022,8 +11028,8 @@
        "claw-single-llm-failure-motivation"
       ],
       "timings": {
-       "bm25Ms": 0.12,
-       "denseSearchMs": 0.91,
+       "bm25Ms": 0.13,
+       "denseSearchMs": 0.96,
        "fusionMs": 0.13
       },
       "leakQuery": false,
@@ -11052,9 +11058,9 @@
        "claw-test-infra-added"
       ],
       "timings": {
-       "bm25Ms": 0.17,
-       "denseSearchMs": 0.9,
-       "fusionMs": 0.11
+       "bm25Ms": 0.18,
+       "denseSearchMs": 0.92,
+       "fusionMs": 0.13
       },
       "leakQuery": false,
       "leaked": [],
@@ -11082,9 +11088,9 @@
        "bcos-subscription-cost-rationale"
       ],
       "timings": {
-       "bm25Ms": 0.19,
-       "denseSearchMs": 0.9,
-       "fusionMs": 0.14
+       "bm25Ms": 0.2,
+       "denseSearchMs": 0.92,
+       "fusionMs": 0.16
       },
       "leakQuery": false,
       "leaked": [],
@@ -11114,7 +11120,7 @@
       "timings": {
        "bm25Ms": 0.14,
        "denseSearchMs": 0.91,
-       "fusionMs": 0.19
+       "fusionMs": 0.18
       },
       "leakQuery": false,
       "leaked": [],
@@ -11136,14 +11142,14 @@
       "unsupported": false,
       "top5": [
        "hangarae-model-improvement-metrics",
-       "hangarae-foot-data-rebuild",
        "hangarae-role-ai-and-frontend",
+       "hangarae-foot-data-rebuild",
        "hangarae-overview",
        "hangarae-model-metrics"
       ],
       "timings": {
-       "bm25Ms": 0.24,
-       "denseSearchMs": 0.93,
+       "bm25Ms": 0.25,
+       "denseSearchMs": 0.92,
        "fusionMs": 0.15
       },
       "leakQuery": false,
@@ -11172,9 +11178,9 @@
        "hangarae-gamification-product-rationale"
       ],
       "timings": {
-       "bm25Ms": 0.33,
-       "denseSearchMs": 0.93,
-       "fusionMs": 0.17
+       "bm25Ms": 0.32,
+       "denseSearchMs": 0.92,
+       "fusionMs": 0.15
       },
       "leakQuery": false,
       "leaked": [],
@@ -11202,8 +11208,8 @@
        "wedding-3d-stop-product-decision"
       ],
       "timings": {
-       "bm25Ms": 0.16,
-       "denseSearchMs": 0.91,
+       "bm25Ms": 0.14,
+       "denseSearchMs": 0.93,
        "fusionMs": 0.14
       },
       "leakQuery": false,
@@ -11232,9 +11238,9 @@
        "wedding-econ-partial-success"
       ],
       "timings": {
-       "bm25Ms": 0.17,
-       "denseSearchMs": 0.9,
-       "fusionMs": 0.11
+       "bm25Ms": 0.18,
+       "denseSearchMs": 0.92,
+       "fusionMs": 0.12
       },
       "leakQuery": false,
       "leaked": [],
@@ -11262,9 +11268,9 @@
        "wedding-icon-environment-failure"
       ],
       "timings": {
-       "bm25Ms": 0.36,
-       "denseSearchMs": 0.95,
-       "fusionMs": 0.14
+       "bm25Ms": 0.23,
+       "denseSearchMs": 0.91,
+       "fusionMs": 0.12
       },
       "leakQuery": false,
       "leaked": [],
@@ -11292,9 +11298,9 @@
        "crime-llm-not-core-gate"
       ],
       "timings": {
-       "bm25Ms": 0.14,
-       "denseSearchMs": 0.93,
-       "fusionMs": 0.16
+       "bm25Ms": 0.13,
+       "denseSearchMs": 0.9,
+       "fusionMs": 0.13
       },
       "leakQuery": false,
       "leaked": [],
@@ -11323,8 +11329,8 @@
       ],
       "timings": {
        "bm25Ms": 0.14,
-       "denseSearchMs": 0.9,
-       "fusionMs": 0.13
+       "denseSearchMs": 1.03,
+       "fusionMs": 0.17
       },
       "leakQuery": false,
       "leaked": [],
@@ -11347,14 +11353,14 @@
       "top5": [
        "crime-v1-status",
        "crime-v2-plan",
-       "crime-ai-natural-language-boundary",
        "crime-overview",
+       "crime-ai-natural-language-boundary",
        "crime-model-selection-benchmark-principle"
       ],
       "timings": {
-       "bm25Ms": 0.17,
-       "denseSearchMs": 0.89,
-       "fusionMs": 0.14
+       "bm25Ms": 0.2,
+       "denseSearchMs": 0.92,
+       "fusionMs": 0.16
       },
       "leakQuery": false,
       "leaked": [],
@@ -11383,8 +11389,8 @@
       ],
       "timings": {
        "bm25Ms": 0.19,
-       "denseSearchMs": 0.89,
-       "fusionMs": 0.13
+       "denseSearchMs": 0.91,
+       "fusionMs": 0.15
       },
       "leakQuery": false,
       "leaked": [],
@@ -11408,13 +11414,13 @@
        "profile:portfolio:projects",
        "armi-overview",
        "crime-overview",
-       "claw-overview",
-       "bcos-overview"
+       "bcos-overview",
+       "claw-overview"
       ],
       "timings": {
        "bm25Ms": 0.12,
-       "denseSearchMs": 0.89,
-       "fusionMs": 0.18
+       "denseSearchMs": 0.9,
+       "fusionMs": 0.17
       },
       "leakQuery": false,
       "leaked": [],
@@ -11444,7 +11450,7 @@
       "timings": {
        "bm25Ms": 0.1,
        "denseSearchMs": 0.9,
-       "fusionMs": 0.18
+       "fusionMs": 0.19
       },
       "leakQuery": false,
       "leaked": [],
@@ -11469,12 +11475,12 @@
        "claw-overview",
        "claw-six-role-boundaries",
        "claw-orchestration",
-       "claw-test-infra-added"
+       "claw-clarification-boundary"
       ],
       "timings": {
-       "bm25Ms": 0.11,
-       "denseSearchMs": 0.89,
-       "fusionMs": 0.13
+       "bm25Ms": 0.12,
+       "denseSearchMs": 0.92,
+       "fusionMs": 0.24
       },
       "leakQuery": false,
       "leaked": [],

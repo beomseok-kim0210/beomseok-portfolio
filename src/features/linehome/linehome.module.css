@@ -637,3 +637,69 @@
     transition: none;
   }
 }
+
+/* ── 챕터 마무리: 한 프로젝트 이야기가 끝났다는 표시 + 상세로 가는 버튼 ── */
+.chapterEnd {
+  margin-top: 28px;
+  padding-top: 18px;
+  border-top: 1px solid var(--rule);
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 14px;
+}
+.cta {
+  display: inline-flex;
+  align-items: center;
+  gap: 14px;
+  height: 52px;
+  padding: 0 8px 0 24px;
+  border-radius: 999px;
+  background: var(--ink);
+  color: var(--paper);
+  font-size: 15px;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+  text-decoration: none;
+  transition:
+    background 0.2s,
+    transform 0.2s;
+}
+.cta i {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: var(--accent);
+  color: #fff;
+  font-style: normal;
+  font-size: 16px;
+  transition: transform 0.2s;
+}
+.cta:hover {
+  background: var(--accent);
+}
+.cta:hover i {
+  background: var(--ink);
+  transform: translateX(3px);
+}
+.cta:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+}
+@media (prefers-reduced-motion: reduce) {
+  .cta,
+  .cta i {
+    transition: none;
+  }
+}
+/* 한글은 고정폭 글꼴에서 자간이 벌어진다 — 마무리 문구는 본문 글꼴로. */
+.chapterEnd .mono {
+  font-family: inherit;
+  font-size: 12.5px;
+  letter-spacing: 0;
+  text-transform: none;
+  font-variant-numeric: tabular-nums;
+}

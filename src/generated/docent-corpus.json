@@ -2,8 +2,8 @@
  "schemaVersion": 1,
  "kind": "docent-corpus-snapshot",
  "packageId": "dd-curated-2026-12-21-v5.5-korail-ver3",
- "sourceHash": "29a1d77b1dcff5bf0d6a2f5b790c26f4a09a4701244a655ad751c212e6620cf5",
- "builtAt": "2026-12-21T12:49:03.958Z",
+ "sourceHash": "57018bc3cd41df961003325dfc1bbc28b5e15d7d3d5c8dc89f86bb47f6ca47a3",
+ "builtAt": "2026-12-22T10:57:12.100Z",
  "entities": [
   {
    "id": "portfolio-site",
@@ -3994,6 +3994,32 @@
    "label": "architecture"
   },
   {
+   "id": "korail-award",
+   "entityId": "korail",
+   "projectId": "korail",
+   "factType": "result",
+   "status": "current",
+   "public": true,
+   "title": "KORAIL 안전교육 영상 에이전트 · result",
+   "content": "KORAIL 안전교육 영상 에이전트는 2026년 한국철도공사 미래내일 일경험(프로젝트형) 4인 팀 프로젝트로 최우수상을 받았다. 김범석은 이 팀의 팀장이었다.",
+   "provenance": [
+    {
+     "sourceType": "portfolio_site",
+     "sourceKey": "portfolio_site:70dc8907e2d8d01d",
+     "notionSection": "overview"
+    },
+    {
+     "sourceType": "document",
+     "sourceKey": "document:8ab88a4878228d90",
+     "notionSection": "overview"
+    }
+   ],
+   "claimStatus": "reported_project_result",
+   "verificationLevel": "source-supported",
+   "priority": "normal",
+   "label": "result"
+  },
+  {
    "id": "korail-cheap-stage-first",
    "entityId": "korail",
    "projectId": "korail",
@@ -4865,6 +4891,28 @@
    "verificationLevel": "source-supported",
    "priority": "normal",
    "label": "deployment"
+  },
+  {
+   "id": "profile-awards",
+   "entityId": "profile",
+   "factType": "result",
+   "status": "current",
+   "public": true,
+   "title": "Kim Beomseok · result",
+   "content": "김범석의 수상 경력(수상 이력)은 프로젝트 수상 세 번이다. 상을 받은 프로젝트는 KORAIL 안전교육 영상 에이전트(2026년 한국철도공사 미래내일 일경험, 최우수상, 4인 팀 팀장), 행가래(SSAFY 14기 공통 프로젝트 1위, 6인 팀), Wedding Dress AI(2024년 생성형 AI 활용 산업 융합 프로젝트 최우수상, 5인 팀)다. 세 번 모두 팀 프로젝트로 받은 상이다.",
+   "provenance": [
+    {
+     "sourceType": "github",
+     "sourceKey": "github:e5986b71c5ad389c",
+     "repository": "beomseok-kim0210/beomseok-portfolio",
+     "path": "src/data/about.ts",
+     "sourceRevision": "master@0441df9518ffd5ab6d54b490c0f72880a2948f6d"
+    }
+   ],
+   "claimStatus": "reported_project_result",
+   "verificationLevel": "source-supported",
+   "priority": "high",
+   "label": "result"
   },
   {
    "id": "profile-focus",

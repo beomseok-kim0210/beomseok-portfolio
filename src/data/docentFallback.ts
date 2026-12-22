@@ -76,7 +76,7 @@ export const docentFallbackEntries: DocentFallbackEntry[] = [
     keywords: ["수상", "award", "prize", "우승", "1위", "1등"],
     emotion: "smile",
     answer:
-      "Wedding Dress AI로 생성형 AI 활용 산업융합 프로젝트 최우수상을 받았고, 행가래로 SSAFY 프로젝트 대회 1위를 수상했습니다.",
+      "세 번 수상했습니다. KORAIL 안전교육 영상 에이전트로 한국철도공사 미래내일 일경험 최우수상, 행가래로 SSAFY 프로젝트 대회 1위, Wedding Dress AI로 생성형 AI 활용 산업융합 프로젝트 최우수상을 받았습니다.",
     answerEn:
       "Wedding Dress AI received the Best Project Award in the Generative AI Industrial Convergence Project. Hangarae received 1st place in the SSAFY Project Competition.",
   },

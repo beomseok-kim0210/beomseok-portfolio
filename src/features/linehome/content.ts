@@ -70,6 +70,8 @@ export type VizKey = "runs" | "hit" | "tests" | "branch" | "bars" | "pivot";
 
 export interface Chapter {
   id: string;
+  /** 챕터 끝 버튼에 쓰는 짧은 이름 */
+  name: string;
   icon: IconKey;
   viz: VizKey;
   /** 수치 문장: [앞, 강조, 뒤] */
@@ -83,16 +85,18 @@ export interface Chapter {
 export const chapters: Chapter[] = [
   {
     id: "korail",
+    name: "KORAIL",
     icon: "korail",
     viz: "runs",
     metric: ["사고보고서 한 쪽이 ", "39.7분", " 뒤 1분 영상이 됩니다."],
     source: "KORAIL 안전교육 영상 에이전트 · 서버에서 사람 손 없이 6편 · 한 편 평균 $3.77",
     statement: "긴 보고서를 읽을 틈이 없는 현장에, 휴대폰으로 보는 1분을.",
-    byline: "한국철도공사 미래내일 일경험 · 4인 팀 · 팀장",
+    byline: "한국철도공사 미래내일 일경험 · 4인 팀 · 팀장 · 최우수상",
     href: "/projects/korail",
   },
   {
     id: "ai-docent",
+    name: "Digital Docent",
     icon: "docent",
     viz: "hit",
     metric: ["질문 102개 중 ", "99개", "는 상위 5개 근거 안에서 답을 찾습니다."],
@@ -103,6 +107,7 @@ export const chapters: Chapter[] = [
   },
   {
     id: "armi",
+    name: "ARMI",
     icon: "armi",
     viz: "branch",
     metric: ["환자의 한마디는 ", "5갈래", "로 나뉩니다."],
@@ -113,6 +118,7 @@ export const chapters: Chapter[] = [
   },
   {
     id: "hangarae",
+    name: "행가래",
     icon: "hangarae",
     viz: "bars",
     metric: ["발 포인트 Precision을 ", "0.447 → 0.982", "로 끌어올렸습니다."],
@@ -123,6 +129,7 @@ export const chapters: Chapter[] = [
   },
   {
     id: "wedding",
+    name: "Wedding Dress AI",
     icon: "wedding",
     viz: "pivot",
     metric: ["3D 복원 모델 ", "4개", "를 비교하고, 방향을 바꿨습니다."],
@@ -144,7 +151,7 @@ export interface RailCard {
 
 /** 하단 레일. BCOS·Claw Dev 는 홈에서 내렸다(상세 페이지 /projects/bcos · /projects/claw-dev 는 유지). */
 export const railCards: RailCard[] = [
-  { slug: "korail", href: "/projects/korail", name: "KORAIL 안전교육 영상", status: "일경험 · 팀장", icon: "korail", oneLiner: "사고보고서 한 쪽을 1분 세로 안전교육 영상으로 바꾸는 AI 에이전트 서비스" },
+  { slug: "korail", href: "/projects/korail", name: "KORAIL 안전교육 영상", status: "일경험 · 최우수상", icon: "korail", oneLiner: "사고보고서 한 쪽을 1분 세로 안전교육 영상으로 바꾸는 AI 에이전트 서비스" },
   { slug: "ai-docent", href: "/projects/ai-docent", name: "Digital Docent", status: "Production", icon: "docent", oneLiner: "페이지 문맥과 근거 검색을 음성·3D 표현까지 잇는 전역 AI 도슨트" },
   { slug: "armi", href: "/projects/armi", name: "ARMI", status: "SSAFY Team", icon: "armi", oneLiner: "병상 요청을 답변·검색·기억·로봇 행동·간호사 호출로 분기하는 Healthcare AI" },
   { slug: "crime-scene", href: "/projects/crime-scene", name: "Crime Scene", status: "V1 Current", icon: "crime", oneLiner: "3D 탐색과 자유형 AI 심문을 증거 기반 추리로 묶은 웹 게임" },

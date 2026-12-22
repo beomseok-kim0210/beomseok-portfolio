@@ -677,3 +677,70 @@ input:focus-visible {
 .paper .ring-blue-300 { --tw-ring-color: var(--p-accent-light); }
 .paper h1, .paper h2 { letter-spacing: -0.035em; }
 .paper.paper-dark { background-color: var(--p-dark); color: #fff; }
+
+/* ── AI 도슨트 테마 ─────────────────────────────────────────────
+   dark  = 보관 전시(/archive)의 남색 유리.
+   paper = 3차 리메이크의 종이·먹·주황 선. 3D 얼굴이 서는 무대만 어둡게 둔다. */
+[data-docent-theme="dark"],
+[data-docent-theme="paper"] [data-docent-avatar-region] {
+  --dd-shell: rgba(10, 20, 36, 0.74);
+  --dd-shell-full: rgba(3, 7, 17, 0.985);
+  --dd-stage: rgba(7, 16, 31, 0.75);
+  --dd-text: #ffffff;
+  --dd-body: #e2e8f0;
+  --dd-soft: #94a3b8;
+  --dd-faint: #64748b;
+  --dd-rule: rgba(255, 255, 255, 0.12);
+  --dd-surface: rgba(255, 255, 255, 0.05);
+  --dd-status: rgba(125, 211, 252, 0.035);
+  --dd-accent: #3b82f6;
+  --dd-accent-ink: #7dd3fc;
+  --dd-accent-soft: rgba(96, 165, 250, 0.15);
+  --dd-on-accent: #ffffff;
+  --dd-launcher: #0b1120;
+  --dd-launcher-ink: #dbeafe;
+  --dd-launcher-accent: #bfdbfe;
+  --dd-warn-ink: #fffbeb;
+  --dd-warn-bg: rgba(252, 211, 77, 0.07);
+  --dd-warn-rule: rgba(252, 211, 77, 0.25);
+  --dd-ok-ink: #6ee7b7;
+  --dd-ok-bg: rgba(52, 211, 153, 0.1);
+  --dd-ok-rule: rgba(52, 211, 153, 0.4);
+}
+[data-docent-theme="paper"] {
+  --dd-shell: rgba(241, 239, 234, 0.94);
+  --dd-shell-full: #f1efea;
+  --dd-text: #141414;
+  --dd-body: #141414;
+  --dd-soft: #6f6b64;
+  --dd-faint: #8f8a82;
+  --dd-rule: rgba(20, 20, 20, 0.12);
+  --dd-surface: rgba(255, 255, 255, 0.62);
+  --dd-status: rgba(226, 66, 27, 0.05);
+  --dd-accent: #e2421b;
+  --dd-accent-ink: #e2421b;
+  --dd-accent-soft: rgba(226, 66, 27, 0.12);
+  --dd-on-accent: #ffffff;
+  --dd-launcher: #141414;
+  --dd-launcher-ink: #f1efea;
+  --dd-launcher-accent: #ff7a55;
+  --dd-warn-ink: #7a4300;
+  --dd-warn-bg: rgba(217, 119, 6, 0.09);
+  --dd-warn-rule: rgba(217, 119, 6, 0.35);
+  --dd-ok-ink: #0b6b4a;
+  --dd-ok-bg: rgba(16, 185, 129, 0.1);
+  --dd-ok-rule: rgba(16, 185, 129, 0.4);
+}
+/* 3D 무대는 어둡게: 주황 선만 이어받는다. */
+[data-docent-theme="paper"] [data-docent-avatar-region] {
+  --dd-stage: #141414;
+  --dd-accent: #e2421b;
+  --dd-accent-ink: #ff8a66;
+  --dd-accent-soft: rgba(226, 66, 27, 0.2);
+}
+[data-docent-theme="paper"] .cinematic-label,
+[data-docent-theme="paper"] .small-label {
+  font-family: ui-monospace, "JetBrains Mono", "SFMono-Regular", Menlo, Consolas, monospace;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+}

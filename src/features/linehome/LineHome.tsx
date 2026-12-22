@@ -158,7 +158,7 @@ export function LineHome() {
   /** 글 블록 등장 + 숫자 카운트업. */
   useEffect(() => {
     const reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-    const targets: [number, number] = [railCards.length, 2];
+    const targets: [number, number] = [railCards.length, 3];
     const io = new IntersectionObserver(
       (entries) => {
         entries.forEach((e) => {
@@ -291,9 +291,15 @@ export function LineHome() {
               <div className={s.statement} data-reveal>
                 <h3>{c.statement}</h3>
                 <p className={s.byline}>{c.byline}</p>
-                <Link href={c.href} className={s.read}>
-                  프로젝트 보기 ↗
-                </Link>
+                <div className={s.chapterEnd}>
+                  <p className={s.mono}>
+                    {pad(i + 1)} / {pad(chapters.length)} · {c.name} 이야기는 여기까지
+                  </p>
+                  <Link href={c.href} className={s.cta}>
+                    <span>{c.name} 자세히 보기</span>
+                    <i aria-hidden>→</i>
+                  </Link>
+                </div>
               </div>
               <div className={s.slotWrap}>
                 <div className={s.slot} data-slot={i} />
@@ -308,7 +314,7 @@ export function LineHome() {
         <p className={s.big}>
           <em>{counts[0]}</em>개 프로젝트. <em>{counts[1]}</em>번의 수상.
         </p>
-        <p className={s.statsSub}>행가래 SSAFY 프로젝트 대회 1위 · Wedding Dress AI 최우수상</p>
+        <p className={s.statsSub}>KORAIL 안전교육 영상 최우수상 · 행가래 SSAFY 프로젝트 대회 1위 · Wedding Dress AI 최우수상</p>
         <button type="button" className={s.read} onClick={() => dialogRef.current?.showModal()}>
           소개 보기 ↗
         </button>
