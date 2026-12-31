@@ -17,6 +17,16 @@ const nextConfig: NextConfig = {
   experimental: {
     devtoolSegmentExplorer: false,
   },
+  // 3D 모델·이미지·영상은 바뀔 때 파일명(버전 폴더)이 바뀐다. 재방문은 하루 동안 재검증 없이 캐시를 쓰고,
+  // 그 뒤 일주일은 캐시를 먼저 보여주며 뒤에서 갱신한다. (기본값은 매 방문마다 304 재검증)
+  async headers() {
+    const media = "public, max-age=86400, stale-while-revalidate=604800";
+    return [
+      { source: "/models/:path*", headers: [{ key: "Cache-Control", value: media }] },
+      { source: "/images/:path*", headers: [{ key: "Cache-Control", value: media }] },
+      { source: "/videos/:path*", headers: [{ key: "Cache-Control", value: media }] },
+    ];
+  },
   webpack(config, { dev }) {
     if (dev) {
       const stubPath = path.join(
